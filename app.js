@@ -828,7 +828,7 @@ function renderCourses() {
               <span class="due-text">${c.code} · ${c.files} files</span>
             </div>
             <h4 class="card-title">${c.name}</h4>
-            <p class="card-desc" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Latest: ${c.latest}</p>
+            <p class="card-desc course-latest">Latest: ${c.latest}</p>
           </div>
           <div class="course-actions">
             <a href="${c.doc}" target="_blank" rel="noopener" class="link-pill is-primary">Master Doc ${ICONS.arrowUpRight}</a>
