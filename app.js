@@ -997,7 +997,16 @@ async function init() {
   });
 
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (reloaded) return;
+      reloaded = true;
+      window.location.reload();
+    });
+    navigator.serviceWorker
+      .register('./sw.js?v=4')
+      .then((reg) => reg.update().catch(() => {}))
+      .catch(() => {});
   }
 }
 
