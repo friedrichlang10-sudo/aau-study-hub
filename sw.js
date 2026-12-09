@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aau-study-hub-v2';
+const CACHE_NAME = 'aau-study-hub-v3';
 const ASSETS = ['./', './index.html', './styles.css', './app.js', './icon.svg', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
@@ -15,22 +15,18 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+// Network-first with offline cache fallback so daily plan.json AND visual updates arrive immediately on phone
 self.addEventListener('fetch', (event) => {
-  const url = new URL(event.request.url);
-  // Always try network first for live plan.json so daily updates arrive immediately
-  if (url.pathname.endsWith('plan.json')) {
-    event.respondWith(
-      fetch(event.request)
-        .then((res) => {
+  if (event.request.method !== 'GET') return;
+  event.respondWith(
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.ok) {
           const clone = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          return res;
-        })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
-  event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
