@@ -1,0 +1,557 @@
+{
+  "date_label": "Thursday, 10 December 2026",
+  "date_iso": "2026-12-10",
+  "synced_label": "Synced 09 Dec 22:48 CET",
+  "fresh_upload": {
+    "date": "Dec 05",
+    "course": "Theories of Society & Social Change",
+    "filename": "Week8_Theory.pdf",
+    "master_doc_url": "https://docs.google.com/document/d/1qJYbODeOphxV5aiyCoyF9Kyau4h0JAyYdEEVqJzO-X4/edit"
+  },
+  "blocks": [
+    {
+      "id": "uni-816232-2026-12-10",
+      "kind": "uni",
+      "icon": "chart",
+      "course": "Quantitative Methods",
+      "title": "Session 5: Bivariate Analysis & Linear Regressions",
+      "detail": "Lecture · Room Z.0.19 / Z.0.18",
+      "duration": 195,
+      "fixedTime": "08:15"
+    },
+    {
+      "id": "study-2026-12-10-1",
+      "kind": "study",
+      "icon": "chart",
+      "course": "Quantitative methods",
+      "title": "Submit Assignment 1 here (20%)",
+      "detail": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "duration": 60,
+      "fixedTime": ""
+    },
+    {
+      "id": "study-2026-12-10-2",
+      "kind": "study",
+      "icon": "mic",
+      "course": "Qualitative Methods",
+      "title": "Interview Guides - 2nd (revised) version",
+      "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
+      "duration": 60,
+      "fixedTime": ""
+    },
+    {
+      "id": "act-1",
+      "kind": "sport",
+      "icon": "run",
+      "course": "Sport",
+      "title": "Outdoor Run",
+      "detail": "Planned activity woven between study blocks.",
+      "duration": 45,
+      "fixedTime": ""
+    },
+    {
+      "id": "study-2026-12-10-3",
+      "kind": "study",
+      "icon": "globe",
+      "course": "Global Challenges - Why We Need Social Sciences",
+      "title": "Review recent material: Week8_Challenges.pdf (Allgemeines)",
+      "detail": "Review recent material: Week8_Challenges.pdf (Allgemeines)",
+      "duration": 50,
+      "fixedTime": ""
+    },
+    {
+      "id": "study-2026-12-10-4",
+      "kind": "study",
+      "icon": "campus",
+      "course": "Introduction to the study program",
+      "title": "Early prep (Mon, 18 Jan): Final written reflection",
+      "detail": "outline notes & reading list",
+      "duration": 40,
+      "fixedTime": ""
+    },
+    {
+      "id": "act-2",
+      "kind": "break",
+      "icon": "coffee",
+      "course": "Recharge",
+      "title": "Prep for Girlfriend Arriving (21:00)",
+      "detail": "Fixed at 19:30.",
+      "duration": 75,
+      "fixedTime": "19:30"
+    }
+  ],
+  "deadlines": [
+    {
+      "course": "Qualitative Methods",
+      "title": "Interview Guides - 2nd (revised) version",
+      "due": "Fri, 18 Dec 2026 18:00",
+      "date_iso": "2026-12-18",
+      "days_left": 9,
+      "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
+    },
+    {
+      "course": "Quantitative methods",
+      "title": "Submit Assignment 1 here (20%)",
+      "due": "Sun, 20 Dec 2026 23:59",
+      "date_iso": "2026-12-20",
+      "days_left": 11,
+      "step": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R"
+    },
+    {
+      "course": "Quantitative Methods",
+      "title": "Home Assignment 2: Regression Analysis (20%)",
+      "due": "Sun, 17 Jan 2027 · 23:59",
+      "date_iso": "2027-01-17",
+      "days_left": 38,
+      "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
+    },
+    {
+      "course": "Introduction to the study program",
+      "title": "Final written reflection",
+      "due": "Mon, 18 Jan 2027 00:00",
+      "date_iso": "2027-01-18",
+      "days_left": 40,
+      "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
+    },
+    {
+      "course": "Introduction to Scientific Work",
+      "title": "Homework (panels) session 5th",
+      "due": "Wed, 20 Jan 2027 00:00",
+      "date_iso": "2027-01-20",
+      "days_left": 42,
+      "step": "Review Session 5 slides & outline research question + bibliography"
+    },
+    {
+      "course": "Introduction to Scientific Work",
+      "title": "Your paper here!",
+      "due": "Wed, 20 Jan 2027 00:00",
+      "date_iso": "2027-01-20",
+      "days_left": 42,
+      "step": "Review Session 5 slides & outline research question + bibliography"
+    },
+    {
+      "course": "Qualitative Methods",
+      "title": "Qualitative Methods Term Paper",
+      "due": "Mon, 01 Mar 2027 · 23:59",
+      "date_iso": "2027-03-01",
+      "days_left": 81,
+      "step": "Document and reflect on your semester empirical research work."
+    }
+  ],
+  "calendar_events": [
+    {
+      "id": "uni-816232-2026-12-10",
+      "date": "2026-12-10",
+      "start": "08:15",
+      "end": "11:30",
+      "type": "lecture",
+      "course": "Quantitative Methods",
+      "course_code": "816.232",
+      "title": "Session 5: Bivariate Analysis & Linear Regressions",
+      "room": "Z.0.19 / Z.0.18",
+      "icon": "chart"
+    },
+    {
+      "id": "uni-816222-2026-12-14",
+      "date": "2026-12-14",
+      "start": "10:00",
+      "end": "13:15",
+      "type": "lecture",
+      "course": "State, Law & Society",
+      "course_code": "816.222",
+      "title": "Lecture 5: Political Economy, Revolution & Religion (Smith to Lenin)",
+      "room": "HS 11",
+      "icon": "scale"
+    },
+    {
+      "id": "uni-816221-2026-12-15",
+      "date": "2026-12-15",
+      "start": "08:15",
+      "end": "09:45",
+      "type": "lecture",
+      "course": "Theories of Society & Change",
+      "course_code": "816.221",
+      "title": "Week 9: Collective Action — Why Do People Participate?",
+      "room": "HS 3",
+      "icon": "compass"
+    },
+    {
+      "id": "uni-816213-2026-12-15",
+      "date": "2026-12-15",
+      "start": "13:30",
+      "end": "15:00",
+      "type": "lecture",
+      "course": "Global Challenges",
+      "course_code": "816.213",
+      "title": "Research Clinic IV",
+      "room": "V.1.03",
+      "icon": "globe"
+    },
+    {
+      "id": "uni-816211-2026-12-16",
+      "date": "2026-12-16",
+      "start": "11:45",
+      "end": "15:00",
+      "type": "lecture",
+      "course": "Intro to Study Program",
+      "course_code": "816.211",
+      "title": "Social Sciences Changing the World & Career Paths",
+      "room": "AAU Campus",
+      "icon": "campus"
+    },
+    {
+      "id": "uni-816232-2026-12-17",
+      "date": "2026-12-17",
+      "start": "08:15",
+      "end": "11:30",
+      "type": "lecture",
+      "course": "Quantitative Methods",
+      "course_code": "816.232",
+      "title": "Session 6: Multivariate Linear Regressions & OLS Assumptions",
+      "room": "Z.0.19 / Z.0.18",
+      "icon": "chart"
+    },
+    {
+      "id": "dl-2026-12-18-interviewguide",
+      "date": "2026-12-18",
+      "start": "18:00",
+      "end": "",
+      "type": "deadline",
+      "course": "Qualitative Methods",
+      "course_code": "",
+      "title": "Due: Interview Guides - 2nd (revised) version",
+      "room": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
+      "icon": "flag"
+    },
+    {
+      "id": "dl-2026-12-20-submitassignme",
+      "date": "2026-12-20",
+      "start": "23:59",
+      "end": "",
+      "type": "deadline",
+      "course": "Quantitative methods",
+      "course_code": "",
+      "title": "Due: Submit Assignment 1 here (20%)",
+      "room": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "icon": "flag"
+    },
+    {
+      "id": "uni-816232-2027-01-07",
+      "date": "2027-01-07",
+      "start": "08:15",
+      "end": "11:30",
+      "type": "lecture",
+      "course": "Quantitative Methods",
+      "course_code": "816.232",
+      "title": "Session 7: Regression Applications & Guest Talks",
+      "room": "Z.0.19 / Z.0.18",
+      "icon": "chart"
+    },
+    {
+      "id": "uni-816223-2027-01-08",
+      "date": "2027-01-08",
+      "start": "14:45",
+      "end": "18:00",
+      "type": "lecture",
+      "course": "Individuals, Groups & Society",
+      "course_code": "816.223",
+      "title": "Groups, Power & Deviance",
+      "room": "S.2.05",
+      "icon": "users"
+    },
+    {
+      "id": "uni-816221-2027-01-12",
+      "date": "2027-01-12",
+      "start": "08:15",
+      "end": "09:45",
+      "type": "lecture",
+      "course": "Theories of Society & Change",
+      "course_code": "816.221",
+      "title": "Week 10: Thresholds, Protest Waves & Revolutions",
+      "room": "HS 3",
+      "icon": "compass"
+    },
+    {
+      "id": "uni-816213-2027-01-12",
+      "date": "2027-01-12",
+      "start": "13:30",
+      "end": "15:00",
+      "type": "lecture",
+      "course": "Global Challenges",
+      "course_code": "816.213",
+      "title": "Research Clinic V",
+      "room": "V.1.03",
+      "icon": "globe"
+    },
+    {
+      "id": "uni-816231-2027-01-13",
+      "date": "2027-01-13",
+      "start": "10:00",
+      "end": "13:15",
+      "type": "lecture",
+      "course": "Qualitative Methods",
+      "course_code": "816.231",
+      "title": "Session 6: Research Design & Data Analysis I",
+      "room": "AAU Campus",
+      "icon": "mic"
+    },
+    {
+      "id": "uni-816223-2027-01-15",
+      "date": "2027-01-15",
+      "start": "14:45",
+      "end": "18:00",
+      "type": "lecture",
+      "course": "Individuals, Groups & Society",
+      "course_code": "816.223",
+      "title": "Back-up Session & Review",
+      "room": "HS 3",
+      "icon": "users"
+    },
+    {
+      "id": "dl-2027-01-17-homeassignment",
+      "date": "2027-01-17",
+      "start": "23:59",
+      "end": "",
+      "type": "deadline",
+      "course": "Quantitative Methods",
+      "course_code": "",
+      "title": "Due: Home Assignment 2: Regression Analysis (20%)",
+      "room": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair).",
+      "icon": "flag"
+    },
+    {
+      "id": "dl-2027-01-18-finalwrittenre",
+      "date": "2027-01-18",
+      "start": "00:00",
+      "end": "",
+      "type": "deadline",
+      "course": "Introduction to the study program",
+      "course_code": "",
+      "title": "Due: Final written reflection",
+      "room": "Draft key study-program reflection points & link to ISP Day 1–3 handouts",
+      "icon": "flag"
+    },
+    {
+      "id": "uni-816222-2027-01-18",
+      "date": "2027-01-18",
+      "start": "10:00",
+      "end": "13:15",
+      "type": "lecture",
+      "course": "State, Law & Society",
+      "course_code": "816.222",
+      "title": "Lecture 6: Modern Politics — Sociology, Psychology & Pluralism",
+      "room": "HS 11",
+      "icon": "scale"
+    },
+    {
+      "id": "uni-816221-2027-01-19",
+      "date": "2027-01-19",
+      "start": "08:15",
+      "end": "09:45",
+      "type": "lecture",
+      "course": "Theories of Society & Change",
+      "course_code": "816.221",
+      "title": "Week 11: Critical Events & Social Transformation",
+      "room": "HS 3",
+      "icon": "compass"
+    },
+    {
+      "id": "uni-816213-2027-01-19",
+      "date": "2027-01-19",
+      "start": "13:30",
+      "end": "15:00",
+      "type": "lecture",
+      "course": "Global Challenges",
+      "course_code": "816.213",
+      "title": "Research Clinic VI",
+      "room": "V.1.03",
+      "icon": "globe"
+    },
+    {
+      "id": "dl-2027-01-20-homeworkpanels",
+      "date": "2027-01-20",
+      "start": "00:00",
+      "end": "",
+      "type": "deadline",
+      "course": "Introduction to Scientific Work",
+      "course_code": "",
+      "title": "Due: Homework (panels) session 5th",
+      "room": "Review Session 5 slides & outline research question + bibliography",
+      "icon": "flag"
+    },
+    {
+      "id": "dl-2027-01-20-yourpaperhere",
+      "date": "2027-01-20",
+      "start": "00:00",
+      "end": "",
+      "type": "deadline",
+      "course": "Introduction to Scientific Work",
+      "course_code": "",
+      "title": "Due: Your paper here!",
+      "room": "Review Session 5 slides & outline research question + bibliography",
+      "icon": "flag"
+    },
+    {
+      "id": "exam-816232-2027-01-21",
+      "date": "2027-01-21",
+      "start": "10:00",
+      "end": "11:30",
+      "type": "exam",
+      "course": "Quantitative Methods",
+      "course_code": "816.232",
+      "title": "EXAM: Final In-Class Assignment (40%)",
+      "room": "Z.0.18",
+      "icon": "chart"
+    },
+    {
+      "id": "uni-816223-2027-01-22-rev",
+      "date": "2027-01-22",
+      "start": "14:45",
+      "end": "16:15",
+      "type": "lecture",
+      "course": "Individuals, Groups & Society",
+      "course_code": "816.223",
+      "title": "Exam Revision Session",
+      "room": "HS 4",
+      "icon": "users"
+    },
+    {
+      "id": "exam-816223-2027-01-22",
+      "date": "2027-01-22",
+      "start": "16:30",
+      "end": "18:00",
+      "type": "exam",
+      "course": "Individuals, Groups & Society",
+      "course_code": "816.223",
+      "title": "EXAM: Written Examination",
+      "room": "HS 4",
+      "icon": "users"
+    },
+    {
+      "id": "uni-816212-2027-01-25",
+      "date": "2027-01-25",
+      "start": "10:00",
+      "end": "13:15",
+      "type": "lecture",
+      "course": "Intro to Scientific Work",
+      "course_code": "816.212",
+      "title": "Session 6: Integrity, AI & Peer Feedback",
+      "room": "AAU Campus",
+      "icon": "flask"
+    },
+    {
+      "id": "exam-816221-2027-01-26",
+      "date": "2027-01-26",
+      "start": "08:15",
+      "end": "11:15",
+      "type": "exam",
+      "course": "Theories of Society & Change",
+      "course_code": "816.221",
+      "title": "EXAM: First Written Examination (180 min)",
+      "room": "HS 9",
+      "icon": "compass"
+    },
+    {
+      "id": "exam-816213-2027-01-26",
+      "date": "2027-01-26",
+      "start": "13:30",
+      "end": "15:30",
+      "type": "exam",
+      "course": "Global Challenges",
+      "course_code": "816.213",
+      "title": "EXAM: Written Examination (120 min, 70%)",
+      "room": "V.1.03",
+      "icon": "globe"
+    },
+    {
+      "id": "uni-816231-2027-01-27",
+      "date": "2027-01-27",
+      "start": "10:00",
+      "end": "13:15",
+      "type": "lecture",
+      "course": "Qualitative Methods",
+      "course_code": "816.231",
+      "title": "Session 7: Writing Up Qualitative Research & Closing Discussion",
+      "room": "AAU Campus",
+      "icon": "mic"
+    },
+    {
+      "id": "dl-2027-03-01-qualitativemet",
+      "date": "2027-03-01",
+      "start": "23:59",
+      "end": "",
+      "type": "deadline",
+      "course": "Qualitative Methods",
+      "course_code": "",
+      "title": "Due: Qualitative Methods Term Paper",
+      "room": "Document and reflect on your semester empirical research work.",
+      "icon": "flag"
+    }
+  ],
+  "courses": [
+    {
+      "code": "816.213",
+      "name": "Global Challenges - Why We Need Social Sciences",
+      "files": 18,
+      "latest": "Research_Clinic4_1stgroup.pdf",
+      "doc": "https://docs.google.com/document/d/1Jom-09a0TL4MtWQ7UcZzb8iYPixwpmmfcb66ZmFsVJE/edit",
+      "folder": "https://drive.google.com/drive/folders/1z-GNw5OBIOQD3MLeip3zjKO8Nn-TP52B"
+    },
+    {
+      "code": "816.223",
+      "name": "Individuals, groups & society",
+      "files": 4,
+      "latest": "3_26.11.20_Development II_attachment and unconscious_AAU 2026_moodle.pdf",
+      "doc": "https://docs.google.com/document/d/1DAIfAtFISca04idtGTlniFBraHuQz3IxjNXcddpoLVc/edit",
+      "folder": "https://drive.google.com/drive/folders/1f1l3De7nxvR7ZvUUCRxPcPRvLEXa58hP"
+    },
+    {
+      "code": "816.212",
+      "name": "Introduction to Scientific Work",
+      "files": 6,
+      "latest": "4th session introduction to scientific work.pdf",
+      "doc": "https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit",
+      "folder": "https://drive.google.com/drive/folders/1VS1ZGTxUPhenXB6RBmm6gugil4_2Tqvh"
+    },
+    {
+      "code": "816.211",
+      "name": "Introduction to the study program",
+      "files": 8,
+      "latest": "Posters_student_11.2026.pdf",
+      "doc": "https://docs.google.com/document/d/1Y8qQJFH1k5FZzjgKUJ_-jYppgseH2HezpV7ExI2IEVw/edit",
+      "folder": "https://drive.google.com/drive/folders/1VcncV5E428HJ6p_rdlDhkaW9kslZgSt-"
+    },
+    {
+      "code": "816.231",
+      "name": "Qualitative Methods",
+      "files": 15,
+      "latest": "7-8_Presentation_Merz_QualMethods_BA_SocialSciences.pdf",
+      "doc": "https://docs.google.com/document/d/1wduZeebFl82u6fUG5Lxd31th66zym5lhjMRiqzAGO-s/edit",
+      "folder": "https://drive.google.com/drive/folders/1_9WO9QjclMgENUHL3mwQ0UiD5B-A5wzZ"
+    },
+    {
+      "code": "816.232",
+      "name": "Quantitative methods",
+      "files": 19,
+      "latest": "QM Slides Day 4 Handout.pdf",
+      "doc": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit",
+      "folder": "https://drive.google.com/drive/folders/19TxVbzCbO5mLZdtpChsLXfLdqPFmU1Fj"
+    },
+    {
+      "code": "816.222",
+      "name": "State, law and society",
+      "files": 7,
+      "latest": "Beyond Liberalism - Presentation 16.11.2026.pdf",
+      "doc": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit",
+      "folder": "https://drive.google.com/drive/folders/1ejnCbHY9etm8T40LSmjeJKOpHDGDH-Zg"
+    },
+    {
+      "code": "816.221",
+      "name": "Theories of Society & Social Change",
+      "files": 9,
+      "latest": "Week8_Theory.pdf",
+      "doc": "https://docs.google.com/document/d/1qJYbODeOphxV5aiyCoyF9Kyau4h0JAyYdEEVqJzO-X4/edit",
+      "folder": "https://drive.google.com/drive/folders/1T-1K7ZlXckpyeLwej4lx21-GShPAJUFR"
+    }
+  ]
+}
