@@ -1426,54 +1426,98 @@ button, input, select {
 }
 
 @media (max-width: 680px) {
-  .app-shell { padding: 18px 14px 124px; width: 100%; max-width: 100%; }
-  .card-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  .info-card { padding: 18px; }
-  .course-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .course-actions .link-pill { justify-content: center; padding: 11px 12px; font-size: 13px; }
+  .app-shell {
+    padding: 16px 14px 128px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  .section-header {
+    flex-wrap: wrap;
+    row-gap: 4px;
+    margin: 4px 2px 10px;
+  }
+
+  .card-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .info-card {
+    padding: 16px;
+    gap: 11px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .card-title { font-size: 15.5px; }
+  .card-desc { font-size: 13px; }
+
+  .course-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+  }
+
+  .course-actions .link-pill {
+    justify-content: center;
+    padding: 10px 10px;
+    font-size: 13px;
+    width: 100%;
+  }
+
   .upload-banner { padding: 14px 15px; overflow: hidden; }
   .upload-name { white-space: normal; overflow-wrap: anywhere; }
   .block-card { flex-direction: column; align-items: stretch; padding: 16px; }
   .block-title, .block-detail { overflow-wrap: anywhere; }
   .block-actions { justify-content: space-between; flex-wrap: wrap; }
   .hero-card { padding: 18px; }
-  .hero-left { gap: 16px; }
-  .ring-wrap { width: 82px; height: 82px; }
+  .hero-left { gap: 15px; flex: 1 1 100%; }
+  .ring-wrap { width: 80px; height: 80px; }
   .ring-pct { font-size: 18px; }
   .hero-actions { width: 100%; align-items: stretch; }
   .pace-group { justify-content: space-between; }
   .pace-btn { flex: 1; text-align: center; padding: 8px 10px; }
   .hero-actions .btn-primary { width: 100%; }
 
+  /* Full-width floating frosted-glass dock tailored for Pixel 8a & phones */
   .floating-dock {
+    left: 12px;
+    right: 12px;
+    transform: none;
+    width: auto;
+    max-width: none;
     bottom: calc(14px + env(safe-area-inset-bottom));
-    width: calc(100vw - 24px);
-    max-width: 420px;
-    padding: 5px;
-    gap: 2px;
+    padding: 6px;
+    gap: 4px;
     justify-content: space-between;
   }
 
   .dock-btn {
     flex: 1 1 0;
     flex-direction: column;
-    gap: 3px;
-    padding: 8px 6px;
-    font-size: 11px;
+    gap: 4px;
+    padding: 10px 4px;
+    font-size: 12px;
   }
 
   .dock-icon svg {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
   }
 
   .dock-badge {
     position: absolute;
-    top: 4px;
-    right: 8px;
-    min-width: 16px;
-    height: 16px;
-    font-size: 10px;
+    top: 5px;
+    right: 10px;
+    min-width: 17px;
+    height: 17px;
+    font-size: 10.5px;
     padding: 0 4px;
   }
 }
