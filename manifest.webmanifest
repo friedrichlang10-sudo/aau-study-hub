@@ -1,0 +1,17 @@
+{
+  "name": "AAU Study Hub — WS 26",
+  "short_name": "Study Hub",
+  "description": "Calm, Material You pastel study planner synced with AAU Moodle, Google Drive, Master Docs, and Google Calendar.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#FAF9F6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
