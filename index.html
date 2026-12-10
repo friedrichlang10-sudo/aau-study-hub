@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="./styles.css?v=5" />
 </head>
 <body data-palette="sage">
   <div class="app-shell">
@@ -28,6 +28,11 @@
       </div>
 
       <div class="header-controls">
+        <button type="button" id="btn-notifs" class="notif-bell-btn" aria-label="Notifications" title="Notifications & alerts">
+          <span class="bell-icon" data-icon="bell"></span>
+          <span id="notif-dot" class="notif-dot is-hidden"></span>
+        </button>
+
         <div class="palette-picker" role="group" aria-label="Pastel color palette">
           <button type="button" class="swatch" data-set-palette="sage" title="Sage Meadow" aria-label="Sage Meadow"></button>
           <button type="button" class="swatch" data-set-palette="sky" title="Nordic Sky" aria-label="Nordic Sky"></button>
@@ -36,6 +41,18 @@
         </div>
       </div>
     </header>
+
+    <!-- Collapsible Notifications Panel -->
+    <section id="notif-drawer" class="notif-drawer is-hidden" aria-label="Notifications">
+      <div class="notif-head">
+        <div>
+          <h3 class="composer-title">Notifications &amp; Alerts</h3>
+          <p class="composer-desc">Google Calendar wakes your Pixel for daily blocks &amp; new Moodle drops.</p>
+        </div>
+        <button type="button" id="btn-enable-browser-notif" class="btn-ghost">Enable timer alerts</button>
+      </div>
+      <div id="notif-list" class="notif-list"></div>
+    </section>
 
     <!-- Main Content (Navigation lives in the floating frosted-glass bottom dock) -->
     <main class="main-content">
@@ -51,7 +68,7 @@
               </svg>
               <div class="ring-center">
                 <span id="ring-pct" class="ring-pct">0%</span>
-                <span id="ring-frac" class="ring-frac">0 / 5</span>
+                <span id="ring-frac" class="ring-frac">0 / 7</span>
               </div>
             </div>
 
@@ -62,6 +79,10 @@
                 <span class="metric-chip">
                   <span class="chip-icon" data-icon="book"></span>
                   <span id="metric-study">3.5h study</span>
+                </span>
+                <span class="metric-chip">
+                  <span class="chip-icon" data-icon="clock"></span>
+                  <span id="metric-logged">0m tracked</span>
                 </span>
                 <span class="metric-chip">
                   <span class="chip-icon" data-icon="campus"></span>
@@ -81,12 +102,60 @@
               <button type="button" class="pace-btn is-active" data-pace="normal" title="Balanced default study load">Normal</button>
               <button type="button" class="pace-btn" data-pace="deep" title="Extra study focus today">More</button>
             </div>
-            <button type="button" id="btn-open-composer" class="btn-primary">
-              <span class="btn-icon" data-icon="plus"></span>
-              <span>Adjust / Add</span>
-            </button>
+            <div class="hero-btn-row">
+              <button type="button" id="btn-open-timer" class="btn-tonal">
+                <span class="btn-icon" data-icon="clock"></span>
+                <span>Focus Clock</span>
+              </button>
+              <button type="button" id="btn-open-composer" class="btn-primary">
+                <span class="btn-icon" data-icon="plus"></span>
+                <span>Adjust / Add</span>
+              </button>
+            </div>
           </div>
         </article>
+
+        <!-- Focus Clock / Study Timer Panel -->
+        <section id="timer-card" class="timer-card is-hidden" aria-label="Study focus timer">
+          <div class="timer-top">
+            <div>
+              <div id="timer-kicker" class="upload-kicker">Focus Timer · Ready</div>
+              <h3 id="timer-task-title" class="timer-task-title">Select any study block or start a sprint</h3>
+            </div>
+            <div class="timer-mode-row">
+              <div class="pace-group" role="group" aria-label="Timer mode">
+                <button type="button" class="pace-btn is-active" data-timer-mode="block">Block</button>
+                <button type="button" class="pace-btn" data-timer-mode="pomo">25 / 5</button>
+              </div>
+              <button type="button" id="btn-close-timer" class="remove-btn" aria-label="Hide timer" title="Hide timer">
+                <span data-icon="close"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="timer-body">
+            <div class="timer-dial-wrap">
+              <svg viewBox="0 0 120 120" class="timer-svg">
+                <circle class="timer-track" cx="60" cy="60" r="50" />
+                <circle id="timer-ring" class="timer-fill" cx="60" cy="60" r="50" />
+              </svg>
+              <div class="timer-dial-center">
+                <span id="timer-clock" class="timer-clock">25:00</span>
+                <span id="timer-phase-label" class="timer-phase">Focus</span>
+              </div>
+            </div>
+
+            <div class="timer-controls">
+              <button type="button" id="btn-timer-toggle" class="btn-primary">
+                <span class="btn-icon" data-icon="play"></span>
+                <span id="timer-toggle-label">Start</span>
+              </button>
+              <button type="button" id="btn-timer-plus5" class="btn-ghost">+5 min</button>
+              <button type="button" id="btn-timer-reset" class="btn-ghost">Reset</button>
+              <button type="button" id="btn-timer-finish" class="btn-tonal btn-compact">Finish &amp; Check Off</button>
+            </div>
+          </div>
+        </section>
 
         <!-- Collapsible "Shape My Day" Composer -->
         <section id="activity-composer" class="composer-card is-hidden" aria-label="Shape today's plan">
@@ -150,7 +219,7 @@
           <h3 class="section-label">Today's Flow</h3>
           <div class="section-right">
             <button type="button" id="btn-restore-skipped" class="restore-pill is-hidden">Restore skipped</button>
-            <span id="flow-hint" class="section-hint">Adjust ±15m, skip, or check off</span>
+            <span id="flow-hint" class="section-hint">Tap a card for steps or start timer</span>
           </div>
         </div>
         <div id="timeline-container" class="timeline-list"></div>
@@ -202,13 +271,39 @@
         </div>
       </section>
 
-      <!-- VIEW 3: DEADLINES -->
+      <!-- VIEW 3: PLAN (ZEITACHSE + DEADLINES) -->
       <section id="view-deadlines" class="view-panel is-hidden">
-        <div class="section-header">
-          <h3 class="section-label">Upcoming Deadlines &amp; Assessments</h3>
-          <span class="section-hint">Synced from AAU Moodle &amp; syllabi</span>
+        <div class="subtab-bar">
+          <div class="pace-group" role="tablist" aria-label="Study plan views">
+            <button type="button" class="pace-btn is-active" data-plan-sub="zeitachse">Zeitachse (Reading Plan)</button>
+            <button type="button" class="pace-btn" data-plan-sub="deadlines">Deadlines</button>
+          </div>
+          <span id="roadmap-progress-label" class="section-hint">0 / 23 chunks done</span>
         </div>
-        <div id="deadlines-container" class="card-grid"></div>
+
+        <!-- Subview A: Visual Semester Zeitachse -->
+        <div id="subview-zeitachse">
+          <div class="roadmap-banner">
+            <div class="roadmap-bar-meta">
+              <span class="section-label">WS 2026/27 Reading &amp; Exam Zeitachse</span>
+              <span id="roadmap-pct" class="roadmap-pct">0%</span>
+            </div>
+            <div class="mini-progress-track">
+              <div id="roadmap-bar-fill" class="mini-progress-fill" style="width:0%"></div>
+            </div>
+            <p class="composer-desc" style="margin-top:8px">Reasonable daily page chunks (~10–15 pages/day) so exams never pile up. Tick each chunk as you finish!</p>
+          </div>
+          <div id="roadmap-container" class="zeitachse-list"></div>
+        </div>
+
+        <!-- Subview B: Deadlines Grid -->
+        <div id="subview-deadlines" class="is-hidden">
+          <div class="section-header">
+            <h3 class="section-label">Upcoming Deadlines &amp; Assessments</h3>
+            <span class="section-hint">Synced from AAU Moodle &amp; syllabi</span>
+          </div>
+          <div id="deadlines-container" class="card-grid"></div>
+        </div>
       </section>
 
       <!-- VIEW 4: COURSES -->
@@ -234,7 +329,7 @@
     </button>
     <button type="button" class="dock-btn" data-view="deadlines">
       <span class="dock-icon" data-icon="flag"></span>
-      <span class="dock-label">Deadlines</span>
+      <span class="dock-label">Plan</span>
       <span id="badge-deadlines" class="dock-badge">7</span>
     </button>
     <button type="button" class="dock-btn" data-view="courses">
@@ -247,6 +342,6 @@
   <!-- Subtle Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>
