@@ -1,12 +1,12 @@
 {
   "date_label": "Thursday, 10 December 2026",
   "date_iso": "2026-12-10",
-  "synced_label": "Synced 09 Dec 23:02 CET",
+  "synced_label": "Synced 10 Dec 07:01 CET",
   "fresh_upload": {
-    "date": "Dec 05",
-    "course": "Theories of Society & Social Change",
-    "filename": "Week8_Theory.pdf",
-    "master_doc_url": "https://docs.google.com/document/d/1qJYbODeOphxV5aiyCoyF9Kyau4h0JAyYdEEVqJzO-X4/edit"
+    "date": "Dec 09",
+    "course": "Introduction to Scientific Work",
+    "filename": "5session introduction to scientific work (1).pdf",
+    "master_doc_url": "https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit"
   },
   "blocks": [
     {
@@ -52,10 +52,10 @@
     {
       "id": "study-2026-12-10-3",
       "kind": "study",
-      "icon": "globe",
-      "course": "Global Challenges - Why We Need Social Sciences",
-      "title": "Review recent material: Week8_Challenges.pdf (Allgemeines)",
-      "detail": "Review recent material: Week8_Challenges.pdf (Allgemeines)",
+      "icon": "flask",
+      "course": "Introduction to Scientific Work",
+      "title": "Review recent material: 5session introduction to scientific work (1).pdf (Fifht Session)",
+      "detail": "Review recent material: 5session introduction to scientific work (1).pdf (Fifht Session)",
       "duration": 50,
       "fixedTime": ""
     },
@@ -86,7 +86,7 @@
       "title": "Interview Guides - 2nd (revised) version",
       "due": "Fri, 18 Dec 2026 18:00",
       "date_iso": "2026-12-18",
-      "days_left": 9,
+      "days_left": 8,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
     },
     {
@@ -94,7 +94,7 @@
       "title": "Submit Assignment 1 here (20%)",
       "due": "Sun, 20 Dec 2026 23:59",
       "date_iso": "2026-12-20",
-      "days_left": 11,
+      "days_left": 10,
       "step": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R"
     },
     {
@@ -110,7 +110,7 @@
       "title": "Final written reflection",
       "due": "Mon, 18 Jan 2027 00:00",
       "date_iso": "2027-01-18",
-      "days_left": 40,
+      "days_left": 39,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -118,7 +118,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 42,
+      "days_left": 41,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -126,7 +126,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 42,
+      "days_left": 41,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -508,8 +508,8 @@
     {
       "code": "816.212",
       "name": "Introduction to Scientific Work",
-      "files": 6,
-      "latest": "4th session introduction to scientific work.pdf",
+      "files": 7,
+      "latest": "5session introduction to scientific work (1).pdf",
       "doc": "https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit",
       "folder": "https://drive.google.com/drive/folders/1VS1ZGTxUPhenXB6RBmm6gugil4_2Tqvh"
     },
