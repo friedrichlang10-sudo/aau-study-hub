@@ -1,13 +1,47 @@
 {
   "date_label": "Thursday, 10 December 2026",
   "date_iso": "2026-12-10",
-  "synced_label": "Synced 10 Dec 07:01 CET",
+  "synced_label": "Synced 10 Dec 09:48 CET",
   "fresh_upload": {
     "date": "Dec 09",
     "course": "Introduction to Scientific Work",
     "filename": "5session introduction to scientific work (1).pdf",
     "master_doc_url": "https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit"
   },
+  "notifications": [
+    {
+      "id": "notif-upload-2026-12-10-5session introduct",
+      "type": "upload",
+      "title": "New on Moodle: Introduction to Scientific Work",
+      "body": "5session introduction to scientific work (1).pdf uploaded & synced to Drive + Master Doc.",
+      "time": "Dec 09",
+      "url": "https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit"
+    },
+    {
+      "id": "notif-dl-2026-12-18-Qualitativ",
+      "type": "deadline",
+      "title": "Due in 8 days: Qualitative Methods",
+      "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
+      "time": "8d left",
+      "url": ""
+    },
+    {
+      "id": "notif-dl-2026-12-20-Quantitati",
+      "type": "deadline",
+      "title": "Due in 10 days: Quantitative methods",
+      "body": "Submit Assignment 1 here (20%) (Sun, 20 Dec 2026 23:59)",
+      "time": "10d left",
+      "url": ""
+    },
+    {
+      "id": "notif-sync-2026-12-10",
+      "type": "info",
+      "title": "Daily 07:00 Sync Complete",
+      "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
+      "time": "07:00 CET",
+      "url": ""
+    }
+  ],
   "blocks": [
     {
       "id": "uni-816232-2026-12-10",
@@ -17,7 +51,21 @@
       "title": "Session 5: Bivariate Analysis & Linear Regressions",
       "detail": "Lecture · Room Z.0.19 / Z.0.18",
       "duration": 195,
-      "fixedTime": "08:15"
+      "fixedTime": "08:15",
+      "steps": [
+        {
+          "id": "uni-816232-2026-12-10-s1",
+          "text": "Arrive 5 min early at Room Z.0.19 / Z.0.18 with slides open"
+        },
+        {
+          "id": "uni-816232-2026-12-10-s2",
+          "text": "Capture 3–5 key concepts & questions in your course notes"
+        },
+        {
+          "id": "uni-816232-2026-12-10-s3",
+          "text": "Note any new readings or deadlines mentioned by the lecturer"
+        }
+      ]
     },
     {
       "id": "study-2026-12-10-1",
@@ -27,7 +75,25 @@
       "title": "Submit Assignment 1 here (20%)",
       "detail": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
       "duration": 60,
-      "fixedTime": ""
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-10-1-s1",
+          "text": "Open Assignment 1 Template.R, move library() above read_sav(), and load ESS11"
+        },
+        {
+          "id": "study-2026-12-10-1-s2",
+          "text": "Inspect cntry & ccrdprs — filter out IL and code values >10 as NA"
+        },
+        {
+          "id": "study-2026-12-10-1-s3",
+          "text": "Compute country means with pipes (|>) and build sorted geom_col() + coord_flip()"
+        },
+        {
+          "id": "study-2026-12-10-1-s4",
+          "text": "Draft Part 2 Q1 (≤6 sentences) & Q2 (≤3 sentences, mention weights) + log AI table"
+        }
+      ]
     },
     {
       "id": "study-2026-12-10-2",
@@ -37,7 +103,25 @@
       "title": "Interview Guides - 2nd (revised) version",
       "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
       "duration": 60,
-      "fixedTime": ""
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-10-2-s1",
+          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
+        },
+        {
+          "id": "study-2026-12-10-2-s2",
+          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
+        },
+        {
+          "id": "study-2026-12-10-2-s3",
+          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
+        },
+        {
+          "id": "study-2026-12-10-2-s4",
+          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
+        }
+      ]
     },
     {
       "id": "act-1",
@@ -47,7 +131,8 @@
       "title": "Outdoor Run",
       "detail": "Planned activity woven between study blocks.",
       "duration": 45,
-      "fixedTime": ""
+      "fixedTime": "",
+      "steps": []
     },
     {
       "id": "study-2026-12-10-3",
@@ -57,7 +142,25 @@
       "title": "Review recent material: 5session introduction to scientific work (1).pdf (Fifht Session)",
       "detail": "Review recent material: 5session introduction to scientific work (1).pdf (Fifht Session)",
       "duration": 50,
-      "fixedTime": ""
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-10-3-s1",
+          "text": "Read newly uploaded Session 5 slides (first half + highlight key writing rules)"
+        },
+        {
+          "id": "study-2026-12-10-3-s2",
+          "text": "Extract exact deliverables for 'Homework (panels) session 5th' & paper draft"
+        },
+        {
+          "id": "study-2026-12-10-3-s3",
+          "text": "Write a 5-bullet summary & add 2–3 peer-reviewed references to your bibliography"
+        },
+        {
+          "id": "study-2026-12-10-3-s4",
+          "text": "Click 'Sync with Google Drive' on your Scientific Work Master Doc in NotebookLM"
+        }
+      ]
     },
     {
       "id": "study-2026-12-10-4",
@@ -67,7 +170,21 @@
       "title": "Early prep (Mon, 18 Jan): Final written reflection",
       "detail": "outline notes & reading list",
       "duration": 40,
-      "fixedTime": ""
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-10-4-s1",
+          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+        },
+        {
+          "id": "study-2026-12-10-4-s2",
+          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+        },
+        {
+          "id": "study-2026-12-10-4-s3",
+          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
+        }
+      ]
     },
     {
       "id": "act-2",
@@ -77,7 +194,8 @@
       "title": "Prep for Girlfriend Arriving (21:00)",
       "detail": "Fixed at 19:30.",
       "duration": 75,
-      "fixedTime": "19:30"
+      "fixedTime": "19:30",
+      "steps": []
     }
   ],
   "deadlines": [
@@ -136,6 +254,200 @@
       "date_iso": "2027-03-01",
       "days_left": 81,
       "step": "Document and reflect on your semester empirical research work."
+    }
+  ],
+  "roadmap": [
+    {
+      "id": "w50",
+      "phase": "This Week",
+      "dates": "10 – 13 Dec 2026",
+      "pace": "~12 pages/day + R coding",
+      "focus": "Lock in December assignments & prep Mon/Tue lectures",
+      "items": [
+        {
+          "id": "rm-w50-1",
+          "course": "Quantitative Methods",
+          "chunk": "60m / day (Thu–Fri)",
+          "title": "Build ESS11 bar plot & Part 2 draft for Home Assignment 1 (20%)"
+        },
+        {
+          "id": "rm-w50-2",
+          "course": "Qualitative Methods",
+          "chunk": "12 pp/day (Thu–Sat)",
+          "title": "Read Brinkmann & Kvale Ch. 7 & 9 + revise Working Abroad Interview Guide v2"
+        },
+        {
+          "id": "rm-w50-3",
+          "course": "State, Law & Society",
+          "chunk": "16 pp/day (Fri–Sun)",
+          "title": "Read Curtis Vol. II (Smith pp. 105–119, Marxism pp. 155–180) before Mon 14 Dec lecture"
+        },
+        {
+          "id": "rm-w50-4",
+          "course": "Theories of Society",
+          "chunk": "15 pp total (Sun)",
+          "title": "Read Snow et al. (1980) Social Networks & Movements before Tue 15 Dec Week 9"
+        }
+      ]
+    },
+    {
+      "id": "w51",
+      "phase": "Pre-Break Sprint",
+      "dates": "14 – 20 Dec 2026",
+      "pace": "~10 pages/day + 2 submissions",
+      "focus": "Submit Interview Guide v2 (Fri 18 Dec) & Quant Assignment 1 (Sun 20 Dec)",
+      "items": [
+        {
+          "id": "rm-w51-1",
+          "course": "Quantitative Methods",
+          "chunk": "15 pp (Tue–Wed)",
+          "title": "Read Fogarty Ch. 11–12 (pp. 225–237) before Thu 17 Dec OLS lecture"
+        },
+        {
+          "id": "rm-w51-2",
+          "course": "Qualitative Methods",
+          "chunk": "Final polish",
+          "title": "Submit Interview Guides — 2nd revised version by Fri 18 Dec · 18:00"
+        },
+        {
+          "id": "rm-w51-3",
+          "course": "Quantitative Methods",
+          "chunk": "Final check",
+          "title": "Submit Home Assignment 1 (R script + plot) by Sun 20 Dec · 23:59"
+        },
+        {
+          "id": "rm-w51-4",
+          "course": "Intro to Scientific Work",
+          "chunk": "30m (Sat)",
+          "title": "Review Session 5 slides & pick final 2,000-word paper research question"
+        }
+      ]
+    },
+    {
+      "id": "holiday",
+      "phase": "Christmas Buffer (Light Pace)",
+      "dates": "21 Dec – 6 Jan 2027",
+      "pace": "Optional · ~8 pages every 2nd day",
+      "focus": "Rest well — only light steady reading so January feels calm",
+      "items": [
+        {
+          "id": "rm-hol-1",
+          "course": "Theories of Society",
+          "chunk": "24 pp (3×8 pp)",
+          "title": "Read Granovetter (1978) Threshold Models ahead of Tue 12 Jan"
+        },
+        {
+          "id": "rm-hol-2",
+          "course": "Quantitative Methods",
+          "chunk": "2 chapters (4×10 pp)",
+          "title": "Read Llaudet & Imai Ch. 4–5 (regression) before Thu 7 Jan"
+        },
+        {
+          "id": "rm-hol-3",
+          "course": "Intro to Scientific Work",
+          "chunk": "300 words × 3 days",
+          "title": "Draft outline + first 900 words of your Scientific Work paper"
+        },
+        {
+          "id": "rm-hol-4",
+          "course": "Intro to Study Program",
+          "chunk": "45m once",
+          "title": "Bullet-point outline for Final Written Reflection (due 17 Jan)"
+        }
+      ]
+    },
+    {
+      "id": "w02",
+      "phase": "Back on Campus",
+      "dates": "7 – 13 Jan 2027",
+      "pace": "~14 pages/day + R Assignment 2",
+      "focus": "Quant Assignment 2 coding + Lectures resume",
+      "items": [
+        {
+          "id": "rm-w02-1",
+          "course": "Quantitative Methods",
+          "chunk": "45m / day (Thu–Sun)",
+          "title": "Work on Home Assignment 2: OLS Regression Analysis in R (due 17 Jan)"
+        },
+        {
+          "id": "rm-w02-2",
+          "course": "Theories of Society",
+          "chunk": "10 pp/day (4 days)",
+          "title": "Read Sewell (1996) Historical Events / Bastille (40 pp) before Tue 19 Jan"
+        },
+        {
+          "id": "rm-w02-3",
+          "course": "State, Law & Society",
+          "chunk": "12 pp/day (4 days)",
+          "title": "Read Curtis Vol. II Sec. XIV: Sociology, Psychology & Pluralism (46 pp) for Mon 18 Jan"
+        }
+      ]
+    },
+    {
+      "id": "w03",
+      "phase": "Submission & Exam Prep Week",
+      "dates": "14 – 20 Jan 2027",
+      "pace": "3 deadlines + active recall",
+      "focus": "Finish all January papers & shift into pure exam review",
+      "items": [
+        {
+          "id": "rm-w03-1",
+          "course": "Quantitative Methods",
+          "chunk": "Submit Sun 17 Jan",
+          "title": "Submit Home Assignment 2 (20%) by Sun 17 Jan · 23:59"
+        },
+        {
+          "id": "rm-w03-2",
+          "course": "Intro to Study Program",
+          "chunk": "Submit Sun 17 Jan",
+          "title": "Submit Final Written Reflection by Sun 17 Jan · 23:59"
+        },
+        {
+          "id": "rm-w03-3",
+          "course": "Intro to Scientific Work",
+          "chunk": "Submit Tue 19 Jan",
+          "title": "Submit Homework (panels) & Paper Draft by Tue 19 Jan · 23:59"
+        },
+        {
+          "id": "rm-w03-4",
+          "course": "Quantitative Methods",
+          "chunk": "2×60m R drills",
+          "title": "Timed practice run in R for Thu 21 Jan Final In-Class Assignment (40%)"
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "phase": "Exam Week",
+      "dates": "21 – 27 Jan 2027",
+      "pace": "Focused revision + rest",
+      "focus": "4 written exams across 6 days — keep sleep & short runs steady!",
+      "items": [
+        {
+          "id": "rm-w04-1",
+          "course": "Quantitative Methods",
+          "chunk": "Thu 21 Jan · 10:00",
+          "title": "EXAM: Final In-Class Assignment (40%) — Room Z.0.18"
+        },
+        {
+          "id": "rm-w04-2",
+          "course": "Individuals, Groups & Society",
+          "chunk": "Fri 22 Jan · 16:30",
+          "title": "Revision (14:45) + EXAM: Written Examination — Room HS 4"
+        },
+        {
+          "id": "rm-w04-3",
+          "course": "Theories of Society",
+          "chunk": "Tue 26 Jan · 08:15",
+          "title": "EXAM: First Written Examination (3 essays, 180 min) — Room HS 9"
+        },
+        {
+          "id": "rm-w04-4",
+          "course": "Global Challenges",
+          "chunk": "Tue 26 Jan · 13:30",
+          "title": "EXAM: Written Examination (120 min, 70%) — Room V.1.03"
+        }
+      ]
     }
   ],
   "calendar_events": [
