@@ -1,6 +1,6 @@
 /* ==========================================================================
-   AAU Study Hub — Application Logic, Semester Calendar & Flexible Day Engine
-   Bespoke duotone rounded-stroke SVG icon set (zero basic emojis).
+   AAU Study Hub (v5) — Focus Clock Timer, Step-by-Step Checklists,
+   WS 26/27 Reading Zeitachse, Notifications Bell & Semester Calendar
    ========================================================================== */
 
 const ICONS = {
@@ -8,6 +8,11 @@ const ICONS = {
   calendar: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="4" fill="currentColor" fill-opacity="0.12"/><path d="M8 2.8v3.4M16 2.8v3.4M3.5 9.5h17"/><circle cx="8.5" cy="14" r="1" fill="currentColor"/><circle cx="12" cy="14" r="1" fill="currentColor"/><circle cx="15.5" cy="14" r="1" fill="currentColor"/></svg>`,
   flag: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V4.5" /><path d="M5.5 5h11.2c.8 0 1.2.9.7 1.5L15.2 9l2.2 2.5c.5.6.1 1.5-.7 1.5H5.5V5z" fill="currentColor" fill-opacity="0.15"/></svg>`,
   layers: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L3.5 8l8.5 4.5L20.5 8 12 3.5z" fill="currentColor" fill-opacity="0.16"/><path d="M3.5 12.2l8.5 4.5 8.5-4.5"/><path d="M3.5 16.4l8.5 4.5 8.5-4.5"/></svg>`,
+  bell: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 15.5h11.6c-1.1-1.2-1.8-2.6-1.8-5a4 4 0 1 0-8 0c0 2.4-.7 3.8-1.8 5z" fill="currentColor" fill-opacity="0.14"/><path d="M9.8 18.5a2.4 2.4 0 0 0 4.4 0"/></svg>`,
+  clock: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity="0.13"/><path d="M12 7.5v4.8l3.2 2"/></svg>`,
+  play: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 6.2c0-1 1.1-1.6 1.9-1.1l8.6 5.8c.7.5.7 1.7 0 2.2l-8.6 5.8c-.8.5-1.9-.1-1.9-1.1V6.2z"/></svg>`,
+  pause: `<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5.5" width="4" height="13" rx="1.5"/><rect x="13.5" y="5.5" width="4" height="13" rx="1.5"/></svg>`,
+  listCheck: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7.5l1.8 1.8 3.2-3.3M4.5 14.5l1.8 1.8 3.2-3.3M12 7.5h7.5M12 14.5h7.5M12 19.5h5"/></svg>`,
   book: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5.5A2.5 2.5 0 0 1 7 3h11.5v16.5H7a2.5 2.5 0 0 0-2.5 2V5.5z" fill="currentColor" fill-opacity="0.13"/><path d="M18.5 19.5H7a2.5 2.5 0 0 1 0-5h11.5"/></svg>`,
   run: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14.5" cy="5" r="2" fill="currentColor" fill-opacity="0.22"/><path d="M9.5 10.5l2.5-2 3 2.5 3.5-.5"/><path d="M12 8.5l-1.5 5 3.5 2.5 1 4.5"/><path d="M10.5 13.5L7 17.5l-2.5-.5"/></svg>`,
   dumbbell: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8.5" width="3.2" height="7" rx="1.4" fill="currentColor" fill-opacity="0.18"/><rect x="17.8" y="8.5" width="3.2" height="7" rx="1.4" fill="currentColor" fill-opacity="0.18"/><path d="M6.2 12h11.6M8.2 7v10M15.8 7v10"/></svg>`,
@@ -48,133 +53,69 @@ const COURSE_VISUALS = {
   '816.211': { icon: 'campus',  bg: '#E3F3F1', ink: '#1E615B' },
 };
 
+const PALETTE_CONFETTI = {
+  sage:    ['#2E6B4B', '#6DB08A', '#F2C166', '#6A9BC3', '#C98AD8'],
+  sky:     ['#256485', '#68A8C9', '#F2C166', '#6DB08A', '#E8927C'],
+  apricot: ['#B55438', '#E8927C', '#F2C166', '#6DB08A', '#7D6EC7'],
+  iris:    ['#5B4BA8', '#988AE0', '#F2C166', '#68A8C9', '#6DB08A'],
+};
+
+const RING_ENCOURAGEMENTS = [
+  'Steady rhythm beats marathon cramming.',
+  'Every 15-minute sprint counts.',
+  'Good energy today, Friedrich.',
+  'Progress over perfection — keep moving.',
+  'Uni + sport + life in balance.',
+];
+
 const FALLBACK_PLAN = window.__EMBEDDED_PLAN__ || {
   date_label: 'Thursday, 10 December 2026',
   date_iso: '2026-12-10',
   synced_label: 'Synced with AAU Moodle & Syllabi',
-  fresh_upload: {
-    date: 'Dec 9',
-    course: 'Introduction to Scientific Work',
-    filename: '5session introduction to scientific work (1).pdf',
-    master_doc_url: 'https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit',
-  },
-  blocks: [
-    {
-      id: 'uni-816232-2026-12-10',
-      kind: 'uni',
-      icon: 'chart',
-      course: 'Quantitative Methods',
-      title: 'Session 5: Bivariate Analysis & Linear Regressions',
-      detail: 'Lecture · Room Z.0.19 / Z.0.18 (auto-extracted from syllabus)',
-      duration: 195,
-      fixedTime: '08:15',
-    },
-    {
-      id: 'study-2026-12-10-1',
-      kind: 'study',
-      icon: 'chart',
-      course: 'Quantitative Methods',
-      title: 'Assignment 1 in R (20%)',
-      detail: 'Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R.',
-      duration: 60,
-      fixedTime: '',
-    },
-    {
-      id: 'study-2026-12-10-2',
-      kind: 'study',
-      icon: 'mic',
-      course: 'Qualitative Methods',
-      title: 'Interview Guides — 2nd (revised) version',
-      detail: 'Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9.',
-      duration: 60,
-      fixedTime: '',
-    },
-    {
-      id: 'study-2026-12-10-3',
-      kind: 'study',
-      icon: 'globe',
-      course: 'Global Challenges',
-      title: 'Review Week 8 Slides & Research Clinic 4',
-      detail: 'Summarize key concepts from Week8_Challenges.pdf for your notes.',
-      duration: 50,
-      fixedTime: '',
-    },
-    {
-      id: 'study-2026-12-10-4',
-      kind: 'study',
-      icon: 'campus',
-      course: 'Intro to Study Program',
-      title: 'Early Prep: Final Written Reflection',
-      detail: 'Outline reflection notes & reading takeaways from ISP Day 1–3 handouts.',
-      duration: 40,
-      fixedTime: '',
-    },
-  ],
-  deadlines: [
-    { course: 'Qualitative Methods', title: 'Interview Guides — 2nd (revised) version', due: 'Fri, 18 Dec 2026 · 18:00', date_iso: '2026-12-18', days_left: 8, step: 'Polish question sequence & ethics prompts using Brinkmann & Kvale Ch. 7 & 9.' },
-    { course: 'Quantitative Methods', title: 'Home Assignment 1 (20%)', due: 'Sun, 20 Dec 2026 · 23:59', date_iso: '2026-12-20', days_left: 10, step: 'Complete R analysis using Assignment 1 Template.R and ESS11 dataset.' },
-    { course: 'Quantitative Methods', title: 'Home Assignment 2: Regression Analysis (20%)', due: 'Sun, 17 Jan 2027 · 23:59', date_iso: '2027-01-17', days_left: 38, step: 'Submit R Markdown / R syntax covering OLS regression diagnostics.' },
-    { course: 'Intro to Study Program', title: 'Final Written Reflection', due: 'Sun, 17 Jan 2027 · 23:59', date_iso: '2027-01-17', days_left: 38, step: 'Draft key study-program reflection points & link to ISP Day 1–3 handouts.' },
-    { course: 'Intro to Scientific Work', title: 'Homework (panels) session 5th', due: 'Tue, 19 Jan 2027 · 23:59', date_iso: '2027-01-19', days_left: 40, step: 'Review Session 5 slides uploaded Dec 9 and prepare panel notes.' },
-    { course: 'Intro to Scientific Work', title: 'Your paper here!', due: 'Tue, 19 Jan 2027 · 23:59', date_iso: '2027-01-19', days_left: 40, step: 'Draft paper outline, research question, and bibliography.' },
-    { course: 'Qualitative Methods', title: 'Qualitative Methods Term Paper', due: 'Mon, 01 Mar 2027 · 23:59', date_iso: '2027-03-01', days_left: 81, step: 'Document and reflect on your semester empirical research work.' },
-  ],
-  calendar_events: [
-    { id: 'uni-816232-2026-12-10', date: '2026-12-10', start: '08:15', end: '11:30', type: 'lecture', course: 'Quantitative Methods', course_code: '816.232', title: 'Session 5: Bivariate Analysis & Linear Regressions', room: 'Z.0.19 / Z.0.18' },
-    { id: 'uni-816222-2026-12-14', date: '2026-12-14', start: '10:00', end: '13:15', type: 'lecture', course: 'State, Law & Society', course_code: '816.222', title: 'Lecture 5: Political Economy, Revolution & Religion (Smith to Lenin)', room: 'HS 11' },
-    { id: 'uni-816221-2026-12-15', date: '2026-12-15', start: '08:15', end: '09:45', type: 'lecture', course: 'Theories of Society & Change', course_code: '816.221', title: 'Week 9: Collective Action — Why Do People Participate?', room: 'HS 3' },
-    { id: 'uni-816213-2026-12-15', date: '2026-12-15', start: '13:30', end: '15:00', type: 'lecture', course: 'Global Challenges', course_code: '816.213', title: 'Research Clinic IV', room: 'V.1.03' },
-    { id: 'uni-816211-2026-12-16', date: '2026-12-16', start: '11:45', end: '15:00', type: 'lecture', course: 'Intro to Study Program', course_code: '816.211', title: 'Social Sciences Changing the World & Career Paths', room: 'AAU Campus (check Moodle vs Fri 18 Dec)' },
-    { id: 'uni-816232-2026-12-17', date: '2026-12-17', start: '08:15', end: '11:30', type: 'lecture', course: 'Quantitative Methods', course_code: '816.232', title: 'Session 6: Multivariate Linear Regressions & OLS Assumptions', room: 'Z.0.19 / Z.0.18' },
-    { id: 'dl-2026-12-18', date: '2026-12-18', start: '18:00', end: '', type: 'deadline', course: 'Qualitative Methods', title: 'Due: Interview Guides — 2nd (revised) version', room: 'Submit via Moodle' },
-    { id: 'dl-2026-12-20', date: '2026-12-20', start: '23:59', end: '', type: 'deadline', course: 'Quantitative Methods', title: 'Due: Home Assignment 1 (20%)', room: 'R Markdown / R syntax via Moodle' },
-    { id: 'uni-816232-2027-01-07', date: '2027-01-07', start: '08:15', end: '11:30', type: 'lecture', course: 'Quantitative Methods', course_code: '816.232', title: 'Session 7: Regression Applications & Guest Talks', room: 'Z.0.19 / Z.0.18' },
-    { id: 'uni-816223-2027-01-08', date: '2027-01-08', start: '14:45', end: '18:00', type: 'lecture', course: 'Individuals, Groups & Society', course_code: '816.223', title: 'Groups, Power & Deviance', room: 'S.2.05' },
-    { id: 'uni-816221-2027-01-12', date: '2027-01-12', start: '08:15', end: '09:45', type: 'lecture', course: 'Theories of Society & Change', course_code: '816.221', title: 'Week 10: Thresholds, Protest Waves & Revolutions', room: 'HS 3' },
-    { id: 'uni-816213-2027-01-12', date: '2027-01-12', start: '13:30', end: '15:00', type: 'lecture', course: 'Global Challenges', course_code: '816.213', title: 'Research Clinic V', room: 'V.1.03' },
-    { id: 'uni-816231-2027-01-13', date: '2027-01-13', start: '10:00', end: '13:15', type: 'lecture', course: 'Qualitative Methods', course_code: '816.231', title: 'Session 6: Research Design & Data Analysis I', room: 'AAU Campus' },
-    { id: 'uni-816223-2027-01-15', date: '2027-01-15', start: '14:45', end: '18:00', type: 'lecture', course: 'Individuals, Groups & Society', course_code: '816.223', title: 'Back-up Session & Review', room: 'HS 3' },
-    { id: 'dl-2027-01-17-qm2', date: '2027-01-17', start: '23:59', end: '', type: 'deadline', course: 'Quantitative Methods', title: 'Due: Home Assignment 2 — Regression Analysis (20%)', room: 'Submit via Moodle' },
-    { id: 'dl-2027-01-17-isp', date: '2027-01-17', start: '23:59', end: '', type: 'deadline', course: 'Intro to Study Program', title: 'Due: Final Written Reflection', room: 'Submit via Moodle' },
-    { id: 'uni-816222-2027-01-18', date: '2027-01-18', start: '10:00', end: '13:15', type: 'lecture', course: 'State, Law & Society', course_code: '816.222', title: 'Lecture 6: Modern Politics — Sociology, Psychology & Pluralism', room: 'HS 11' },
-    { id: 'uni-816221-2027-01-19', date: '2027-01-19', start: '08:15', end: '09:45', type: 'lecture', course: 'Theories of Society & Change', course_code: '816.221', title: 'Week 11: Critical Events & Social Transformation', room: 'HS 3' },
-    { id: 'uni-816213-2027-01-19', date: '2027-01-19', start: '13:30', end: '15:00', type: 'lecture', course: 'Global Challenges', course_code: '816.213', title: 'Research Clinic VI', room: 'V.1.03' },
-    { id: 'dl-2027-01-19-sw', date: '2027-01-19', start: '23:59', end: '', type: 'deadline', course: 'Intro to Scientific Work', title: 'Due: Homework (panels) & Paper Draft', room: 'Submit via Moodle' },
-    { id: 'exam-816232-2027-01-21', date: '2027-01-21', start: '10:00', end: '11:30', type: 'exam', course: 'Quantitative Methods', course_code: '816.232', title: 'EXAM: Final In-Class Assignment (40%)', room: 'Z.0.18' },
-    { id: 'uni-816223-2027-01-22-rev', date: '2027-01-22', start: '14:45', end: '16:15', type: 'lecture', course: 'Individuals, Groups & Society', course_code: '816.223', title: 'Exam Revision Session', room: 'HS 4' },
-    { id: 'exam-816223-2027-01-22', date: '2027-01-22', start: '16:30', end: '18:00', type: 'exam', course: 'Individuals, Groups & Society', course_code: '816.223', title: 'EXAM: Written Examination', room: 'HS 4' },
-    { id: 'uni-816212-2027-01-25', date: '2027-01-25', start: '10:00', end: '13:15', type: 'lecture', course: 'Intro to Scientific Work', course_code: '816.212', title: 'Session 6: Integrity, AI & Peer Feedback (verify clock time)', room: 'AAU Campus' },
-    { id: 'exam-816221-2027-01-26', date: '2027-01-26', start: '08:15', end: '11:15', type: 'exam', course: 'Theories of Society & Change', course_code: '816.221', title: 'EXAM: First Written Examination (180 min)', room: 'HS 9' },
-    { id: 'exam-816213-2027-01-26', date: '2027-01-26', start: '13:30', end: '15:30', type: 'exam', course: 'Global Challenges', course_code: '816.213', title: 'EXAM: Written Examination (120 min, 70%)', room: 'V.1.03' },
-    { id: 'uni-816231-2027-01-27', date: '2027-01-27', start: '10:00', end: '13:15', type: 'lecture', course: 'Qualitative Methods', course_code: '816.231', title: 'Session 7: Writing Up Qualitative Research & Closing Discussion', room: 'AAU Campus' },
-    { id: 'dl-2027-03-01', date: '2027-03-01', start: '23:59', end: '', type: 'deadline', course: 'Qualitative Methods', title: 'Due: Qualitative Methods Term Paper', room: 'Empirical research documentation & reflection' },
-  ],
-  courses: [
-    { code: '816.231', name: 'Qualitative Methods', files: 15, latest: '7-8_Presentation_Merz_QualMethods.pdf', doc: 'https://docs.google.com/document/d/1wduZeebFl82u6fUG5Lxd31th66zym5lhjMRiqzAGO-s/edit', folder: 'https://drive.google.com/drive/folders/1_9WO9QjclMgENUHL3mwQ0UiD5B-A5wzZ' },
-    { code: '816.232', name: 'Quantitative Methods', files: 19, latest: 'QM Slides Day 4 Handout.pdf', doc: 'https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit', folder: 'https://drive.google.com/drive/folders/19TxVbzCbO5mLZdtpChsLXfLdqPFmU1Fj' },
-    { code: '816.212', name: 'Intro to Scientific Work', files: 7, latest: '5session introduction to scientific work (1).pdf', doc: 'https://docs.google.com/document/d/1QDFuU0Yid3xmqeTL4Qg18XdTvIZ4fh4-Fx7AMBE6B-A/edit', folder: 'https://drive.google.com/drive/folders/1VS1ZGTxUPhenXB6RBmm6gugil4_2Tqvh' },
-    { code: '816.213', name: 'Global Challenges', files: 18, latest: 'Week8_Challenges.pdf', doc: 'https://docs.google.com/document/d/1Jom-09a0TL4MtWQ7UcZzb8iYPixwpmmfcb66ZmFsVJE/edit', folder: 'https://drive.google.com/drive/folders/1z-GNw5OBIOQD3MLeip3zjKO8Nn-TP52B' },
-    { code: '816.221', name: 'Theories of Society & Change', files: 9, latest: 'Week8_Theory.pdf', doc: 'https://docs.google.com/document/d/1qJYbODeOphxV5aiyCoyF9Kyau4h0JAyYdEEVqJzO-X4/edit', folder: 'https://drive.google.com/drive/folders/1T-1K7ZlXckpyeLwej4lx21-GShPAJUFR' },
-    { code: '816.222', name: 'State, Law & Society', files: 7, latest: 'Beyond Liberalism - Presentation.pdf', doc: 'https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit', folder: 'https://drive.google.com/drive/folders/1ejnCbHY9etm8T40LSmjeJKOpHDGDH-Zg' },
-    { code: '816.223', name: 'Individuals, Groups & Society', files: 4, latest: '3_26.11.20_Development II_attachment.pdf', doc: 'https://docs.google.com/document/d/1DAIfAtFISca04idtGTlniFBraHuQz3IxjNXcddpoLVc/edit', folder: 'https://drive.google.com/drive/folders/1f1l3De7nxvR7ZvUUCRxPcPRvLEXa58hP' },
-    { code: '816.211', name: 'Intro to Study Program', files: 8, latest: 'ISP Slides Day 3 Handout To Share.pdf', doc: 'https://docs.google.com/document/d/1Y8qQJFH1k5FZzjgKUJ_-jYppgseH2HezpV7ExI2IEVw/edit', folder: 'https://drive.google.com/drive/folders/1VcncV5E428HJ6p_rdlDhkaW9kslZgSt-' },
-  ],
+  fresh_upload: null,
+  notifications: [],
+  blocks: [],
+  deadlines: [],
+  roadmap: [],
+  calendar_events: [],
+  courses: [],
 };
 
-const STORE_KEY = 'aau_study_hub_m3_v3';
+const STORE_KEY = 'aau_study_hub_m3_v5';
+const SEMESTER_STORE_KEY = 'aau_study_hub_semester_v1';
+
 let planData = structuredClone(FALLBACK_PLAN);
 
 let uiState = {
   palette: 'sage',
   view: 'today',
-  pace: 'normal',        // 'light' | 'normal' | 'deep'
+  planSub: 'zeitachse',   // 'zeitachse' | 'deadlines'
+  pace: 'normal',         // 'light' | 'normal' | 'deep'
   doneMap: {},
-  skippedIds: [],        // IDs of default blocks skipped for today
-  durationOverrides: {}, // blockId -> custom duration in minutes
+  stepDoneMap: {},        // stepId -> boolean
+  customStepsByBlock: {}, // blockId -> [{id, text}]
+  expandedBlocks: {},     // blockId -> boolean
+  skippedIds: [],
+  durationOverrides: {},
   customActivities: [],
+  trackedSecondsToday: 0,
+  seenNotifIds: [],
+  roadmapDoneMap: {},     // persisted across the whole semester!
   calYear: 2026,
-  calMonth: 11,          // 0-indexed (11 = December)
+  calMonth: 11,
   calSelectedDate: '2026-12-10',
+};
+
+let timerState = {
+  blockId: null,
+  title: 'Focused Study Sprint',
+  blockDurationMin: 25,
+  mode: 'block',       // 'block' | 'pomo'
+  phase: 'focus',      // 'focus' | 'break'
+  totalSec: 25 * 60,
+  remainingSec: 25 * 60,
+  running: false,
+  intervalId: null,
 };
 
 function hydrateIcons(root = document) {
@@ -190,13 +131,23 @@ function loadUiState(dateIso) {
     if (saved) {
       uiState.palette = saved.palette || 'sage';
       uiState.view = saved.view || 'today';
+      uiState.planSub = saved.planSub || 'zeitachse';
+      uiState.seenNotifIds = Array.isArray(saved.seenNotifIds) ? saved.seenNotifIds : [];
       if (saved.dateIso === dateIso) {
         uiState.pace = saved.pace || 'normal';
         uiState.doneMap = saved.doneMap || {};
+        uiState.stepDoneMap = saved.stepDoneMap || {};
+        uiState.customStepsByBlock = saved.customStepsByBlock || {};
+        uiState.expandedBlocks = saved.expandedBlocks || {};
         uiState.skippedIds = Array.isArray(saved.skippedIds) ? saved.skippedIds : [];
         uiState.durationOverrides = saved.durationOverrides || {};
         uiState.customActivities = Array.isArray(saved.customActivities) ? saved.customActivities : [];
+        uiState.trackedSecondsToday = Number(saved.trackedSecondsToday || 0);
       }
+    }
+    const sem = JSON.parse(localStorage.getItem(SEMESTER_STORE_KEY) || 'null');
+    if (sem && sem.roadmapDoneMap) {
+      uiState.roadmapDoneMap = sem.roadmapDoneMap;
     }
   } catch (e) {}
 
@@ -216,12 +167,22 @@ function saveUiState() {
         dateIso: planData.date_iso,
         palette: uiState.palette,
         view: uiState.view,
+        planSub: uiState.planSub,
         pace: uiState.pace,
         doneMap: uiState.doneMap,
+        stepDoneMap: uiState.stepDoneMap,
+        customStepsByBlock: uiState.customStepsByBlock,
+        expandedBlocks: uiState.expandedBlocks,
         skippedIds: uiState.skippedIds,
         durationOverrides: uiState.durationOverrides,
         customActivities: uiState.customActivities,
+        trackedSecondsToday: uiState.trackedSecondsToday,
+        seenNotifIds: uiState.seenNotifIds,
       })
+    );
+    localStorage.setItem(
+      SEMESTER_STORE_KEY,
+      JSON.stringify({ roadmapDoneMap: uiState.roadmapDoneMap })
     );
   } catch (e) {}
 }
@@ -231,28 +192,13 @@ function showToast(msg) {
   el.textContent = msg;
   el.classList.add('is-visible');
   clearTimeout(showToast._t);
-  showToast._t = setTimeout(() => el.classList.remove('is-visible'), 2300);
+  showToast._t = setTimeout(() => el.classList.remove('is-visible'), 2500);
 }
-
-const PALETTE_CONFETTI = {
-  sage:    ['#2E6B4B', '#6DB08A', '#F2C166', '#6A9BC3', '#C98AD8'],
-  sky:     ['#256485', '#68A8C9', '#F2C166', '#6DB08A', '#E8927C'],
-  apricot: ['#B55438', '#E8927C', '#F2C166', '#6DB08A', '#7D6EC7'],
-  iris:    ['#5B4BA8', '#988AE0', '#F2C166', '#68A8C9', '#6DB08A'],
-};
-
-const RING_ENCOURAGEMENTS = [
-  'Steady rhythm beats marathon cramming.',
-  'Every 15-minute sprint counts.',
-  'Good energy today, Friedrich.',
-  'Progress over perfection — keep moving.',
-  'Uni + sport + life in balance.',
-];
 
 function triggerAnim(el, className, durationMs = 650) {
   if (!el) return;
   el.classList.remove(className);
-  void el.offsetWidth; // Force reflow so re-tapping replays smoothly
+  void el.offsetWidth;
   el.classList.add(className);
   clearTimeout(el._animT);
   el._animT = setTimeout(() => el.classList.remove(className), durationMs);
@@ -269,7 +215,7 @@ function burstConfetti(originEl, count = 12) {
     const dot = document.createElement('span');
     dot.className = 'confetti-dot';
     const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.45;
-    const dist = 34 + Math.random() * 44;
+    const dist = 30 + Math.random() * 44;
     const dx = Math.cos(angle) * dist;
     const dy = Math.sin(angle) * dist - 14;
     const isPill = i % 2 === 0;
@@ -285,6 +231,219 @@ function burstConfetti(originEl, count = 12) {
     setTimeout(() => dot.remove(), 760);
   }
 }
+
+function playChime() {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    const ctx = new AudioCtx();
+    [523.25, 659.25, 783.99].forEach((freq, i) => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = freq;
+      const t0 = ctx.currentTime + i * 0.14;
+      gain.gain.setValueAtTime(0.001, t0);
+      gain.gain.exponentialRampToValueAtTime(0.14, t0 + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.52);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(t0);
+      osc.stop(t0 + 0.55);
+    });
+  } catch (e) {}
+}
+
+function notifyTimerDone(title, body) {
+  playChime();
+  if (navigator.vibrate) {
+    try { navigator.vibrate([180, 90, 180]); } catch (e) {}
+  }
+  if ('Notification' in window && Notification.permission === 'granted') {
+    try {
+      new Notification(title, { body, icon: './icon.svg' });
+    } catch (e) {}
+  }
+}
+
+/* ==========================================================================
+   Notifications Bell & Drawer
+   ========================================================================== */
+
+function renderNotifications() {
+  const notifs = planData.notifications || [];
+  const seen = new Set(uiState.seenNotifIds);
+  const hasUnread = notifs.some((n) => !seen.has(n.id));
+  const dot = document.getElementById('notif-dot');
+  if (dot) dot.classList.toggle('is-hidden', !hasUnread);
+
+  const permBtn = document.getElementById('btn-enable-browser-notif');
+  if (permBtn) {
+    if (!('Notification' in window)) {
+      permBtn.textContent = 'Calendar alerts active';
+      permBtn.disabled = true;
+    } else if (Notification.permission === 'granted') {
+      permBtn.textContent = 'Timer alerts ON';
+    } else if (Notification.permission === 'denied') {
+      permBtn.textContent = 'Blocked in browser';
+    } else {
+      permBtn.textContent = 'Enable timer alerts';
+    }
+  }
+
+  const host = document.getElementById('notif-list');
+  if (!host) return;
+  if (!notifs.length) {
+    host.innerHTML = `<div class="cal-empty">No new alerts right now. Daily sync runs at 07:00 CET.</div>`;
+    return;
+  }
+  host.innerHTML = notifs
+    .map(
+      (n) => `
+      <div class="notif-item">
+        <div style="min-width:0">
+          <div class="notif-title">${n.title}</div>
+          <p class="notif-body">${n.body}</p>
+          ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener" class="link-pill is-primary" style="margin-top:8px">Open Master Doc ${ICONS.arrowUpRight}</a>` : ''}
+        </div>
+        <span class="notif-time">${n.time || ''}</span>
+      </div>
+    `
+    )
+    .join('');
+}
+
+/* ==========================================================================
+   Focus Clock / Study Timer
+   ========================================================================== */
+
+function formatMMSS(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+}
+
+function updateTrackedMetric() {
+  const mins = Math.floor(uiState.trackedSecondsToday / 60);
+  const el = document.getElementById('metric-logged');
+  if (el) {
+    el.textContent = mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}m tracked` : `${mins}m tracked`;
+  }
+}
+
+function renderTimerUi() {
+  const clockEl = document.getElementById('timer-clock');
+  const ringEl = document.getElementById('timer-ring');
+  const phaseEl = document.getElementById('timer-phase-label');
+  const kickerEl = document.getElementById('timer-kicker');
+  const titleEl = document.getElementById('timer-task-title');
+  const toggleBtn = document.getElementById('btn-timer-toggle');
+
+  if (!clockEl) return;
+  clockEl.textContent = formatMMSS(timerState.remainingSec);
+  const frac = timerState.totalSec > 0 ? timerState.remainingSec / timerState.totalSec : 0;
+  const circ = 314.16;
+  ringEl.style.strokeDashoffset = String(circ * (1 - frac));
+  phaseEl.textContent = timerState.phase === 'break' ? 'Break' : 'Focus';
+  kickerEl.textContent = timerState.running
+    ? (timerState.phase === 'break' ? 'Pomodoro Break · Running' : 'Focus Timer · Running')
+    : 'Focus Timer · Paused';
+  titleEl.textContent = timerState.title;
+
+  toggleBtn.innerHTML = timerState.running
+    ? `<span class="btn-icon">${ICONS.pause}</span><span>Pause</span>`
+    : `<span class="btn-icon">${ICONS.play}</span><span>Start</span>`;
+
+  document.querySelectorAll('[data-timer-mode]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.timerMode === timerState.mode);
+  });
+  updateTrackedMetric();
+}
+
+function stopTimerInterval() {
+  if (timerState.intervalId) {
+    clearInterval(timerState.intervalId);
+    timerState.intervalId = null;
+  }
+  timerState.running = false;
+}
+
+function loadBlockIntoTimer(block, autoStart = false) {
+  stopTimerInterval();
+  timerState.blockId = block ? block.id : null;
+  timerState.title = block ? `${block.course ? block.course + ' — ' : ''}${block.title}` : 'Focused Study Sprint';
+  timerState.blockDurationMin = block ? Math.max(15, Number(block.duration || 45)) : 25;
+  timerState.phase = 'focus';
+  const mins = timerState.mode === 'pomo' ? 25 : timerState.blockDurationMin;
+  timerState.totalSec = mins * 60;
+  timerState.remainingSec = mins * 60;
+
+  const card = document.getElementById('timer-card');
+  card.classList.remove('is-hidden');
+  card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  renderTimerUi();
+  if (autoStart) toggleTimerRunning();
+}
+
+function setTimerMode(mode) {
+  stopTimerInterval();
+  timerState.mode = mode;
+  timerState.phase = 'focus';
+  const mins = mode === 'pomo' ? 25 : timerState.blockDurationMin;
+  timerState.totalSec = mins * 60;
+  timerState.remainingSec = mins * 60;
+  renderTimerUi();
+  showToast(mode === 'pomo' ? 'Switched to 25 / 5 Pomodoro.' : `Switched to full block (${mins} min).`);
+}
+
+function toggleTimerRunning() {
+  if (timerState.running) {
+    stopTimerInterval();
+    renderTimerUi();
+    return;
+  }
+  timerState.running = true;
+  timerState.intervalId = setInterval(() => {
+    if (timerState.remainingSec > 0) {
+      timerState.remainingSec -= 1;
+      if (timerState.phase === 'focus') {
+        uiState.trackedSecondsToday += 1;
+        if (uiState.trackedSecondsToday % 15 === 0) saveUiState();
+      }
+      renderTimerUi();
+    } else {
+      stopTimerInterval();
+      saveUiState();
+      const card = document.getElementById('timer-card');
+      burstConfetti(card, 18);
+      if (timerState.mode === 'pomo' && timerState.phase === 'focus') {
+        notifyTimerDone('25 min Focus complete!', 'Take a 5-minute stretch break.');
+        timerState.phase = 'break';
+        timerState.totalSec = 5 * 60;
+        timerState.remainingSec = 5 * 60;
+        renderTimerUi();
+        showToast('Focus sprint done — 5 min break ready!');
+      } else if (timerState.mode === 'pomo' && timerState.phase === 'break') {
+        notifyTimerDone('Break over!', 'Ready for the next 25-minute focus sprint.');
+        timerState.phase = 'focus';
+        timerState.totalSec = 25 * 60;
+        timerState.remainingSec = 25 * 60;
+        renderTimerUi();
+        showToast('Break finished — ready for next sprint!');
+      } else {
+        notifyTimerDone('Study block finished!', timerState.title);
+        showToast('Timer complete — tap Finish & Check Off!');
+        renderTimerUi();
+      }
+    }
+  }, 1000);
+  renderTimerUi();
+}
+
+/* ==========================================================================
+   Palette, Views & Flexible Day Engine
+   ========================================================================== */
 
 function setPalette(name, fromClick = false) {
   uiState.palette = name;
@@ -322,12 +481,26 @@ function setView(viewName, fromClick = false) {
     if (panel) panel.classList.toggle('is-hidden', v !== viewName);
   });
   if (viewName === 'calendar') renderCalendar();
+  if (viewName === 'deadlines') setPlanSub(uiState.planSub);
+  saveUiState();
+}
+
+function setPlanSub(subName) {
+  uiState.planSub = subName;
+  document.querySelectorAll('[data-plan-sub]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.planSub === subName);
+  });
+  const z = document.getElementById('subview-zeitachse');
+  const d = document.getElementById('subview-deadlines');
+  if (z && d) {
+    z.classList.toggle('is-hidden', subName !== 'zeitachse');
+    d.classList.toggle('is-hidden', subName !== 'deadlines');
+  }
   saveUiState();
 }
 
 function setPace(pace) {
   uiState.pace = pace;
-  // Clear manual study overrides so pace change takes immediate, obvious effect
   Object.keys(uiState.durationOverrides).forEach((id) => {
     if (id.startsWith('study-')) delete uiState.durationOverrides[id];
   });
@@ -338,7 +511,7 @@ function setPace(pace) {
   renderToday();
   if (uiState.view === 'calendar') renderCalendar();
   const labels = {
-    light: 'Lighter study pace active — blocks trimmed for more breathing room.',
+    light: 'Lighter study pace active — blocks trimmed for breathing room.',
     normal: 'Balanced study pace active.',
     deep: 'Focused study pace active — extended study blocks.',
   };
@@ -363,24 +536,21 @@ function effectiveDuration(block) {
   }
   const base = Number(block.duration || 45);
   if (block.kind !== 'study') return base;
-  if (uiState.pace === 'light') {
-    return Math.max(20, Math.round((base * 0.65) / 5) * 5);
-  }
-  if (uiState.pace === 'deep') {
-    return Math.min(120, Math.round((base * 1.3) / 5) * 5);
-  }
+  if (uiState.pace === 'light') return Math.max(20, Math.round((base * 0.65) / 5) * 5);
+  if (uiState.pace === 'deep') return Math.min(120, Math.round((base * 1.3) / 5) * 5);
   return base;
 }
 
-/**
- * Weave fixed-time events (e.g. auto-extracted AAU lectures) with flexible
- * sport/break resets and study blocks cleanly across the day.
- */
+function getStepsForBlock(block) {
+  const base = Array.isArray(block.steps) ? block.steps : [];
+  const custom = Array.isArray(uiState.customStepsByBlock[block.id]) ? uiState.customStepsByBlock[block.id] : [];
+  return [...base, ...custom];
+}
+
 function buildSchedule() {
   const skippedSet = new Set(uiState.skippedIds);
   const defaultBlocks = (planData.blocks || []).filter((b) => !skippedSet.has(b.id));
 
-  // On Lighter pace, also trim the lowest-priority 4th study block automatically unless user already has <=2 study blocks
   let studySeen = 0;
   const filteredDefaults = defaultBlocks.filter((b) => {
     if (b.kind === 'study') {
@@ -390,10 +560,7 @@ function buildSchedule() {
     return true;
   });
 
-  const combined = [
-    ...filteredDefaults,
-    ...(uiState.customActivities || []),
-  ];
+  const combined = [...filteredDefaults, ...(uiState.customActivities || [])];
 
   const fixed = [];
   const flexStudy = [];
@@ -413,7 +580,6 @@ function buildSchedule() {
 
   fixed.sort((a, b) => a.startMin - b.startMin);
 
-  // Interleave flexible study blocks with flexible sport/breaks (2 study -> 1 active reset)
   const flexQueue = [];
   let si = 0, li = 0;
   while (si < flexStudy.length || li < flexLife.length) {
@@ -425,7 +591,7 @@ function buildSchedule() {
   }
 
   const placed = [...fixed];
-  let cursor = 9 * 60; // 09:00 default start
+  let cursor = 9 * 60;
 
   function overlapsFixed(start, end) {
     return fixed.find((f) => start < f.endMin + 10 && end + 10 > f.startMin);
@@ -434,10 +600,7 @@ function buildSchedule() {
   flexQueue.forEach((item) => {
     const dur = item.duration;
     while (true) {
-      // Natural lunch pause around 12:30–13:30 if free
-      if (cursor >= 12 * 60 + 20 && cursor < 13 * 60 + 30) {
-        cursor = 13 * 60 + 30;
-      }
+      if (cursor >= 12 * 60 + 20 && cursor < 13 * 60 + 30) cursor = 13 * 60 + 30;
       const blocker = overlapsFixed(cursor, cursor + dur);
       if (!blocker) {
         placed.push({ ...item, startMin: cursor, endMin: cursor + dur });
@@ -472,6 +635,7 @@ function renderToday() {
   const lifeMins = schedule.filter((b) => b.kind === 'sport' || b.kind === 'break').reduce((s, b) => s + b.duration, 0);
 
   document.getElementById('metric-study').textContent = `${(studyMins / 60).toFixed(1)}h study`;
+  updateTrackedMetric();
   const uniEl = document.getElementById('metric-uni');
   if (uniEl) {
     uniEl.parentElement.classList.toggle('is-hidden', uniMins === 0);
@@ -503,7 +667,6 @@ function renderToday() {
     ? `Next deadline in ${nextDl.days_left} days — ${nextDl.course}`
     : 'No urgent deadlines — great day to stay ahead';
 
-  // Restore skipped pill
   const restoreBtn = document.getElementById('btn-restore-skipped');
   if (restoreBtn) {
     const skippedCount = uiState.skippedIds.length;
@@ -511,7 +674,6 @@ function renderToday() {
     restoreBtn.textContent = `Restore ${skippedCount} skipped`;
   }
 
-  // Fresh upload banner
   const bannerHost = document.getElementById('fresh-upload-banner');
   const fu = planData.fresh_upload;
   if (fu && fu.filename) {
@@ -544,43 +706,147 @@ function renderToday() {
     const iconSvg = ICONS[b.icon] || ICONS[km.icon] || ICONS.book;
     const isCustom = uiState.customActivities.some((c) => c.id === b.id);
     const canAdjustDur = b.kind !== 'uni' || isCustom;
+    const steps = getStepsForBlock(b);
+    const stepsDone = steps.filter((s) => uiState.stepDoneMap[s.id]).length;
+    const isExpanded = Boolean(uiState.expandedBlocks[b.id]);
+    const showTools = b.kind === 'study' || steps.length > 0;
 
     const card = document.createElement('article');
-    card.className = `block-card${b.done ? ' is-done' : ''}`;
+    card.className = `block-card${b.done ? ' is-done' : ''}${showTools ? ' has-steps' : ''}`;
     card.innerHTML = `
-      <div class="block-main">
-        <div class="block-icon" style="background:${km.bg}; color:${km.ink};">
-          ${b.done ? ICONS.check : iconSvg}
-        </div>
-        <div class="block-content">
-          <div class="block-meta">
-            <span class="time-tag">${b.timeLabel}</span>
-            <span class="cat-tag" style="background:${km.bg}; color:${km.ink};">${b.course || km.label}</span>
-            <span class="dur-tag">${b.duration} min</span>
+      <div class="block-top-row">
+        <div class="block-main">
+          <div class="block-icon" style="background:${km.bg}; color:${km.ink};">
+            ${b.done ? ICONS.check : iconSvg}
           </div>
-          <h4 class="block-title">${b.title}</h4>
-          <p class="block-detail">${b.detail || ''}</p>
+          <div class="block-content">
+            <div class="block-meta">
+              <span class="time-tag">${b.timeLabel}</span>
+              <span class="cat-tag" style="background:${km.bg}; color:${km.ink};">${b.course || km.label}</span>
+              <span class="dur-tag">${b.duration} min</span>
+            </div>
+            <h4 class="block-title">${b.title}</h4>
+            <p class="block-detail">${b.detail || ''}</p>
+            ${showTools ? `
+              <div class="block-tools-row">
+                <button type="button" class="mini-pill-btn${isExpanded ? ' is-active' : ''}" data-expand-id="${b.id}">
+                  ${ICONS.listCheck}
+                  <span>Plan · ${stepsDone}/${steps.length} steps</span>
+                </button>
+                ${b.kind === 'study' ? `
+                  <button type="button" class="mini-pill-btn" data-timer-block="${b.id}">
+                    ${ICONS.clock}
+                    <span>Start Timer</span>
+                  </button>
+                ` : ''}
+              </div>
+            ` : ''}
+          </div>
+        </div>
+        <div class="block-actions">
+          ${canAdjustDur ? `
+            <div class="dur-stepper" aria-label="Adjust duration">
+              <button type="button" class="step-btn" data-step-id="${b.id}" data-delta="-15" title="15 minutes less" aria-label="15 minutes less">−</button>
+              <span class="step-val">${b.duration}m</span>
+              <button type="button" class="step-btn" data-step-id="${b.id}" data-delta="15" title="15 minutes more" aria-label="15 minutes more">+</button>
+            </div>
+          ` : ''}
+          <button type="button" class="remove-btn" data-skip-id="${b.id}" data-is-custom="${isCustom ? '1' : '0'}" title="${isCustom ? 'Remove activity' : 'Skip for today'}" aria-label="${isCustom ? 'Remove activity' : 'Skip for today'}">
+            ${ICONS.close}
+          </button>
+          <button type="button" class="check-btn${b.done ? ' is-checked' : ''}" data-toggle-id="${b.id}">
+            ${b.done ? `${ICONS.check}<span>Done</span>` : `${ICONS.circle}<span>Mark done</span>`}
+          </button>
         </div>
       </div>
-      <div class="block-actions">
-        ${canAdjustDur ? `
-          <div class="dur-stepper" aria-label="Adjust duration">
-            <button type="button" class="step-btn" data-step-id="${b.id}" data-delta="-15" title="15 minutes less" aria-label="15 minutes less">−</button>
-            <span class="step-val">${b.duration}m</span>
-            <button type="button" class="step-btn" data-step-id="${b.id}" data-delta="15" title="15 minutes more" aria-label="15 minutes more">+</button>
+      ${showTools && isExpanded ? `
+        <div class="steps-drawer">
+          <div class="mini-progress-track">
+            <div class="mini-progress-fill" style="width:${steps.length ? Math.round((stepsDone / steps.length) * 100) : 0}%"></div>
           </div>
-        ` : ''}
-        <button type="button" class="remove-btn" data-skip-id="${b.id}" data-is-custom="${isCustom ? '1' : '0'}" title="${isCustom ? 'Remove activity' : 'Skip for today'}" aria-label="${isCustom ? 'Remove activity' : 'Skip for today'}">
-          ${ICONS.close}
-        </button>
-        <button type="button" class="check-btn${b.done ? ' is-checked' : ''}" data-toggle-id="${b.id}">
-          ${b.done ? `${ICONS.check}<span>Done</span>` : `${ICONS.circle}<span>Mark done</span>`}
-        </button>
-      </div>
+          <ul class="step-checklist">
+            ${steps.map((s) => {
+              const checked = Boolean(uiState.stepDoneMap[s.id]);
+              return `
+                <li class="step-row${checked ? ' is-checked' : ''}" data-block-id="${b.id}" data-step-toggle="${s.id}">
+                  <span class="step-box">${ICONS.check}</span>
+                  <span class="step-text">${s.text}</span>
+                </li>
+              `;
+            }).join('')}
+          </ul>
+          <form class="add-step-form" data-add-step-block="${b.id}">
+            <input type="text" class="add-step-input" placeholder="+ Add your own step (e.g. Read pp. 12–24)" required />
+            <button type="submit" class="btn-ghost">Add</button>
+          </form>
+        </div>
+      ` : ''}
     `;
     list.appendChild(card);
   });
 
+  // Expand / collapse step-by-step plan
+  list.querySelectorAll('[data-expand-id]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.expandId;
+      uiState.expandedBlocks[id] = !uiState.expandedBlocks[id];
+      saveUiState();
+      renderToday();
+    });
+  });
+
+  // Start Focus Timer on specific study block
+  list.querySelectorAll('[data-timer-block]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const block = schedule.find((x) => x.id === btn.dataset.timerBlock);
+      if (block) loadBlockIntoTimer(block, true);
+    });
+  });
+
+  // Toggle individual sub-step checkbox (auto-completes card when all ticked!)
+  list.querySelectorAll('[data-step-toggle]').forEach((row) => {
+    row.addEventListener('click', () => {
+      const stepId = row.dataset.stepToggle;
+      const blockId = row.dataset.blockId;
+      const nowChecked = !uiState.stepDoneMap[stepId];
+      uiState.stepDoneMap[stepId] = nowChecked;
+      if (nowChecked) burstConfetti(row.querySelector('.step-box'), 7);
+
+      const blk = schedule.find((x) => x.id === blockId);
+      if (blk) {
+        const allSteps = getStepsForBlock(blk);
+        const allChecked = allSteps.length > 0 && allSteps.every((s) => uiState.stepDoneMap[s.id]);
+        if (allChecked && !uiState.doneMap[blockId]) {
+          uiState.doneMap[blockId] = true;
+          burstConfetti(document.querySelector('.ring-wrap'), 18);
+          showToast('All steps checked — block automatically marked Done!');
+        } else if (!allChecked && uiState.doneMap[blockId]) {
+          uiState.doneMap[blockId] = false;
+        }
+      }
+      saveUiState();
+      renderToday();
+    });
+  });
+
+  // Add custom sub-step to a block
+  list.querySelectorAll('[data-add-step-block]').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const blockId = form.dataset.addStepBlock;
+      const input = form.querySelector('input');
+      const text = input.value.trim();
+      if (!text) return;
+      if (!uiState.customStepsByBlock[blockId]) uiState.customStepsByBlock[blockId] = [];
+      uiState.customStepsByBlock[blockId].push({ id: `cs-${Date.now()}`, text });
+      uiState.doneMap[blockId] = false;
+      saveUiState();
+      renderToday();
+      showToast('Added step to your study plan.');
+    });
+  });
+
+  // Check off entire block
   list.querySelectorAll('[data-toggle-id]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.toggleId;
@@ -604,6 +870,7 @@ function renderToday() {
     });
   });
 
+  // Adjust block duration (-15m / +15m)
   list.querySelectorAll('[data-step-id]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.stepId;
@@ -621,6 +888,7 @@ function renderToday() {
     });
   });
 
+  // Skip or remove block
   list.querySelectorAll('[data-skip-id]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.skipId;
@@ -672,7 +940,6 @@ function renderCalendar() {
   });
 
   const firstOfMonth = new Date(year, month, 1);
-  // Monday = 0 ... Sunday = 6
   const startOffset = (firstOfMonth.getDay() + 6) % 7;
   const daysInMonth = new Date(year, month + 1, 0).getDate();
   const prevMonthDays = new Date(year, month, 0).getDate();
@@ -735,7 +1002,6 @@ function renderCalendarDayDetail(dateIso, semesterEvents) {
   document.getElementById('cal-selected-date').textContent = formatLongDate(dateIso);
 
   const items = [];
-  // Add semester lectures, exams, deadlines
   semesterEvents.forEach((ev) => {
     items.push({
       badgeClass: `is-${ev.type}`,
@@ -747,7 +1013,6 @@ function renderCalendarDayDetail(dateIso, semesterEvents) {
     });
   });
 
-  // If inspecting today, also show live study/sport/break blocks from Today's Flow
   if (isToday) {
     const liveBlocks = buildSchedule().filter((b) => b.kind !== 'uni');
     liveBlocks.forEach((b) => {
@@ -785,6 +1050,79 @@ function renderCalendarDayDetail(dateIso, semesterEvents) {
     `
     )
     .join('');
+}
+
+/* ==========================================================================
+   WS 26/27 Visual Reading & Exam Zeitachse + Deadlines
+   ========================================================================== */
+
+function renderRoadmap() {
+  const phases = planData.roadmap || [];
+  let totalItems = 0;
+  let doneItems = 0;
+  phases.forEach((p) => {
+    (p.items || []).forEach((it) => {
+      totalItems += 1;
+      if (uiState.roadmapDoneMap[it.id]) doneItems += 1;
+    });
+  });
+
+  const pct = totalItems ? Math.round((doneItems / totalItems) * 100) : 0;
+  const pctEl = document.getElementById('roadmap-pct');
+  const barEl = document.getElementById('roadmap-bar-fill');
+  const lblEl = document.getElementById('roadmap-progress-label');
+  if (pctEl) pctEl.textContent = `${pct}%`;
+  if (barEl) barEl.style.width = `${pct}%`;
+  if (lblEl) lblEl.textContent = `${doneItems} / ${totalItems} chunks done`;
+
+  const host = document.getElementById('roadmap-container');
+  if (!host) return;
+  host.innerHTML = phases
+    .map((p) => {
+      const items = p.items || [];
+      const phaseDone = items.length > 0 && items.every((it) => uiState.roadmapDoneMap[it.id]);
+      return `
+        <article class="zeit-phase${phaseDone ? ' is-complete' : ''}">
+          <span class="zeit-node" aria-hidden="true"></span>
+          <div class="zeit-head">
+            <h4 class="zeit-phase-title">${p.phase}</h4>
+            <span class="zeit-dates">${p.dates}</span>
+          </div>
+          <p class="zeit-meta">
+            <span class="zeit-pace-pill">${p.pace}</span>
+            <span>${p.focus}</span>
+          </p>
+          <ul class="step-checklist">
+            ${items
+              .map((it) => {
+                const checked = Boolean(uiState.roadmapDoneMap[it.id]);
+                return `
+                  <li class="step-row${checked ? ' is-checked' : ''}" data-roadmap-toggle="${it.id}">
+                    <span class="step-box">${ICONS.check}</span>
+                    <span class="step-text">
+                      <strong>${it.course}:</strong> ${it.title}
+                      <span class="zeit-chunk-tag">${it.chunk}</span>
+                    </span>
+                  </li>
+                `;
+              })
+              .join('')}
+          </ul>
+        </article>
+      `;
+    })
+    .join('');
+
+  host.querySelectorAll('[data-roadmap-toggle]').forEach((row) => {
+    row.addEventListener('click', () => {
+      const id = row.dataset.roadmapToggle;
+      const nowChecked = !uiState.roadmapDoneMap[id];
+      uiState.roadmapDoneMap[id] = nowChecked;
+      if (nowChecked) burstConfetti(row.querySelector('.step-box'), 8);
+      saveUiState();
+      renderRoadmap();
+    });
+  });
 }
 
 function renderDeadlines() {
@@ -847,8 +1185,9 @@ function addCustomActivity(kind, title, duration, fixedTime = '') {
     break: 'coffee',
     study: 'book',
   };
+  const newId = `custom-${Date.now()}-${Math.random().toString(16).slice(2, 6)}`;
   uiState.customActivities.push({
-    id: `custom-${Date.now()}-${Math.random().toString(16).slice(2, 6)}`,
+    id: newId,
     kind,
     icon: iconByKind[kind] || 'run',
     course: KIND_META[kind]?.label || 'Activity',
@@ -860,6 +1199,13 @@ function addCustomActivity(kind, title, duration, fixedTime = '') {
         : 'Woven between study blocks to keep focus fresh.',
     duration: Number(duration) || 45,
     fixedTime,
+    steps: kind === 'study'
+      ? [
+          { id: `${newId}-s1`, text: 'Set your exact goal for this sprint (pages or topic)' },
+          { id: `${newId}-s2`, text: 'Work distraction-free with the Focus Clock' },
+          { id: `${newId}-s3`, text: 'Write 3 short takeaway bullets at the end' },
+        ]
+      : [],
   });
   saveUiState();
   renderToday();
@@ -869,7 +1215,6 @@ function addCustomActivity(kind, title, duration, fixedTime = '') {
 async function init() {
   hydrateIcons();
 
-  // Attempt live data/plan.json fetch (falls back seamlessly to embedded snapshot)
   try {
     const res = await fetch('./data/plan.json', { cache: 'no-store' });
     if (res.ok) {
@@ -884,19 +1229,50 @@ async function init() {
   loadUiState(planData.date_iso);
   setPalette(uiState.palette);
   setView(uiState.view);
+  setPlanSub(uiState.planSub);
+  renderNotifications();
   renderToday();
   renderCalendar();
+  renderRoadmap();
   renderDeadlines();
   renderCourses();
+  renderTimerUi();
+
+  // Notification Bell drawer
+  document.getElementById('btn-notifs').addEventListener('click', () => {
+    const drawer = document.getElementById('notif-drawer');
+    const opening = drawer.classList.contains('is-hidden');
+    drawer.classList.toggle('is-hidden');
+    if (opening) {
+      uiState.seenNotifIds = (planData.notifications || []).map((n) => n.id);
+      saveUiState();
+      renderNotifications();
+    }
+  });
+
+  document.getElementById('btn-enable-browser-notif').addEventListener('click', async () => {
+    if (!('Notification' in window)) return;
+    const perm = await Notification.requestPermission();
+    renderNotifications();
+    showToast(perm === 'granted' ? 'Timer alerts enabled on this device!' : 'Timer alerts blocked — chime & vibrate still work.');
+  });
 
   // Palette swatches
   document.querySelectorAll('[data-set-palette]').forEach((btn) => {
     btn.addEventListener('click', () => setPalette(btn.dataset.setPalette, true));
   });
 
-  // Floating bottom dock tabs (triggers bespoke icon animations on every press)
+  // Floating bottom dock tabs
   document.querySelectorAll('[data-view]').forEach((btn) => {
     btn.addEventListener('click', () => setView(btn.dataset.view, true));
+  });
+
+  // Plan subtabs (Zeitachse vs Deadlines)
+  document.querySelectorAll('[data-plan-sub]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      triggerAnim(btn, 'anim-squish', 340);
+      setPlanSub(btn.dataset.planSub);
+    });
   });
 
   // Interactive progress ring Easter egg
@@ -912,12 +1288,60 @@ async function init() {
     });
   }
 
-  // Study Pace segmented pill (Lighter / Normal / More)
+  // Study Pace segmented pill
   document.querySelectorAll('[data-pace]').forEach((btn) => {
     btn.addEventListener('click', () => {
       triggerAnim(btn, 'anim-squish', 340);
       setPace(btn.dataset.pace);
     });
+  });
+
+  // Focus Timer button & controls
+  document.getElementById('btn-open-timer').addEventListener('click', () => {
+    const card = document.getElementById('timer-card');
+    if (card.classList.contains('is-hidden')) {
+      const nextStudy = buildSchedule().find((b) => b.kind === 'study' && !b.done);
+      loadBlockIntoTimer(nextStudy || null, false);
+    } else {
+      card.classList.add('is-hidden');
+    }
+  });
+
+  document.getElementById('btn-close-timer').addEventListener('click', () => {
+    document.getElementById('timer-card').classList.add('is-hidden');
+  });
+
+  document.querySelectorAll('[data-timer-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => setTimerMode(btn.dataset.timerMode));
+  });
+
+  document.getElementById('btn-timer-toggle').addEventListener('click', toggleTimerRunning);
+
+  document.getElementById('btn-timer-plus5').addEventListener('click', () => {
+    timerState.remainingSec += 5 * 60;
+    timerState.totalSec += 5 * 60;
+    renderTimerUi();
+    showToast('Added +5 minutes to timer.');
+  });
+
+  document.getElementById('btn-timer-reset').addEventListener('click', () => {
+    stopTimerInterval();
+    const mins = timerState.mode === 'pomo' ? (timerState.phase === 'break' ? 5 : 25) : timerState.blockDurationMin;
+    timerState.totalSec = mins * 60;
+    timerState.remainingSec = mins * 60;
+    renderTimerUi();
+  });
+
+  document.getElementById('btn-timer-finish').addEventListener('click', () => {
+    stopTimerInterval();
+    if (timerState.blockId) {
+      uiState.doneMap[timerState.blockId] = true;
+      saveUiState();
+      renderToday();
+    }
+    burstConfetti(document.getElementById('btn-timer-finish'), 18);
+    document.getElementById('timer-card').classList.add('is-hidden');
+    showToast('Great session — block checked off!');
   });
 
   // Composer toggle
@@ -940,6 +1364,8 @@ async function init() {
     uiState.durationOverrides = {};
     uiState.customActivities = [];
     uiState.doneMap = {};
+    uiState.stepDoneMap = {};
+    uiState.customStepsByBlock = {};
     saveUiState();
     renderToday();
     showToast('Today reset to default Moodle & timetable plan.');
@@ -1004,7 +1430,7 @@ async function init() {
       window.location.reload();
     });
     navigator.serviceWorker
-      .register('./sw.js?v=4')
+      .register('./sw.js?v=5')
       .then((reg) => reg.update().catch(() => {}))
       .catch(() => {});
   }
