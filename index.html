@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=5" />
+  <link rel="stylesheet" href="./styles.css?v=6" />
 </head>
 <body data-palette="sage">
   <div class="app-shell">
@@ -306,11 +306,38 @@
         </div>
       </section>
 
-      <!-- VIEW 4: COURSES -->
+      <!-- VIEW 4: STUDY SHEETS & EXAM PREP -->
+      <section id="view-study" class="view-panel is-hidden">
+        <div class="section-header">
+          <h3 class="section-label">Exam Study Kits &amp; Active Recall</h3>
+          <span id="study-overall-hint" class="section-hint">All 8 WS 26 courses · Excel, Word &amp; Slides synced to Drive</span>
+        </div>
+
+        <div id="study-course-strip" class="study-course-strip" role="tablist" aria-label="Select course"></div>
+
+        <article id="study-hero-card" class="study-hero-card"></article>
+
+        <div class="study-subbar">
+          <div class="pace-group" role="tablist" aria-label="Study sheet sections">
+            <button type="button" class="pace-btn is-active" data-study-sub="concepts">Concepts</button>
+            <button type="button" class="pace-btn" data-study-sub="quiz">Recall Quiz</button>
+            <button type="button" class="pace-btn" data-study-sub="sessions">Sessions</button>
+            <button type="button" class="pace-btn" data-study-sub="blueprint">Blueprint</button>
+          </div>
+          <div class="study-filter-wrap">
+            <input id="study-search" type="search" class="study-search-input" placeholder="Search concepts, authors, R code..." aria-label="Search study sheet" />
+            <button type="button" id="btn-study-needs-review" class="mini-pill-btn is-hidden">Needs review only</button>
+          </div>
+        </div>
+
+        <div id="study-content"></div>
+      </section>
+
+      <!-- VIEW 5: COURSES -->
       <section id="view-courses" class="view-panel is-hidden">
         <div class="section-header">
-          <h3 class="section-label">WS 26 Courses &amp; NotebookLM Master Docs</h3>
-          <span class="section-hint">Direct links to Drive &amp; Docs</span>
+          <h3 class="section-label">WS 26 Courses &amp; Study Kits</h3>
+          <span class="section-hint">Master Docs, Drive Folders, Excel, Word &amp; Slides</span>
         </div>
         <div id="courses-container" class="card-grid"></div>
       </section>
@@ -332,6 +359,10 @@
       <span class="dock-label">Plan</span>
       <span id="badge-deadlines" class="dock-badge">7</span>
     </button>
+    <button type="button" class="dock-btn" data-view="study">
+      <span class="dock-icon" data-icon="gradCap"></span>
+      <span class="dock-label">Study</span>
+    </button>
     <button type="button" class="dock-btn" data-view="courses">
       <span class="dock-icon" data-icon="layers"></span>
       <span class="dock-label">Courses</span>
@@ -342,6 +373,6 @@
   <!-- Subtle Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="./app.js?v=5"></script>
+  <script src="./app.js?v=6"></script>
 </body>
 </html>

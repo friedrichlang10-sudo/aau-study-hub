@@ -1,6 +1,6 @@
 /* ==========================================================================
-   AAU Study Hub (v5) — Focus Clock Timer, Step-by-Step Checklists,
-   WS 26/27 Reading Zeitachse, Notifications Bell & Semester Calendar
+   AAU Study Hub (v6) — Auto-Sink Completed Drawer, Smart Study Time Credits,
+   Focus Clock, Step Checklists, Reading Zeitachse & Interactive Exam Study Kits
    ========================================================================== */
 
 const ICONS = {
@@ -8,6 +8,7 @@ const ICONS = {
   calendar: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="4" fill="currentColor" fill-opacity="0.12"/><path d="M8 2.8v3.4M16 2.8v3.4M3.5 9.5h17"/><circle cx="8.5" cy="14" r="1" fill="currentColor"/><circle cx="12" cy="14" r="1" fill="currentColor"/><circle cx="15.5" cy="14" r="1" fill="currentColor"/></svg>`,
   flag: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 20.5V4.5" /><path d="M5.5 5h11.2c.8 0 1.2.9.7 1.5L15.2 9l2.2 2.5c.5.6.1 1.5-.7 1.5H5.5V5z" fill="currentColor" fill-opacity="0.15"/></svg>`,
   layers: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L3.5 8l8.5 4.5L20.5 8 12 3.5z" fill="currentColor" fill-opacity="0.16"/><path d="M3.5 12.2l8.5 4.5 8.5-4.5"/><path d="M3.5 16.4l8.5 4.5 8.5-4.5"/></svg>`,
+  gradCap: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 9.5L12 4.5l9.5 5-9.5 5-9.5-5z" fill="currentColor" fill-opacity="0.16"/><path d="M6.2 11.8v4.7c0 1.3 2.6 2.7 5.8 2.7s5.8-1.4 5.8-2.7v-4.7"/><path d="M21 10.5v5.5"/></svg>`,
   bell: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.2 15.5h11.6c-1.1-1.2-1.8-2.6-1.8-5a4 4 0 1 0-8 0c0 2.4-.7 3.8-1.8 5z" fill="currentColor" fill-opacity="0.14"/><path d="M9.8 18.5a2.4 2.4 0 0 0 4.4 0"/></svg>`,
   clock: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity="0.13"/><path d="M12 7.5v4.8l3.2 2"/></svg>`,
   play: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 6.2c0-1 1.1-1.6 1.9-1.1l8.6 5.8c.7.5.7 1.7 0 2.2l-8.6 5.8c-.8.5-1.9-.1-1.9-1.1V6.2z"/></svg>`,
@@ -24,6 +25,7 @@ const ICONS = {
   close: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>`,
   chevLeft: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>`,
   chevRight: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>`,
+  chevDown: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>`,
   upload: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="17" rx="3.5" fill="currentColor" fill-opacity="0.12"/><path d="M12 15.5V8.5M9 11.2l3-3 3 3"/></svg>`,
   mic: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="3.5" width="7" height="11" rx="3.5" fill="currentColor" fill-opacity="0.16"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M8.8 21h6.4"/></svg>`,
   chart: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="3.8" height="7" rx="1.2" fill="currentColor" fill-opacity="0.18"/><rect x="10.1" y="9" width="3.8" height="11" rx="1.2" fill="currentColor" fill-opacity="0.18"/><rect x="16.2" y="4.5" width="3.8" height="15.5" rx="1.2" fill="currentColor" fill-opacity="0.18"/></svg>`,
@@ -32,6 +34,10 @@ const ICONS = {
   compass: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" fill="currentColor" fill-opacity="0.12"/><polygon points="15.5,8.5 13.4,13.4 8.5,15.5 10.6,10.6" fill="currentColor" fill-opacity="0.22"/></svg>`,
   scale: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M7 20h10M5 8h14"/><path d="M5 8l-2.5 5.5a2.8 2.8 0 0 0 5 0L5 8zM19 8l-2.5 5.5a2.8 2.8 0 0 0 5 0L19 8z" fill="currentColor" fill-opacity="0.15"/></svg>`,
   users: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="8.5" r="3" fill="currentColor" fill-opacity="0.16"/><path d="M3.8 19c.6-3.2 2.8-5 5.4-5s4.8 1.8 5.4 5"/><circle cx="16.5" cy="9.5" r="2.3"/><path d="M16.5 14.5c2 0 3.6 1.2 4.1 3.7"/></svg>`,
+  table: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" fill="currentColor" fill-opacity="0.12"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></svg>`,
+  fileText: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h7.5l4 4v13a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 5 20.5V5a1.5 1.5 0 0 1 1.5-1.5z" fill="currentColor" fill-opacity="0.12"/><path d="M14 3.5v4h4M8.5 12h7M8.5 15.5h5"/></svg>`,
+  slides: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12.5" rx="2.5" fill="currentColor" fill-opacity="0.14"/><path d="M12 17v3.5M8.5 20.5h7M8 9.5h8M8 13h5"/></svg>`,
+  eye: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6z"/><circle cx="12" cy="12" r="2.5" fill="currentColor" fill-opacity="0.2"/></svg>`,
   arrowUpRight: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M7 17L17 7M9 7h8v8"/></svg>`,
 };
 
@@ -85,6 +91,7 @@ const STORE_KEY = 'aau_study_hub_m3_v5';
 const SEMESTER_STORE_KEY = 'aau_study_hub_semester_v1';
 
 let planData = structuredClone(FALLBACK_PLAN);
+let studySheetsData = { courses: {} };
 
 let uiState = {
   palette: 'sage',
@@ -99,8 +106,17 @@ let uiState = {
   durationOverrides: {},
   customActivities: [],
   trackedSecondsToday: 0,
+  trackedSecondsByBlock: {}, // blockId (or '__free__') -> seconds tracked via Focus Clock
+  completedCollapsed: null,  // null = auto (collapse when >= 2 done), true/false = user override
   seenNotifIds: [],
-  roadmapDoneMap: {},     // persisted across the whole semester!
+  roadmapDoneMap: {},        // persisted across the whole semester
+  studyCourse: '816.232',
+  studySub: 'concepts',      // 'concepts' | 'quiz' | 'sessions' | 'blueprint'
+  studySearch: '',
+  studyNeedsReviewOnly: false,
+  studyConfidence: {},       // "816.232-q0" -> 1..5 (persisted across semester)
+  studyChecklistDone: {},    // "816.232-c0" -> boolean (persisted across semester)
+  revealedQuizIds: {},       // ephemeral toggle per session
   calYear: 2026,
   calMonth: 11,
   calSelectedDate: '2026-12-10',
@@ -125,6 +141,14 @@ function hydrateIcons(root = document) {
   });
 }
 
+function escapeHtml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 function loadUiState(dateIso) {
   try {
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
@@ -132,6 +156,8 @@ function loadUiState(dateIso) {
       uiState.palette = saved.palette || 'sage';
       uiState.view = saved.view || 'today';
       uiState.planSub = saved.planSub || 'zeitachse';
+      uiState.studyCourse = saved.studyCourse || '816.232';
+      uiState.studySub = saved.studySub || 'concepts';
       uiState.seenNotifIds = Array.isArray(saved.seenNotifIds) ? saved.seenNotifIds : [];
       if (saved.dateIso === dateIso) {
         uiState.pace = saved.pace || 'normal';
@@ -143,11 +169,20 @@ function loadUiState(dateIso) {
         uiState.durationOverrides = saved.durationOverrides || {};
         uiState.customActivities = Array.isArray(saved.customActivities) ? saved.customActivities : [];
         uiState.trackedSecondsToday = Number(saved.trackedSecondsToday || 0);
+        uiState.trackedSecondsByBlock = saved.trackedSecondsByBlock && typeof saved.trackedSecondsByBlock === 'object'
+          ? saved.trackedSecondsByBlock
+          : {};
+        if (Object.keys(uiState.trackedSecondsByBlock).length === 0 && uiState.trackedSecondsToday > 0) {
+          uiState.trackedSecondsByBlock.__free__ = uiState.trackedSecondsToday;
+        }
+        uiState.completedCollapsed = typeof saved.completedCollapsed === 'boolean' ? saved.completedCollapsed : null;
       }
     }
     const sem = JSON.parse(localStorage.getItem(SEMESTER_STORE_KEY) || 'null');
-    if (sem && sem.roadmapDoneMap) {
-      uiState.roadmapDoneMap = sem.roadmapDoneMap;
+    if (sem) {
+      if (sem.roadmapDoneMap) uiState.roadmapDoneMap = sem.roadmapDoneMap;
+      if (sem.studyConfidence) uiState.studyConfidence = sem.studyConfidence;
+      if (sem.studyChecklistDone) uiState.studyChecklistDone = sem.studyChecklistDone;
     }
   } catch (e) {}
 
@@ -168,6 +203,8 @@ function saveUiState() {
         palette: uiState.palette,
         view: uiState.view,
         planSub: uiState.planSub,
+        studyCourse: uiState.studyCourse,
+        studySub: uiState.studySub,
         pace: uiState.pace,
         doneMap: uiState.doneMap,
         stepDoneMap: uiState.stepDoneMap,
@@ -177,12 +214,18 @@ function saveUiState() {
         durationOverrides: uiState.durationOverrides,
         customActivities: uiState.customActivities,
         trackedSecondsToday: uiState.trackedSecondsToday,
+        trackedSecondsByBlock: uiState.trackedSecondsByBlock,
+        completedCollapsed: uiState.completedCollapsed,
         seenNotifIds: uiState.seenNotifIds,
       })
     );
     localStorage.setItem(
       SEMESTER_STORE_KEY,
-      JSON.stringify({ roadmapDoneMap: uiState.roadmapDoneMap })
+      JSON.stringify({
+        roadmapDoneMap: uiState.roadmapDoneMap,
+        studyConfidence: uiState.studyConfidence,
+        studyChecklistDone: uiState.studyChecklistDone,
+      })
     );
   } catch (e) {}
 }
@@ -324,11 +367,71 @@ function formatMMSS(sec) {
   return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
 }
 
-function updateTrackedMetric() {
-  const mins = Math.floor(uiState.trackedSecondsToday / 60);
-  const el = document.getElementById('metric-logged');
-  if (el) {
-    el.textContent = mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}m tracked` : `${mins}m tracked`;
+function formatMinutesCompact(mins) {
+  const m = Math.max(0, Math.round(mins));
+  if (m >= 60) {
+    const h = Math.floor(m / 60);
+    const rem = m % 60;
+    return rem ? `${h}h ${rem}m` : `${h}h`;
+  }
+  return `${m}m`;
+}
+
+function computeStudyTimeStats(schedule) {
+  const blocks = schedule || buildSchedule();
+  let plannedStudySec = 0;
+  let studiedSec = 0;
+  let remainingStudySec = 0;
+
+  blocks.forEach((b) => {
+    if (b.kind !== 'study') return;
+    const plannedSec = Math.max(0, Number(b.duration || 0) * 60);
+    plannedStudySec += plannedSec;
+    const steps = getStepsForBlock(b);
+    const stepsDone = steps.filter((s) => uiState.stepDoneMap[s.id]).length;
+    let manualCreditSec = 0;
+    if (b.done) {
+      manualCreditSec = plannedSec;
+    } else if (steps.length > 0 && stepsDone > 0) {
+      manualCreditSec = Math.round((stepsDone / steps.length) * plannedSec);
+    }
+    const timerSec = Math.max(0, Number(uiState.trackedSecondsByBlock[b.id] || 0));
+    const effectiveSec = Math.max(manualCreditSec, timerSec);
+    studiedSec += effectiveSec;
+    remainingStudySec += Math.max(0, plannedSec - effectiveSec);
+  });
+
+  // Add any unattached Focus Clock sprint seconds (and subtract from remaining study)
+  const freeSec = Math.max(0, Number(uiState.trackedSecondsByBlock.__free__ || 0));
+  studiedSec += freeSec;
+  remainingStudySec = Math.max(0, remainingStudySec - freeSec);
+
+  return {
+    plannedStudyMins: Math.round(plannedStudySec / 60),
+    studiedMins: Math.round(studiedSec / 60),
+    remainingStudyMins: Math.round(remainingStudySec / 60),
+  };
+}
+
+function updateTrackedMetric(schedule) {
+  const stats = computeStudyTimeStats(schedule);
+  const studyEl = document.getElementById('metric-study');
+  if (studyEl) {
+    const chip = studyEl.parentElement;
+    if (stats.plannedStudyMins > 0 && stats.remainingStudyMins <= 0) {
+      studyEl.textContent = 'All study done';
+      chip.classList.add('is-study-done');
+    } else {
+      studyEl.textContent = `${formatMinutesCompact(stats.remainingStudyMins)} study left`;
+      chip.classList.remove('is-study-done');
+    }
+  }
+
+  const loggedEl = document.getElementById('metric-logged');
+  if (loggedEl) {
+    const chip = loggedEl.parentElement;
+    loggedEl.textContent = `${formatMinutesCompact(stats.studiedMins)} studied`;
+    chip.classList.toggle('is-study-done', stats.studiedMins > 0);
   }
 }
 
@@ -409,6 +512,8 @@ function toggleTimerRunning() {
       timerState.remainingSec -= 1;
       if (timerState.phase === 'focus') {
         uiState.trackedSecondsToday += 1;
+        const bKey = timerState.blockId || '__free__';
+        uiState.trackedSecondsByBlock[bKey] = Number(uiState.trackedSecondsByBlock[bKey] || 0) + 1;
         if (uiState.trackedSecondsToday % 15 === 0) saveUiState();
       }
       renderTimerUi();
@@ -465,6 +570,7 @@ function setView(viewName, fromClick = false) {
     today: 'anim-sun',
     calendar: 'anim-calendar',
     deadlines: 'anim-deadlines',
+    study: 'anim-study',
     courses: 'anim-courses',
   };
   document.querySelectorAll('[data-view]').forEach((btn) => {
@@ -476,12 +582,13 @@ function setView(viewName, fromClick = false) {
       triggerAnim(btn, 'anim-pop', 360);
     }
   });
-  ['today', 'calendar', 'deadlines', 'courses'].forEach((v) => {
+  ['today', 'calendar', 'deadlines', 'study', 'courses'].forEach((v) => {
     const panel = document.getElementById(`view-${v}`);
     if (panel) panel.classList.toggle('is-hidden', v !== viewName);
   });
   if (viewName === 'calendar') renderCalendar();
   if (viewName === 'deadlines') setPlanSub(uiState.planSub);
+  if (viewName === 'study') renderStudy();
   saveUiState();
 }
 
@@ -630,12 +737,10 @@ function renderToday() {
   document.getElementById('ring-pct').textContent = `${pct}%`;
   document.getElementById('ring-frac').textContent = `${completed} / ${total}`;
 
-  const studyMins = schedule.filter((b) => b.kind === 'study').reduce((s, b) => s + b.duration, 0);
   const uniMins = schedule.filter((b) => b.kind === 'uni').reduce((s, b) => s + b.duration, 0);
   const lifeMins = schedule.filter((b) => b.kind === 'sport' || b.kind === 'break').reduce((s, b) => s + b.duration, 0);
 
-  document.getElementById('metric-study').textContent = `${(studyMins / 60).toFixed(1)}h study`;
-  updateTrackedMetric();
+  updateTrackedMetric(schedule);
   const uniEl = document.getElementById('metric-uni');
   if (uniEl) {
     uniEl.parentElement.classList.toggle('is-hidden', uniMins === 0);
@@ -701,7 +806,7 @@ function renderToday() {
     return;
   }
 
-  schedule.forEach((b) => {
+  function createBlockCard(b) {
     const km = KIND_META[b.kind] || KIND_META.study;
     const iconSvg = ICONS[b.icon] || ICONS[km.icon] || ICONS.book;
     const isCustom = uiState.customActivities.some((c) => c.id === b.id);
@@ -733,7 +838,7 @@ function renderToday() {
                   ${ICONS.listCheck}
                   <span>Plan · ${stepsDone}/${steps.length} steps</span>
                 </button>
-                ${b.kind === 'study' ? `
+                ${b.kind === 'study' && !b.done ? `
                   <button type="button" class="mini-pill-btn" data-timer-block="${b.id}">
                     ${ICONS.clock}
                     <span>Start Timer</span>
@@ -744,7 +849,7 @@ function renderToday() {
           </div>
         </div>
         <div class="block-actions">
-          ${canAdjustDur ? `
+          ${canAdjustDur && !b.done ? `
             <div class="dur-stepper" aria-label="Adjust duration">
               <button type="button" class="step-btn" data-step-id="${b.id}" data-delta="-15" title="15 minutes less" aria-label="15 minutes less">−</button>
               <span class="step-val">${b.duration}m</span>
@@ -782,8 +887,49 @@ function renderToday() {
         </div>
       ` : ''}
     `;
-    list.appendChild(card);
-  });
+    return card;
+  }
+
+  // Feature 1: Active blocks always stay at the top; completed blocks sink into
+  // a compact collapsible "Completed today" section at the bottom (auto-collapsed at 2+).
+  const activeBlocks = schedule.filter((b) => !b.done);
+  const doneBlocks = schedule.filter((b) => b.done);
+
+  if (activeBlocks.length === 0 && doneBlocks.length > 0) {
+    const allDoneBanner = document.createElement('div');
+    allDoneBanner.className = 'cal-empty';
+    allDoneBanner.innerHTML = 'Everything on your list is checked off for today — great work, Friedrich!';
+    list.appendChild(allDoneBanner);
+  } else {
+    activeBlocks.forEach((b) => list.appendChild(createBlockCard(b)));
+  }
+
+  if (doneBlocks.length > 0) {
+    const isCollapsed = uiState.completedCollapsed !== null ? uiState.completedCollapsed : doneBlocks.length >= 2;
+    const doneMins = doneBlocks.reduce((sum, b) => sum + Number(b.duration || 0), 0);
+
+    const doneSection = document.createElement('div');
+    doneSection.className = `completed-section${isCollapsed ? ' is-collapsed' : ''}`;
+    doneSection.innerHTML = `
+      <button type="button" class="completed-toggle" id="btn-toggle-completed" aria-expanded="${isCollapsed ? 'false' : 'true'}">
+        <span class="completed-toggle-left">
+          <span class="completed-check-badge">${ICONS.check}</span>
+          <span>Completed today (${doneBlocks.length})</span>
+          <span class="completed-meta-pill">${formatMinutesCompact(doneMins)}</span>
+        </span>
+        <span class="completed-chevron">${ICONS.chevDown}</span>
+      </button>
+      <div class="completed-body"></div>
+    `;
+    const doneBody = doneSection.querySelector('.completed-body');
+    doneBlocks.forEach((b) => doneBody.appendChild(createBlockCard(b)));
+    doneSection.querySelector('#btn-toggle-completed').addEventListener('click', () => {
+      uiState.completedCollapsed = !isCollapsed;
+      saveUiState();
+      renderToday();
+    });
+    list.appendChild(doneSection);
+  }
 
   // Expand / collapse step-by-step plan
   list.querySelectorAll('[data-expand-id]').forEach((btn) => {
@@ -803,29 +949,41 @@ function renderToday() {
     });
   });
 
-  // Toggle individual sub-step checkbox (auto-completes card when all ticked!)
+  // Toggle individual sub-step checkbox (proportionally credits study time & auto-completes when all ticked)
   list.querySelectorAll('[data-step-toggle]').forEach((row) => {
     row.addEventListener('click', () => {
       const stepId = row.dataset.stepToggle;
       const blockId = row.dataset.blockId;
+      const beforeStats = computeStudyTimeStats(schedule);
       const nowChecked = !uiState.stepDoneMap[stepId];
       uiState.stepDoneMap[stepId] = nowChecked;
       if (nowChecked) burstConfetti(row.querySelector('.step-box'), 7);
 
+      let autoFinished = false;
       const blk = schedule.find((x) => x.id === blockId);
       if (blk) {
         const allSteps = getStepsForBlock(blk);
         const allChecked = allSteps.length > 0 && allSteps.every((s) => uiState.stepDoneMap[s.id]);
         if (allChecked && !uiState.doneMap[blockId]) {
           uiState.doneMap[blockId] = true;
+          autoFinished = true;
           burstConfetti(document.querySelector('.ring-wrap'), 18);
-          showToast('All steps checked — block automatically marked Done!');
         } else if (!allChecked && uiState.doneMap[blockId]) {
           uiState.doneMap[blockId] = false;
         }
       }
       saveUiState();
+      const afterStats = computeStudyTimeStats();
+      const deltaMin = afterStats.studiedMins - beforeStats.studiedMins;
       renderToday();
+
+      if (autoFinished) {
+        showToast(deltaMin > 0
+          ? `All steps done — block moved to Completed (+${deltaMin}m credited)!`
+          : 'All steps checked — block moved to Completed!');
+      } else if (nowChecked && deltaMin > 0) {
+        showToast(`Step checked — +${deltaMin}m study credited.`);
+      }
     });
   });
 
@@ -846,26 +1004,37 @@ function renderToday() {
     });
   });
 
-  // Check off entire block
+  // Check off entire block (moves to Completed today + credits planned study minutes!)
   list.querySelectorAll('[data-toggle-id]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.toggleId;
+      const beforeStats = computeStudyTimeStats(schedule);
       const nowDone = !uiState.doneMap[id];
       if (nowDone) burstConfetti(btn, 14);
       uiState.doneMap[id] = nowDone;
+      if (nowDone) {
+        uiState.expandedBlocks[id] = false;
+      }
       saveUiState();
+      const updated = buildSchedule();
+      const afterStats = computeStudyTimeStats(updated);
+      const deltaMin = afterStats.studiedMins - beforeStats.studiedMins;
       renderToday();
+
       const ringWrap = document.querySelector('.ring-wrap');
       if (nowDone) {
         triggerAnim(ringWrap, 'anim-jiggle', 540);
-        const updated = buildSchedule();
         const allDone = updated.length > 0 && updated.every((x) => x.done);
         if (allDone) {
           burstConfetti(ringWrap, 22);
           showToast('100% done for today — enjoy your evening!');
+        } else if (deltaMin > 0) {
+          showToast(`Done! +${deltaMin}m credited & moved to Completed.`);
         } else {
-          showToast('Block completed — nice progress.');
+          showToast('Moved to Completed today.');
         }
+      } else {
+        showToast('Moved back to Today\'s Flow.');
       }
     });
   });
@@ -1149,6 +1318,349 @@ function renderDeadlines() {
     .join('');
 }
 
+/* ==========================================================================
+   Interactive Exam Study Kits & Active Recall View (sync-safe study_sheets.json)
+   ========================================================================== */
+
+function getOrderedStudyCourses() {
+  const map = studySheetsData.courses || {};
+  const priorityOrder = ['816.232', '816.223', '816.221', '816.213', '816.222', '816.231', '816.212', '816.211'];
+  const keys = Object.keys(map);
+  return priorityOrder.filter((k) => map[k]).concat(keys.filter((k) => !priorityOrder.includes(k)));
+}
+
+function getCourseMasteryStats(course) {
+  const qa = course.qa || [];
+  const total = qa.length;
+  let mastered = 0;
+  let ratedSum = 0;
+  let ratedCount = 0;
+  qa.forEach((_, idx) => {
+    const key = `${course.code}-q${idx}`;
+    const score = Number(uiState.studyConfidence[key] || 0);
+    if (score >= 4) mastered += 1;
+    if (score > 0) {
+      ratedSum += score;
+      ratedCount += 1;
+    }
+  });
+  return {
+    total,
+    mastered,
+    pct: total ? Math.round((mastered / total) * 100) : 0,
+    avg: ratedCount ? (ratedSum / ratedCount).toFixed(1) : '—',
+  };
+}
+
+function openCourseInStudy(code) {
+  uiState.studyCourse = code;
+  uiState.studySearch = '';
+  const searchInput = document.getElementById('study-search');
+  if (searchInput) searchInput.value = '';
+  setView('study', true);
+}
+
+function setStudySub(subName) {
+  uiState.studySub = subName;
+  document.querySelectorAll('[data-study-sub]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.studySub === subName);
+  });
+  const revBtn = document.getElementById('btn-study-needs-review');
+  if (revBtn) {
+    revBtn.classList.toggle('is-hidden', subName !== 'quiz');
+    revBtn.classList.toggle('is-active', uiState.studyNeedsReviewOnly);
+  }
+  const searchEl = document.getElementById('study-search');
+  if (searchEl) {
+    searchEl.classList.toggle('is-hidden', subName === 'blueprint');
+  }
+  saveUiState();
+  renderStudy();
+}
+
+function renderStudy() {
+  const strip = document.getElementById('study-course-strip');
+  const hero = document.getElementById('study-hero-card');
+  const host = document.getElementById('study-content');
+  if (!strip || !hero || !host) return;
+
+  const codes = getOrderedStudyCourses();
+  if (!codes.length) {
+    strip.innerHTML = '';
+    hero.innerHTML = `<div class="cal-empty">Study kits are loading…</div>`;
+    host.innerHTML = '';
+    return;
+  }
+
+  if (!studySheetsData.courses[uiState.studyCourse]) {
+    uiState.studyCourse = codes[0];
+  }
+
+  strip.innerHTML = codes
+    .map((code) => {
+      const c = studySheetsData.courses[code];
+      const st = getCourseMasteryStats(c);
+      const active = code === uiState.studyCourse;
+      return `
+        <button type="button" class="study-course-pill${active ? ' is-active' : ''}" data-pick-study-course="${code}">
+          <span>${escapeHtml(c.short_name)}</span>
+          <span class="study-pill-pct">${st.pct}%</span>
+        </button>
+      `;
+    })
+    .join('');
+
+  strip.querySelectorAll('[data-pick-study-course]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      uiState.studyCourse = btn.dataset.pickStudyCourse;
+      saveUiState();
+      renderStudy();
+    });
+  });
+
+  const course = studySheetsData.courses[uiState.studyCourse];
+  const mastery = getCourseMasteryStats(course);
+  const files = course.files || {};
+
+  hero.innerHTML = `
+    <div class="study-hero-top">
+      <div>
+        <div class="upload-kicker">${escapeHtml(course.code)} · ${escapeHtml(course.exam_date || 'WS 26/27')}</div>
+        <h3 class="study-hero-title">${escapeHtml(course.short_name)}</h3>
+        <p class="study-hero-meta">${escapeHtml(course.exam_format || '')}</p>
+      </div>
+    </div>
+    <p class="study-hero-desc">${escapeHtml(course.big_picture || '')}</p>
+    ${course.fun_hook ? `<div class="study-hook-box"><strong>Why it matters:</strong> ${escapeHtml(course.fun_hook)}</div>` : ''}
+    <div class="study-hero-bottom">
+      <div class="study-readiness-box">
+        <div class="roadmap-bar-meta" style="margin-bottom:6px">
+          <span class="due-text" style="color:var(--ink-secondary);font-weight:700">Recall Mastery · ${mastery.mastered}/${mastery.total} (Avg ${mastery.avg}/5)</span>
+          <span class="roadmap-pct">${mastery.pct}%</span>
+        </div>
+        <div class="mini-progress-track">
+          <div class="mini-progress-fill" style="width:${mastery.pct}%"></div>
+        </div>
+      </div>
+      <div class="course-actions" style="padding-top:0">
+        ${files.xlsx ? `<a href="${files.xlsx}" target="_blank" rel="noopener" class="study-file-pill is-excel">${ICONS.table}<span>Excel Sheet</span></a>` : ''}
+        ${files.docx ? `<a href="${files.docx}" target="_blank" rel="noopener" class="study-file-pill is-word">${ICONS.fileText}<span>Word Guide</span></a>` : ''}
+        ${files.pptx ? `<a href="${files.pptx}" target="_blank" rel="noopener" class="study-file-pill is-slides">${ICONS.slides}<span>Slides Deck</span></a>` : ''}
+      </div>
+    </div>
+  `;
+
+  document.querySelectorAll('[data-study-sub]').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.dataset.studySub === uiState.studySub);
+  });
+  const revBtn = document.getElementById('btn-study-needs-review');
+  if (revBtn) {
+    revBtn.classList.toggle('is-hidden', uiState.studySub !== 'quiz');
+    revBtn.classList.toggle('is-active', uiState.studyNeedsReviewOnly);
+  }
+  const searchEl = document.getElementById('study-search');
+  if (searchEl) {
+    searchEl.classList.toggle('is-hidden', uiState.studySub === 'blueprint');
+  }
+
+  const q = (uiState.studySearch || '').trim().toLowerCase();
+
+  if (uiState.studySub === 'concepts') {
+    const cols = course.matrix_columns || ['Concept', 'Source', 'Explanation', 'Example', 'Exam Note'];
+    const rows = (course.concepts || []).filter((r) => !q || r.join(' ').toLowerCase().includes(q));
+    if (!rows.length) {
+      host.innerHTML = `<div class="cal-empty">No concepts matched "${escapeHtml(uiState.studySearch)}".</div>`;
+      return;
+    }
+    host.innerHTML = `<div class="concept-grid">${rows
+      .map((r) => `
+        <article class="concept-card">
+          <div class="concept-head">
+            <h4 class="concept-name">${escapeHtml(r[0])}</h4>
+            <span class="concept-source" title="${escapeHtml(r[1])}">${escapeHtml(r[1])}</span>
+          </div>
+          <p class="concept-body">${escapeHtml(r[2])}</p>
+          ${r[3] ? `<div class="concept-example"><strong>${escapeHtml(cols[3] || 'Example')}:</strong> ${escapeHtml(r[3])}</div>` : ''}
+          ${r[4] ? `<div class="concept-exam-note">${escapeHtml(cols[4] || 'Exam Note')}: ${escapeHtml(r[4])}</div>` : ''}
+        </article>
+      `)
+      .join('')}</div>`;
+  } else if (uiState.studySub === 'quiz') {
+    const qaList = (course.qa || [])
+      .map((item, idx) => ({ item, idx, key: `${course.code}-q${idx}` }))
+      .filter(({ item, key }) => {
+        if (q && !`${item.topic} ${item.question} ${item.answer} ${item.source}`.toLowerCase().includes(q)) return false;
+        if (uiState.studyNeedsReviewOnly) {
+          const score = Number(uiState.studyConfidence[key] || 0);
+          return score < 4;
+        }
+        return true;
+      });
+
+    if (!qaList.length) {
+      host.innerHTML = `<div class="cal-empty">${uiState.studyNeedsReviewOnly ? 'Every card here is rated 4–5 (Mastered)!' : 'No questions match your search.'}</div>`;
+      return;
+    }
+
+    host.innerHTML = `<div class="recall-list">${qaList
+      .map(({ item, idx, key }) => {
+        const revealed = Boolean(uiState.revealedQuizIds[key]);
+        const conf = Number(uiState.studyConfidence[key] || 0);
+        const statusBadge = conf >= 4 ? 'Mastered' : conf === 3 ? 'Review soon' : conf > 0 ? 'Needs focus' : 'Unrated';
+        return `
+          <article class="recall-card">
+            <div class="recall-top">
+              <span class="cat-tag" style="background:var(--tonal);color:var(--on-tonal)">Q${idx + 1} · ${escapeHtml(item.topic)}</span>
+              <span class="due-text">${statusBadge}${conf ? ` (${conf}/5)` : ''}</span>
+            </div>
+            <h4 class="recall-q">${escapeHtml(item.question)}</h4>
+            <button type="button" class="mini-pill-btn${revealed ? ' is-active' : ''}" data-reveal-q="${key}">
+              ${ICONS.eye}
+              <span>${revealed ? 'Hide Model Answer' : 'Tap to Reveal Answer'}</span>
+            </button>
+            ${revealed ? `
+              <div class="recall-answer-box">
+                <p class="recall-answer-text">${escapeHtml(item.answer)}</p>
+                ${item.memory_tip ? `<div class="recall-tip">Memory Trick: ${escapeHtml(item.memory_tip)}</div>` : ''}
+                <div class="due-text">Source: ${escapeHtml(item.source || '')}</div>
+                <div class="conf-row">
+                  <span class="conf-label">Rate confidence:</span>
+                  ${[1, 2, 3, 4, 5].map((n) => `
+                    <button type="button" class="conf-btn${conf === n ? ' is-active' : ''}" data-conf-key="${key}" data-conf-val="${n}" title="Confidence ${n}/5">${n}</button>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      })
+      .join('')}</div>`;
+
+    host.querySelectorAll('[data-reveal-q]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.revealQ;
+        uiState.revealedQuizIds[k] = !uiState.revealedQuizIds[k];
+        renderStudy();
+      });
+    });
+
+    host.querySelectorAll('[data-conf-key]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const k = btn.dataset.confKey;
+        const val = Number(btn.dataset.confVal);
+        uiState.studyConfidence[k] = val;
+        if (val >= 4) burstConfetti(btn, 8);
+        saveUiState();
+        renderStudy();
+      });
+    });
+  } else if (uiState.studySub === 'sessions') {
+    const sessions = (course.sessions || []).filter((s) =>
+      !q || `${s.session} ${s.topic_reading} ${s.takeaway} ${s.key_terms} ${s.exam_link}`.toLowerCase().includes(q)
+    );
+    if (!sessions.length) {
+      host.innerHTML = `<div class="cal-empty">No sessions matched "${escapeHtml(uiState.studySearch)}".</div>`;
+      return;
+    }
+    host.innerHTML = `<div class="session-list">${sessions
+      .map((s) => {
+        const terms = String(s.key_terms || '').split(',').map((t) => t.trim()).filter(Boolean);
+        return `
+          <article class="session-card">
+            <div class="zeit-head">
+              <h4 class="concept-name">${escapeHtml(s.topic_reading)}</h4>
+              <span class="zeit-dates">${escapeHtml(s.session)}</span>
+            </div>
+            <p class="concept-body" style="margin-top:6px">${escapeHtml(s.takeaway)}</p>
+            ${s.exam_link ? `<div class="concept-exam-note" style="margin-top:6px">Exam Link: ${escapeHtml(s.exam_link)}</div>` : ''}
+            ${terms.length ? `<div class="term-pills">${terms.map((t) => `<span class="term-pill">${escapeHtml(t)}</span>`).join('')}</div>` : ''}
+          </article>
+        `;
+      })
+      .join('')}</div>`;
+  } else {
+    // Blueprint tab: Pillars + Head-to-Head Comparisons + Traps vs Tips + Checklist
+    const pillarsHtml = (course.pillars || [])
+      .map((p, i) => `
+        <article class="concept-card">
+          <div class="upload-kicker">Pillar 0${i + 1}</div>
+          <h4 class="concept-name">${escapeHtml(p.title)}</h4>
+          <p class="concept-body">${escapeHtml(p.summary)}</p>
+        </article>
+      `)
+      .join('');
+
+    const cmpHtml = (course.comparisons || [])
+      .map((c) => `
+        <article class="compare-card">
+          <div class="upload-kicker">Head-to-Head Comparison</div>
+          <h4 class="concept-name" style="margin-top:2px">${escapeHtml(c.title)}</h4>
+          <div class="compare-grid">
+            <div class="compare-side">
+              <h5>${escapeHtml(c.left_title)}</h5>
+              <ul>${(c.left_points || []).map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}</ul>
+            </div>
+            <div class="compare-side">
+              <h5>${escapeHtml(c.right_title)}</h5>
+              <ul>${(c.right_points || []).map((pt) => `<li>${escapeHtml(pt)}</li>`).join('')}</ul>
+            </div>
+          </div>
+          ${c.takeaway ? `<div class="recall-tip" style="margin-bottom:0">Exam Takeaway: ${escapeHtml(c.takeaway)}</div>` : ''}
+        </article>
+      `)
+      .join('');
+
+    const trapsHtml = (course.traps_vs_tips || [])
+      .map((t) => `
+        <div class="trap-row">
+          <div class="trap-box is-trap"><strong>Avoid:</strong> ${escapeHtml(t.trap)}</div>
+          <div class="trap-box is-tip"><strong>Pro Tip:</strong> ${escapeHtml(t.tip)}</div>
+        </div>
+      `)
+      .join('');
+
+    const chkItems = course.checklist || [];
+    const chkHtml = chkItems
+      .map((txt, idx) => {
+        const key = `${course.code}-c${idx}`;
+        const checked = Boolean(uiState.studyChecklistDone[key]);
+        return `
+          <li class="step-row${checked ? ' is-checked' : ''}" data-study-chk="${key}">
+            <span class="step-box">${ICONS.check}</span>
+            <span class="step-text">${escapeHtml(txt)}</span>
+          </li>
+        `;
+      })
+      .join('');
+
+    host.innerHTML = `
+      <div class="blueprint-stack">
+        <div class="pillar-grid">${pillarsHtml}</div>
+        ${cmpHtml}
+        <article class="compare-card">
+          <div class="upload-kicker" style="margin-bottom:8px">Exam Traps vs. Pro Tips</div>
+          <div class="blueprint-stack" style="gap:10px">${trapsHtml}</div>
+        </article>
+        <article class="compare-card">
+          <div class="upload-kicker">Exam-Day Readiness Checklist</div>
+          <ul class="step-checklist">${chkHtml}</ul>
+        </article>
+      </div>
+    `;
+
+    host.querySelectorAll('[data-study-chk]').forEach((row) => {
+      row.addEventListener('click', () => {
+        const k = row.dataset.studyChk;
+        const now = !uiState.studyChecklistDone[k];
+        uiState.studyChecklistDone[k] = now;
+        if (now) burstConfetti(row.querySelector('.step-box'), 7);
+        saveUiState();
+        renderStudy();
+      });
+    });
+  }
+}
+
 function renderCourses() {
   const list = planData.courses || [];
   document.getElementById('badge-courses').textContent = String(list.length);
@@ -1156,6 +1668,8 @@ function renderCourses() {
   host.innerHTML = list
     .map((c) => {
       const vis = COURSE_VISUALS[c.code] || { icon: 'book', bg: 'var(--tonal)', ink: 'var(--on-tonal)' };
+      const kit = (studySheetsData.courses || {})[c.code];
+      const files = kit?.files || {};
       return `
         <article class="info-card">
           <div>
@@ -1168,14 +1682,28 @@ function renderCourses() {
             <h4 class="card-title">${c.name}</h4>
             <p class="card-desc course-latest">Latest: ${c.latest}</p>
           </div>
-          <div class="course-actions">
-            <a href="${c.doc}" target="_blank" rel="noopener" class="link-pill is-primary">Master Doc ${ICONS.arrowUpRight}</a>
-            <a href="${c.folder}" target="_blank" rel="noopener" class="link-pill is-secondary">Drive Folder ${ICONS.arrowUpRight}</a>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div class="course-actions">
+              <a href="${c.doc}" target="_blank" rel="noopener" class="link-pill is-primary">Master Doc ${ICONS.arrowUpRight}</a>
+              <a href="${c.folder}" target="_blank" rel="noopener" class="link-pill is-secondary">Drive Folder ${ICONS.arrowUpRight}</a>
+            </div>
+            ${kit ? `
+              <div class="course-study-row">
+                <button type="button" class="study-file-pill is-hub" data-open-study="${c.code}">${ICONS.gradCap}<span>Study Kit</span></button>
+                ${files.xlsx ? `<a href="${files.xlsx}" target="_blank" rel="noopener" class="study-file-pill is-excel">${ICONS.table}<span>Excel</span></a>` : ''}
+                ${files.docx ? `<a href="${files.docx}" target="_blank" rel="noopener" class="study-file-pill is-word">${ICONS.fileText}<span>Word</span></a>` : ''}
+                ${files.pptx ? `<a href="${files.pptx}" target="_blank" rel="noopener" class="study-file-pill is-slides">${ICONS.slides}<span>Slides</span></a>` : ''}
+              </div>
+            ` : ''}
           </div>
         </article>
       `;
     })
     .join('');
+
+  host.querySelectorAll('[data-open-study]').forEach((btn) => {
+    btn.addEventListener('click', () => openCourseInStudy(btn.dataset.openStudy));
+  });
 }
 
 function addCustomActivity(kind, title, duration, fixedTime = '') {
@@ -1216,10 +1744,17 @@ async function init() {
   hydrateIcons();
 
   try {
-    const res = await fetch('./data/plan.json', { cache: 'no-store' });
-    if (res.ok) {
-      const live = await res.json();
+    const [planRes, studyRes] = await Promise.all([
+      fetch('./data/plan.json', { cache: 'no-store' }).catch(() => null),
+      fetch('./data/study_sheets.json', { cache: 'no-store' }).catch(() => null),
+    ]);
+    if (planRes && planRes.ok) {
+      const live = await planRes.json();
       if (live && live.blocks) planData = live;
+    }
+    if (studyRes && studyRes.ok) {
+      const sheets = await studyRes.json();
+      if (sheets && sheets.courses) studySheetsData = sheets;
     }
   } catch (e) {}
 
@@ -1235,6 +1770,7 @@ async function init() {
   renderCalendar();
   renderRoadmap();
   renderDeadlines();
+  renderStudy();
   renderCourses();
   renderTimerUi();
 
@@ -1274,6 +1810,30 @@ async function init() {
       setPlanSub(btn.dataset.planSub);
     });
   });
+
+  // Study view subtabs & search
+  document.querySelectorAll('[data-study-sub]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      triggerAnim(btn, 'anim-squish', 340);
+      setStudySub(btn.dataset.studySub);
+    });
+  });
+
+  const studySearchEl = document.getElementById('study-search');
+  if (studySearchEl) {
+    studySearchEl.addEventListener('input', (e) => {
+      uiState.studySearch = e.target.value;
+      renderStudy();
+    });
+  }
+
+  const revBtn = document.getElementById('btn-study-needs-review');
+  if (revBtn) {
+    revBtn.addEventListener('click', () => {
+      uiState.studyNeedsReviewOnly = !uiState.studyNeedsReviewOnly;
+      renderStudy();
+    });
+  }
 
   // Interactive progress ring Easter egg
   const ringWrap = document.querySelector('.ring-wrap');
@@ -1336,12 +1896,13 @@ async function init() {
     stopTimerInterval();
     if (timerState.blockId) {
       uiState.doneMap[timerState.blockId] = true;
+      uiState.expandedBlocks[timerState.blockId] = false;
       saveUiState();
       renderToday();
     }
     burstConfetti(document.getElementById('btn-timer-finish'), 18);
     document.getElementById('timer-card').classList.add('is-hidden');
-    showToast('Great session — block checked off!');
+    showToast('Great session — full block credited & moved to Completed!');
   });
 
   // Composer toggle
@@ -1366,6 +1927,7 @@ async function init() {
     uiState.doneMap = {};
     uiState.stepDoneMap = {};
     uiState.customStepsByBlock = {};
+    uiState.completedCollapsed = null;
     saveUiState();
     renderToday();
     showToast('Today reset to default Moodle & timetable plan.');
@@ -1430,7 +1992,7 @@ async function init() {
       window.location.reload();
     });
     navigator.serviceWorker
-      .register('./sw.js?v=5')
+      .register('./sw.js?v=6')
       .then((reg) => reg.update().catch(() => {}))
       .catch(() => {});
   }
