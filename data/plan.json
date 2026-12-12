@@ -1,40 +1,40 @@
 {
-  "date_label": "Friday, 11 December 2026",
-  "date_iso": "2026-12-11",
-  "synced_label": "Synced 11 Dec 07:01 CET",
+  "date_label": "Saturday, 12 December 2026",
+  "date_iso": "2026-12-12",
+  "synced_label": "Synced 12 Dec 07:00 CET",
   "fresh_upload": {
     "date": "Dec 10",
-    "course": "Introduction to the study program",
-    "filename": "Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf",
-    "master_doc_url": "https://docs.google.com/document/d/1Y8qQJFH1k5FZzjgKUJ_-jYppgseH2HezpV7ExI2IEVw/edit"
+    "course": "Quantitative methods",
+    "filename": "QM-Day-5-Sheet-and-Exercise.html",
+    "master_doc_url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-11-Syllabus_Intro_Stu",
+      "id": "notif-upload-2026-12-12-QM-Day-5-Sheet-and",
       "type": "upload",
-      "title": "New on Moodle: Introduction to the study program",
-      "body": "Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf uploaded & synced to Drive + Master Doc.",
+      "title": "New on Moodle: Quantitative methods",
+      "body": "QM-Day-5-Sheet-and-Exercise.html uploaded & synced to Drive + Master Doc.",
       "time": "Dec 10",
-      "url": "https://docs.google.com/document/d/1Y8qQJFH1k5FZzjgKUJ_-jYppgseH2HezpV7ExI2IEVw/edit"
+      "url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
     },
     {
       "id": "notif-dl-2026-12-18-Qualitativ",
       "type": "deadline",
-      "title": "Due in 7 days: Qualitative Methods",
+      "title": "Due in 6 days: Qualitative Methods",
       "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
-      "time": "7d left",
+      "time": "6d left",
       "url": ""
     },
     {
       "id": "notif-dl-2026-12-20-Quantitati",
       "type": "deadline",
-      "title": "Due in 9 days: Quantitative methods",
+      "title": "Due in 8 days: Quantitative methods",
       "body": "Submit Assignment 1 here (20%) (Sun, 20 Dec 2026 23:59)",
-      "time": "9d left",
+      "time": "8d left",
       "url": ""
     },
     {
-      "id": "notif-sync-2026-12-11",
+      "id": "notif-sync-2026-12-12",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -44,110 +44,54 @@
   ],
   "blocks": [
     {
-      "id": "study-2026-12-11-1",
-      "kind": "study",
-      "icon": "mic",
-      "course": "Qualitative Methods",
-      "title": "Interview Guides - 2nd (revised) version",
-      "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-11-1-s1",
-          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
-        },
-        {
-          "id": "study-2026-12-11-1-s2",
-          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
-        },
-        {
-          "id": "study-2026-12-11-1-s3",
-          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
-        },
-        {
-          "id": "study-2026-12-11-1-s4",
-          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-11-2",
+      "id": "study-2026-12-12-1",
       "kind": "study",
       "icon": "chart",
       "course": "Quantitative methods",
-      "title": "Submit Assignment 1 here (20%)",
-      "detail": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
-      "duration": 60,
+      "title": "Milestone progress on 'Submit Assignment 1 here (20%)' (due Sun, 20 Dec): Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "detail": "Milestone progress on 'Submit Assignment 1 here (20%)' (due Sun, 20 Dec): Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "duration": 50,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-11-2-s1",
+          "id": "study-2026-12-12-1-s1",
           "text": "Open Assignment 1 Template.R, move library() above read_sav(), and load ESS11"
         },
         {
-          "id": "study-2026-12-11-2-s2",
+          "id": "study-2026-12-12-1-s2",
           "text": "Inspect cntry & ccrdprs — filter out IL and code values >10 as NA"
         },
         {
-          "id": "study-2026-12-11-2-s3",
+          "id": "study-2026-12-12-1-s3",
           "text": "Compute country means with pipes (|>) and build sorted geom_col() + coord_flip()"
         },
         {
-          "id": "study-2026-12-11-2-s4",
+          "id": "study-2026-12-12-1-s4",
           "text": "Draft Part 2 Q1 (≤6 sentences) & Q2 (≤3 sentences, mention weights) + log AI table"
         }
       ]
     },
     {
-      "id": "study-2026-12-11-3",
+      "id": "study-2026-12-12-2",
       "kind": "study",
-      "icon": "campus",
-      "course": "Introduction to the study program",
-      "title": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
-      "detail": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
-      "duration": 50,
+      "icon": "chart",
+      "course": "Quantitative methods",
+      "title": "Light review & NotebookLM sync: QM-Day-5-Sheet-and-Exercise.html",
+      "detail": "Light review & NotebookLM sync: QM-Day-5-Sheet-and-Exercise.html",
+      "duration": 45,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-11-3-s1",
-          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+          "id": "study-2026-12-12-2-s1",
+          "text": "Skim headings & slides for 10 min to map the big picture"
         },
         {
-          "id": "study-2026-12-11-3-s2",
-          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+          "id": "study-2026-12-12-2-s2",
+          "text": "Work focused for 25–30 min and write key notes in your own words"
         },
         {
-          "id": "study-2026-12-11-3-s3",
-          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-11-4",
-      "kind": "study",
-      "icon": "flask",
-      "course": "Introduction to Scientific Work",
-      "title": "Early prep (Wed, 20 Jan): Homework (panels) session 5th",
-      "detail": "outline notes & reading list",
-      "duration": 40,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-11-4-s1",
-          "text": "Read newly uploaded Session 5 slides (first half + highlight key writing rules)"
-        },
-        {
-          "id": "study-2026-12-11-4-s2",
-          "text": "Extract exact deliverables for 'Homework (panels) session 5th' & paper draft"
-        },
-        {
-          "id": "study-2026-12-11-4-s3",
-          "text": "Write a 5-bullet summary & add 2–3 peer-reviewed references to your bibliography"
-        },
-        {
-          "id": "study-2026-12-11-4-s4",
-          "text": "Click 'Sync with Google Drive' on your Scientific Work Master Doc in NotebookLM"
+          "id": "study-2026-12-12-2-s3",
+          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     }
@@ -158,7 +102,7 @@
       "title": "Interview Guides - 2nd (revised) version",
       "due": "Fri, 18 Dec 2026 18:00",
       "date_iso": "2026-12-18",
-      "days_left": 7,
+      "days_left": 6,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
     },
     {
@@ -166,7 +110,7 @@
       "title": "Submit Assignment 1 here (20%)",
       "due": "Sun, 20 Dec 2026 23:59",
       "date_iso": "2026-12-20",
-      "days_left": 9,
+      "days_left": 8,
       "step": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R"
     },
     {
@@ -174,7 +118,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 37,
+      "days_left": 36,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -182,7 +126,7 @@
       "title": "Final written reflection",
       "due": "Mon, 18 Jan 2027 00:00",
       "date_iso": "2027-01-18",
-      "days_left": 38,
+      "days_left": 37,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -190,7 +134,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 40,
+      "days_left": 39,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -198,7 +142,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 40,
+      "days_left": 39,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -206,7 +150,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 80,
+      "days_left": 79,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
