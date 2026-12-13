@@ -1,7 +1,7 @@
 {
   "date_label": "Monday, 14 December 2026",
   "date_iso": "2026-12-14",
-  "synced_label": "Synced 13 Dec 20:49 CET",
+  "synced_label": "Synced 13 Dec 20:50 CET",
   "fresh_upload": {
     "date": "Dec 10",
     "course": "Quantitative methods",
@@ -60,6 +60,30 @@
       ]
     },
     {
+      "id": "study-2026-12-14-theories",
+      "kind": "study",
+      "icon": "compass",
+      "course": "Theories of Society & Social Change",
+      "title": "Prep Tue Lecture (Week 9): Collective Action — Snow et al. (1980)",
+      "detail": "Read Snow et al. (1980) Social Networks & Movements (15 pp) before Tue 08:15 lecture in HS 3.",
+      "duration": 60,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-14-theories-s1",
+          "text": "Read 10–12 pages of this week's core paper (Snow et al. / Granovetter / Sewell)"
+        },
+        {
+          "id": "study-2026-12-14-theories-s2",
+          "text": "Answer Prof. Ebbinghaus's 3 core checks: puzzle, central claim, social mechanism"
+        },
+        {
+          "id": "study-2026-12-14-theories-s3",
+          "text": "Write 1 short paragraph comparing this mechanism to Marx/Weber/Durkheim"
+        }
+      ]
+    },
+    {
       "id": "study-2026-12-14-1",
       "kind": "study",
       "icon": "mic",
@@ -84,30 +108,6 @@
         {
           "id": "study-2026-12-14-1-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-14-2",
-      "kind": "study",
-      "icon": "chart",
-      "course": "Quantitative methods",
-      "title": "Study new upload: QM-Day-5-Sheet-and-Exercise.html & write key takeaways",
-      "detail": "Study new upload: QM-Day-5-Sheet-and-Exercise.html & write key takeaways",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-14-2-s1",
-          "text": "Skim headings & slides for 10 min to map the big picture"
-        },
-        {
-          "id": "study-2026-12-14-2-s2",
-          "text": "Work focused for 25–30 min and write key notes in your own words"
-        },
-        {
-          "id": "study-2026-12-14-2-s3",
-          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     },
