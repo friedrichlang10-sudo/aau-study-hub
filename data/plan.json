@@ -1,7 +1,7 @@
 {
-  "date_label": "Sunday, 13 December 2026",
-  "date_iso": "2026-12-13",
-  "synced_label": "Synced 13 Dec 07:00 CET",
+  "date_label": "Monday, 14 December 2026",
+  "date_iso": "2026-12-14",
+  "synced_label": "Synced 13 Dec 20:43 CET",
   "fresh_upload": {
     "date": "Dec 10",
     "course": "Quantitative methods",
@@ -10,7 +10,7 @@
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-13-QM-Day-5-Sheet-and",
+      "id": "notif-upload-2026-12-14-QM-Day-5-Sheet-and",
       "type": "upload",
       "title": "New on Moodle: Quantitative methods",
       "body": "QM-Day-5-Sheet-and-Exercise.html uploaded & synced to Drive + Master Doc.",
@@ -34,7 +34,7 @@
       "url": ""
     },
     {
-      "id": "notif-sync-2026-12-13",
+      "id": "notif-sync-2026-12-14",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -44,54 +44,152 @@
   ],
   "blocks": [
     {
-      "id": "study-2026-12-13-1",
+      "id": "uni-816222-2026-12-14",
+      "kind": "uni",
+      "icon": "scale",
+      "course": "State, Law & Society",
+      "title": "Lecture 5: Political Economy, Revolution & Religion (Smith to Lenin)",
+      "detail": "Lecture · Room HS 11",
+      "duration": 195,
+      "fixedTime": "10:00",
+      "steps": [
+        {
+          "id": "uni-816222-2026-12-14-s1",
+          "text": "Arrive 5 min early at Room HS 11 with slides open"
+        },
+        {
+          "id": "uni-816222-2026-12-14-s2",
+          "text": "Capture 3–5 key concepts & questions in your course notes"
+        },
+        {
+          "id": "uni-816222-2026-12-14-s3",
+          "text": "Note any new readings or deadlines mentioned by the lecturer"
+        }
+      ]
+    },
+    {
+      "id": "study-2026-12-14-1",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
-      "title": "Milestone progress on 'Interview Guides - 2nd (revised) version' (due Fri, 18 Dec): Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "detail": "Milestone progress on 'Interview Guides - 2nd (revised) version' (due Fri, 18 Dec): Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "duration": 50,
+      "title": "Interview Guides - 2nd (revised) version",
+      "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
+      "duration": 60,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-13-1-s1",
+          "id": "study-2026-12-14-1-s1",
           "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2026-12-13-1-s2",
+          "id": "study-2026-12-14-1-s2",
           "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2026-12-13-1-s3",
+          "id": "study-2026-12-14-1-s3",
           "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
         },
         {
-          "id": "study-2026-12-13-1-s4",
+          "id": "study-2026-12-14-1-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "study-2026-12-13-2",
+      "id": "study-2026-12-14-2",
       "kind": "study",
       "icon": "chart",
       "course": "Quantitative methods",
-      "title": "Light review & NotebookLM sync: QM-Day-5-Sheet-and-Exercise.html",
-      "detail": "Light review & NotebookLM sync: QM-Day-5-Sheet-and-Exercise.html",
-      "duration": 45,
+      "title": "Submit Assignment 1 here (20%)",
+      "detail": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "duration": 60,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-13-2-s1",
-          "text": "Skim headings & slides for 10 min to map the big picture"
+          "id": "study-2026-12-14-2-s1",
+          "text": "Open Assignment 1 Template.R, move library() above read_sav(), and load ESS11"
         },
         {
-          "id": "study-2026-12-13-2-s2",
-          "text": "Work focused for 25–30 min and write key notes in your own words"
+          "id": "study-2026-12-14-2-s2",
+          "text": "Inspect cntry & ccrdprs — filter out IL and code values >10 as NA"
         },
         {
-          "id": "study-2026-12-13-2-s3",
-          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
+          "id": "study-2026-12-14-2-s3",
+          "text": "Compute country means with pipes (|>) and build sorted geom_col() + coord_flip()"
+        },
+        {
+          "id": "study-2026-12-14-2-s4",
+          "text": "Draft Part 2 Q1 (≤6 sentences) & Q2 (≤3 sentences, mention weights) + log AI table"
+        }
+      ]
+    },
+    {
+      "id": "act-1",
+      "kind": "sport",
+      "icon": "run",
+      "course": "Sport",
+      "title": "Outdoor Run",
+      "detail": "Planned activity woven between study blocks.",
+      "duration": 45,
+      "fixedTime": "",
+      "steps": []
+    },
+    {
+      "id": "study-2026-12-14-3",
+      "kind": "study",
+      "icon": "campus",
+      "course": "Introduction to the study program",
+      "title": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
+      "detail": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
+      "duration": 50,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-14-3-s1",
+          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+        },
+        {
+          "id": "study-2026-12-14-3-s2",
+          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+        },
+        {
+          "id": "study-2026-12-14-3-s3",
+          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
+        }
+      ]
+    },
+    {
+      "id": "act-2",
+      "kind": "sport",
+      "icon": "dumbbell",
+      "course": "Sport",
+      "title": "Evening Training",
+      "detail": "Fixed at 18:30.",
+      "duration": 60,
+      "fixedTime": "18:30",
+      "steps": []
+    },
+    {
+      "id": "study-2026-12-14-4",
+      "kind": "study",
+      "icon": "campus",
+      "course": "Introduction to the study program",
+      "title": "Early prep (Mon, 18 Jan): Final written reflection",
+      "detail": "outline notes & reading list",
+      "duration": 40,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-14-4-s1",
+          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+        },
+        {
+          "id": "study-2026-12-14-4-s2",
+          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+        },
+        {
+          "id": "study-2026-12-14-4-s3",
+          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
         }
       ]
     }
@@ -118,7 +216,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 35,
+      "days_left": 34,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -150,7 +248,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 78,
+      "days_left": 77,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
