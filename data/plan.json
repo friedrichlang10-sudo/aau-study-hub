@@ -1,7 +1,7 @@
 {
   "date_label": "Monday, 14 December 2026",
   "date_iso": "2026-12-14",
-  "synced_label": "Synced 13 Dec 20:43 CET",
+  "synced_label": "Synced 13 Dec 20:44 CET",
   "fresh_upload": {
     "date": "Dec 10",
     "course": "Quantitative methods",
@@ -135,30 +135,6 @@
       "steps": []
     },
     {
-      "id": "study-2026-12-14-3",
-      "kind": "study",
-      "icon": "campus",
-      "course": "Introduction to the study program",
-      "title": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
-      "detail": "Review recent material: Syllabus_Intro_Study_Program_Klagenfurt_WS2627 (1).pdf (Allgemeines)",
-      "duration": 50,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-14-3-s1",
-          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
-        },
-        {
-          "id": "study-2026-12-14-3-s2",
-          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
-        },
-        {
-          "id": "study-2026-12-14-3-s3",
-          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
-        }
-      ]
-    },
-    {
       "id": "act-2",
       "kind": "sport",
       "icon": "dumbbell",
@@ -168,30 +144,6 @@
       "duration": 60,
       "fixedTime": "18:30",
       "steps": []
-    },
-    {
-      "id": "study-2026-12-14-4",
-      "kind": "study",
-      "icon": "campus",
-      "course": "Introduction to the study program",
-      "title": "Early prep (Mon, 18 Jan): Final written reflection",
-      "detail": "outline notes & reading list",
-      "duration": 40,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-14-4-s1",
-          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
-        },
-        {
-          "id": "study-2026-12-14-4-s2",
-          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
-        },
-        {
-          "id": "study-2026-12-14-4-s3",
-          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
-        }
-      ]
     }
   ],
   "deadlines": [
