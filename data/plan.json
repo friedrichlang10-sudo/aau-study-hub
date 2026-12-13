@@ -1,7 +1,7 @@
 {
   "date_label": "Monday, 14 December 2026",
   "date_iso": "2026-12-14",
-  "synced_label": "Synced 13 Dec 20:44 CET",
+  "synced_label": "Synced 13 Dec 20:49 CET",
   "fresh_upload": {
     "date": "Dec 10",
     "course": "Quantitative methods",
@@ -23,14 +23,6 @@
       "title": "Due in 5 days: Qualitative Methods",
       "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
       "time": "5d left",
-      "url": ""
-    },
-    {
-      "id": "notif-dl-2026-12-20-Quantitati",
-      "type": "deadline",
-      "title": "Due in 7 days: Quantitative methods",
-      "body": "Submit Assignment 1 here (20%) (Sun, 20 Dec 2026 23:59)",
-      "time": "7d left",
       "url": ""
     },
     {
@@ -100,26 +92,22 @@
       "kind": "study",
       "icon": "chart",
       "course": "Quantitative methods",
-      "title": "Submit Assignment 1 here (20%)",
-      "detail": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
+      "title": "Study new upload: QM-Day-5-Sheet-and-Exercise.html & write key takeaways",
+      "detail": "Study new upload: QM-Day-5-Sheet-and-Exercise.html & write key takeaways",
       "duration": 60,
       "fixedTime": "",
       "steps": [
         {
           "id": "study-2026-12-14-2-s1",
-          "text": "Open Assignment 1 Template.R, move library() above read_sav(), and load ESS11"
+          "text": "Skim headings & slides for 10 min to map the big picture"
         },
         {
           "id": "study-2026-12-14-2-s2",
-          "text": "Inspect cntry & ccrdprs — filter out IL and code values >10 as NA"
+          "text": "Work focused for 25–30 min and write key notes in your own words"
         },
         {
           "id": "study-2026-12-14-2-s3",
-          "text": "Compute country means with pipes (|>) and build sorted geom_col() + coord_flip()"
-        },
-        {
-          "id": "study-2026-12-14-2-s4",
-          "text": "Draft Part 2 Q1 (≤6 sentences) & Q2 (≤3 sentences, mention weights) + log AI table"
+          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     },
@@ -154,14 +142,6 @@
       "date_iso": "2026-12-18",
       "days_left": 5,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
-    },
-    {
-      "course": "Quantitative methods",
-      "title": "Submit Assignment 1 here (20%)",
-      "due": "Sun, 20 Dec 2026 23:59",
-      "date_iso": "2026-12-20",
-      "days_left": 7,
-      "step": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R"
     },
     {
       "course": "Quantitative Methods",
@@ -481,18 +461,6 @@
       "course_code": "",
       "title": "Due: Interview Guides - 2nd (revised) version",
       "room": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "icon": "flag"
-    },
-    {
-      "id": "dl-2026-12-20-submitassignme",
-      "date": "2026-12-20",
-      "start": "23:59",
-      "end": "",
-      "type": "deadline",
-      "course": "Quantitative methods",
-      "course_code": "",
-      "title": "Due: Submit Assignment 1 here (20%)",
-      "room": "Work through QM-Assignment-1 instructions in R using Assignment 1 Template.R",
       "icon": "flag"
     },
     {
