@@ -1,32 +1,32 @@
 {
-  "date_label": "Monday, 14 December 2026",
-  "date_iso": "2026-12-14",
-  "synced_label": "Synced 14 Dec 07:00 CET",
+  "date_label": "Tuesday, 15 December 2026",
+  "date_iso": "2026-12-15",
+  "synced_label": "Synced 15 Dec 07:01 CET",
   "fresh_upload": {
-    "date": "Dec 10",
-    "course": "Quantitative methods",
-    "filename": "QM-Day-5-Sheet-and-Exercise.html",
-    "master_doc_url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
+    "date": "Dec 14",
+    "course": "State, law and society",
+    "filename": "SLS Oral Exam.pdf",
+    "master_doc_url": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit"
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-14-QM-Day-5-Sheet-and",
+      "id": "notif-upload-2026-12-15-SLS Oral Exam.pdf",
       "type": "upload",
-      "title": "New on Moodle: Quantitative methods",
-      "body": "QM-Day-5-Sheet-and-Exercise.html uploaded & synced to Drive + Master Doc.",
-      "time": "Dec 10",
-      "url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
+      "title": "New on Moodle: State, law and society",
+      "body": "SLS Oral Exam.pdf uploaded & synced to Drive + Master Doc.",
+      "time": "Dec 14",
+      "url": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit"
     },
     {
       "id": "notif-dl-2026-12-18-Qualitativ",
       "type": "deadline",
-      "title": "Due in 4 days: Qualitative Methods",
+      "title": "Due in 3 days: Qualitative Methods",
       "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
-      "time": "4d left",
+      "time": "3d left",
       "url": ""
     },
     {
-      "id": "notif-sync-2026-12-14",
+      "id": "notif-sync-2026-12-15",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -36,55 +36,31 @@
   ],
   "blocks": [
     {
-      "id": "uni-816222-2026-12-14",
+      "id": "uni-816221-2026-12-15",
       "kind": "uni",
-      "icon": "scale",
-      "course": "State, Law & Society",
-      "title": "Lecture 5: Political Economy, Revolution & Religion (Smith to Lenin)",
-      "detail": "Lecture · Room HS 11",
-      "duration": 195,
-      "fixedTime": "10:00",
+      "icon": "compass",
+      "course": "Theories of Society & Change",
+      "title": "Week 9: Collective Action — Why Do People Participate?",
+      "detail": "Lecture · Room HS 3",
+      "duration": 90,
+      "fixedTime": "08:15",
       "steps": [
         {
-          "id": "uni-816222-2026-12-14-s1",
-          "text": "Arrive 5 min early at Room HS 11 with slides open"
+          "id": "uni-816221-2026-12-15-s1",
+          "text": "Arrive 5 min early at Room HS 3 with slides open"
         },
         {
-          "id": "uni-816222-2026-12-14-s2",
+          "id": "uni-816221-2026-12-15-s2",
           "text": "Capture 3–5 key concepts & questions in your course notes"
         },
         {
-          "id": "uni-816222-2026-12-14-s3",
+          "id": "uni-816221-2026-12-15-s3",
           "text": "Note any new readings or deadlines mentioned by the lecturer"
         }
       ]
     },
     {
-      "id": "study-2026-12-14-theories",
-      "kind": "study",
-      "icon": "compass",
-      "course": "Theories of Society & Social Change",
-      "title": "Prep Tue Lecture (Week 9): Collective Action — Snow et al. (1980)",
-      "detail": "Read Snow et al. (1980) Social Networks & Movements (15 pp) before Tue 08:15 lecture in HS 3.",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-14-theories-s1",
-          "text": "Read 10–12 pages of this week's core paper (Snow et al. / Granovetter / Sewell)"
-        },
-        {
-          "id": "study-2026-12-14-theories-s2",
-          "text": "Answer Prof. Ebbinghaus's 3 core checks: puzzle, central claim, social mechanism"
-        },
-        {
-          "id": "study-2026-12-14-theories-s3",
-          "text": "Write 1 short paragraph comparing this mechanism to Marx/Weber/Durkheim"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-14-1",
+      "id": "study-2026-12-15-1",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
@@ -94,44 +70,122 @@
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-14-1-s1",
+          "id": "study-2026-12-15-1-s1",
           "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2026-12-14-1-s2",
+          "id": "study-2026-12-15-1-s2",
           "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2026-12-14-1-s3",
+          "id": "study-2026-12-15-1-s3",
           "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
         },
         {
-          "id": "study-2026-12-14-1-s4",
+          "id": "study-2026-12-15-1-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "act-1",
-      "kind": "sport",
-      "icon": "run",
-      "course": "Sport",
-      "title": "Outdoor Run",
-      "detail": "Planned activity woven between study blocks.",
-      "duration": 45,
+      "id": "study-2026-12-15-2",
+      "kind": "study",
+      "icon": "scale",
+      "course": "State, law and society",
+      "title": "Study new upload: SLS Oral Exam.pdf & write key takeaways",
+      "detail": "Study new upload: SLS Oral Exam.pdf & write key takeaways",
+      "duration": 60,
       "fixedTime": "",
-      "steps": []
+      "steps": [
+        {
+          "id": "study-2026-12-15-2-s1",
+          "text": "Read 12–15 pages of Curtis Vol. II for the upcoming lecture"
+        },
+        {
+          "id": "study-2026-12-15-2-s2",
+          "text": "Write 1 thesis + 1 strongest counterargument (Aquinas disputation format)"
+        },
+        {
+          "id": "study-2026-12-15-2-s3",
+          "text": "Practice explaining the thinker's argument out loud for 2 minutes (oral exam prep)"
+        }
+      ]
     },
     {
-      "id": "act-2",
-      "kind": "sport",
-      "icon": "dumbbell",
-      "course": "Sport",
-      "title": "Evening Training",
-      "detail": "Fixed at 18:30.",
-      "duration": 60,
-      "fixedTime": "18:30",
-      "steps": []
+      "id": "uni-816213-2026-12-15",
+      "kind": "uni",
+      "icon": "globe",
+      "course": "Global Challenges",
+      "title": "Research Clinic IV",
+      "detail": "Lecture · Room V.1.03",
+      "duration": 90,
+      "fixedTime": "13:30",
+      "steps": [
+        {
+          "id": "uni-816213-2026-12-15-s1",
+          "text": "Arrive 5 min early at Room V.1.03 with slides open"
+        },
+        {
+          "id": "uni-816213-2026-12-15-s2",
+          "text": "Capture 3–5 key concepts & questions in your course notes"
+        },
+        {
+          "id": "uni-816213-2026-12-15-s3",
+          "text": "Note any new readings or deadlines mentioned by the lecturer"
+        }
+      ]
+    },
+    {
+      "id": "study-2026-12-15-3",
+      "kind": "study",
+      "icon": "scale",
+      "course": "State, law and society",
+      "title": "Review recent material: SLS Oral Exam.pdf (Course information)",
+      "detail": "Review recent material: SLS Oral Exam.pdf (Course information)",
+      "duration": 50,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-15-3-s1",
+          "text": "Read 12–15 pages of Curtis Vol. II for the upcoming lecture"
+        },
+        {
+          "id": "study-2026-12-15-3-s2",
+          "text": "Write 1 thesis + 1 strongest counterargument (Aquinas disputation format)"
+        },
+        {
+          "id": "study-2026-12-15-3-s3",
+          "text": "Practice explaining the thinker's argument out loud for 2 minutes (oral exam prep)"
+        }
+      ]
+    },
+    {
+      "id": "study-2026-12-15-4",
+      "kind": "study",
+      "icon": "flask",
+      "course": "Introduction to Scientific Work",
+      "title": "Early prep (Wed, 20 Jan): Homework (panels) session 5th",
+      "detail": "outline notes & reading list",
+      "duration": 40,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-15-4-s1",
+          "text": "Read newly uploaded Session 5 slides (first half + highlight key writing rules)"
+        },
+        {
+          "id": "study-2026-12-15-4-s2",
+          "text": "Extract exact deliverables for 'Homework (panels) session 5th' & paper draft"
+        },
+        {
+          "id": "study-2026-12-15-4-s3",
+          "text": "Write a 5-bullet summary & add 2–3 peer-reviewed references to your bibliography"
+        },
+        {
+          "id": "study-2026-12-15-4-s4",
+          "text": "Click 'Sync with Google Drive' on your Scientific Work Master Doc in NotebookLM"
+        }
+      ]
     }
   ],
   "deadlines": [
@@ -140,7 +194,7 @@
       "title": "Interview Guides - 2nd (revised) version",
       "due": "Fri, 18 Dec 2026 18:00",
       "date_iso": "2026-12-18",
-      "days_left": 4,
+      "days_left": 3,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
     },
     {
@@ -148,7 +202,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 34,
+      "days_left": 33,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -156,7 +210,7 @@
       "title": "Final written reflection",
       "due": "Mon, 18 Jan 2027 00:00",
       "date_iso": "2027-01-18",
-      "days_left": 35,
+      "days_left": 34,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -164,7 +218,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 37,
+      "days_left": 36,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -172,7 +226,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 37,
+      "days_left": 36,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -180,7 +234,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 77,
+      "days_left": 76,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
@@ -768,8 +822,8 @@
     {
       "code": "816.222",
       "name": "State, law and society",
-      "files": 7,
-      "latest": "Beyond Liberalism - Presentation 16.11.2026.pdf",
+      "files": 8,
+      "latest": "SLS Oral Exam.pdf",
       "doc": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit",
       "folder": "https://drive.google.com/drive/folders/1ejnCbHY9etm8T40LSmjeJKOpHDGDH-Zg"
     },
