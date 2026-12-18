@@ -1,32 +1,32 @@
 {
-  "date_label": "Thursday, 17 December 2026",
-  "date_iso": "2026-12-17",
-  "synced_label": "Synced 17 Dec 07:01 CET",
+  "date_label": "Friday, 18 December 2026",
+  "date_iso": "2026-12-18",
+  "synced_label": "Synced 18 Dec 07:01 CET",
   "fresh_upload": {
-    "date": "Dec 16",
-    "course": "Global Challenges - Why We Need Social Sciences",
-    "filename": "Week9 Clinic.pdf",
-    "master_doc_url": "https://docs.google.com/document/d/1Jom-09a0TL4MtWQ7UcZzb8iYPixwpmmfcb66ZmFsVJE/edit"
+    "date": "Dec 17",
+    "course": "Quantitative methods",
+    "filename": "QM-Day-6-Sheet-and-Exercise.html",
+    "master_doc_url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-17-Week9 Clinic.pdf",
+      "id": "notif-upload-2026-12-18-QM-Day-6-Sheet-and",
       "type": "upload",
-      "title": "New on Moodle: Global Challenges - Why We Need Social Sciences",
-      "body": "Week9 Clinic.pdf uploaded & synced to Drive + Master Doc.",
-      "time": "Dec 16",
-      "url": "https://docs.google.com/document/d/1Jom-09a0TL4MtWQ7UcZzb8iYPixwpmmfcb66ZmFsVJE/edit"
+      "title": "New on Moodle: Quantitative methods",
+      "body": "QM-Day-6-Sheet-and-Exercise.html uploaded & synced to Drive + Master Doc.",
+      "time": "Dec 17",
+      "url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
     },
     {
       "id": "notif-dl-2026-12-18-Qualitativ",
       "type": "deadline",
-      "title": "Due in 1 days: Qualitative Methods",
+      "title": "Due in 0 days: Qualitative Methods",
       "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
-      "time": "1d left",
+      "time": "0d left",
       "url": ""
     },
     {
-      "id": "notif-sync-2026-12-17",
+      "id": "notif-sync-2026-12-18",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -36,31 +36,7 @@
   ],
   "blocks": [
     {
-      "id": "uni-816232-2026-12-17",
-      "kind": "uni",
-      "icon": "chart",
-      "course": "Quantitative Methods",
-      "title": "Session 6: Multivariate Linear Regressions & OLS Assumptions",
-      "detail": "Lecture · Room Z.0.19 / Z.0.18",
-      "duration": 195,
-      "fixedTime": "08:15",
-      "steps": [
-        {
-          "id": "uni-816232-2026-12-17-s1",
-          "text": "Arrive 5 min early at Room Z.0.19 / Z.0.18 with slides open"
-        },
-        {
-          "id": "uni-816232-2026-12-17-s2",
-          "text": "Capture 3–5 key concepts & questions in your course notes"
-        },
-        {
-          "id": "uni-816232-2026-12-17-s3",
-          "text": "Note any new readings or deadlines mentioned by the lecturer"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-17-1",
+      "id": "study-2026-12-18-1",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
@@ -70,91 +46,91 @@
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-17-1-s1",
+          "id": "study-2026-12-18-1-s1",
           "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2026-12-17-1-s2",
+          "id": "study-2026-12-18-1-s2",
           "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2026-12-17-1-s3",
+          "id": "study-2026-12-18-1-s3",
           "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
         },
         {
-          "id": "study-2026-12-17-1-s4",
+          "id": "study-2026-12-18-1-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "study-2026-12-17-2",
+      "id": "study-2026-12-18-2",
       "kind": "study",
-      "icon": "globe",
-      "course": "Global Challenges - Why We Need Social Sciences",
-      "title": "Study new upload: Week9 Clinic.pdf & write key takeaways",
-      "detail": "Study new upload: Week9 Clinic.pdf & write key takeaways",
+      "icon": "chart",
+      "course": "Quantitative methods",
+      "title": "Study new upload: QM-Day-6-Sheet-and-Exercise.html & write key takeaways",
+      "detail": "Study new upload: QM-Day-6-Sheet-and-Exercise.html & write key takeaways",
       "duration": 60,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-17-2-s1",
-          "text": "Read Week 8 / Research Clinic slides (15 min) and mark core definitions"
+          "id": "study-2026-12-18-2-s1",
+          "text": "Skim headings & slides for 10 min to map the big picture"
         },
         {
-          "id": "study-2026-12-17-2-s2",
-          "text": "Summarize the main social-science argument in 4–5 own-word bullet points"
+          "id": "study-2026-12-18-2-s2",
+          "text": "Work focused for 25–30 min and write key notes in your own words"
         },
         {
-          "id": "study-2026-12-17-2-s3",
-          "text": "Write 2 practice exam questions connecting the clinic case to lecture theory"
+          "id": "study-2026-12-18-2-s3",
+          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     },
     {
-      "id": "study-2026-12-17-3",
+      "id": "study-2026-12-18-3",
       "kind": "study",
-      "icon": "compass",
-      "course": "Theories of Society & Social Change",
-      "title": "Review recent material: Week9_Theory.pdf (Allgemeines)",
-      "detail": "Review recent material: Week9_Theory.pdf (Allgemeines)",
+      "icon": "chart",
+      "course": "Quantitative methods",
+      "title": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
+      "detail": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
       "duration": 50,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-17-3-s1",
-          "text": "Read 10–12 pages of this week's core paper (Snow et al. / Granovetter / Sewell)"
+          "id": "study-2026-12-18-3-s1",
+          "text": "Skim headings & slides for 10 min to map the big picture"
         },
         {
-          "id": "study-2026-12-17-3-s2",
-          "text": "Answer Prof. Ebbinghaus's 3 core checks: puzzle, central claim, social mechanism"
+          "id": "study-2026-12-18-3-s2",
+          "text": "Work focused for 25–30 min and write key notes in your own words"
         },
         {
-          "id": "study-2026-12-17-3-s3",
-          "text": "Write 1 short paragraph comparing this mechanism to Marx/Weber/Durkheim"
+          "id": "study-2026-12-18-3-s3",
+          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     },
     {
-      "id": "study-2026-12-17-4",
+      "id": "study-2026-12-18-4",
       "kind": "study",
       "icon": "campus",
       "course": "Introduction to the study program",
-      "title": "Early prep (Mon, 18 Jan): Final written reflection",
+      "title": "Early prep (Sun, 17 Jan): Final written reflection",
       "detail": "outline notes & reading list",
       "duration": 40,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-17-4-s1",
+          "id": "study-2026-12-18-4-s1",
           "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
         },
         {
-          "id": "study-2026-12-17-4-s2",
+          "id": "study-2026-12-18-4-s2",
           "text": "Outline 3 short paragraphs connecting themes to your own study goals"
         },
         {
-          "id": "study-2026-12-17-4-s3",
+          "id": "study-2026-12-18-4-s3",
           "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
         }
       ]
@@ -166,31 +142,31 @@
       "title": "Interview Guides - 2nd (revised) version",
       "due": "Fri, 18 Dec 2026 18:00",
       "date_iso": "2026-12-18",
-      "days_left": 1,
+      "days_left": 0,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
+    },
+    {
+      "course": "Introduction to the study program",
+      "title": "Final written reflection",
+      "due": "Sun, 17 Jan 2027 23:59",
+      "date_iso": "2027-01-17",
+      "days_left": 30,
+      "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
       "course": "Quantitative Methods",
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 31,
+      "days_left": 30,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
-    },
-    {
-      "course": "Introduction to the study program",
-      "title": "Final written reflection",
-      "due": "Mon, 18 Jan 2027 00:00",
-      "date_iso": "2027-01-18",
-      "days_left": 32,
-      "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
       "course": "Introduction to Scientific Work",
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 34,
+      "days_left": 33,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -198,15 +174,23 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 34,
+      "days_left": 33,
       "step": "Review Session 5 slides & outline research question + bibliography"
+    },
+    {
+      "course": "Quantitative methods",
+      "title": "Submit Assignment 2 here (20%) (+ instructions)",
+      "due": "Wed, 20 Jan 2027 23:59",
+      "date_iso": "2027-01-20",
+      "days_left": 33,
+      "step": "Review assignment instructions on Moodle and complete next milestone"
     },
     {
       "course": "Qualitative Methods",
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 74,
+      "days_left": 73,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
@@ -562,6 +546,18 @@
       "icon": "users"
     },
     {
+      "id": "dl-2027-01-17-finalwrittenre",
+      "date": "2027-01-17",
+      "start": "23:59",
+      "end": "",
+      "type": "deadline",
+      "course": "Introduction to the study program",
+      "course_code": "",
+      "title": "Due: Final written reflection",
+      "room": "Draft key study-program reflection points & link to ISP Day 1–3 handouts",
+      "icon": "flag"
+    },
+    {
       "id": "dl-2027-01-17-homeassignment",
       "date": "2027-01-17",
       "start": "23:59",
@@ -571,18 +567,6 @@
       "course_code": "",
       "title": "Due: Home Assignment 2: Regression Analysis (20%)",
       "room": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair).",
-      "icon": "flag"
-    },
-    {
-      "id": "dl-2027-01-18-finalwrittenre",
-      "date": "2027-01-18",
-      "start": "00:00",
-      "end": "",
-      "type": "deadline",
-      "course": "Introduction to the study program",
-      "course_code": "",
-      "title": "Due: Final written reflection",
-      "room": "Draft key study-program reflection points & link to ISP Day 1–3 handouts",
       "icon": "flag"
     },
     {
@@ -643,6 +627,18 @@
       "course_code": "",
       "title": "Due: Your paper here!",
       "room": "Review Session 5 slides & outline research question + bibliography",
+      "icon": "flag"
+    },
+    {
+      "id": "dl-2027-01-20-submitassignme",
+      "date": "2027-01-20",
+      "start": "23:59",
+      "end": "",
+      "type": "deadline",
+      "course": "Quantitative methods",
+      "course_code": "",
+      "title": "Due: Submit Assignment 2 here (20%) (+ instructions)",
+      "room": "Review assignment instructions on Moodle and complete next milestone",
       "icon": "flag"
     },
     {
@@ -786,8 +782,8 @@
     {
       "code": "816.232",
       "name": "Quantitative methods",
-      "files": 22,
-      "latest": "QM-Day-5-Sheet-and-Exercise.html",
+      "files": 24,
+      "latest": "QM-Day-6-Sheet-and-Exercise.html",
       "doc": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit",
       "folder": "https://drive.google.com/drive/folders/19TxVbzCbO5mLZdtpChsLXfLdqPFmU1Fj"
     },
