@@ -1,32 +1,24 @@
 {
-  "date_label": "Friday, 18 December 2026",
-  "date_iso": "2026-12-18",
-  "synced_label": "Synced 18 Dec 07:01 CET",
+  "date_label": "Saturday, 19 December 2026",
+  "date_iso": "2026-12-19",
+  "synced_label": "Synced 19 Dec 07:00 CET",
   "fresh_upload": {
-    "date": "Dec 17",
-    "course": "Quantitative methods",
-    "filename": "QM-Day-6-Sheet-and-Exercise.html",
-    "master_doc_url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
+    "date": "Dec 18",
+    "course": "State, law and society",
+    "filename": "SLS Oral Exam Groups.pdf",
+    "master_doc_url": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit"
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-18-QM-Day-6-Sheet-and",
+      "id": "notif-upload-2026-12-19-SLS Oral Exam Grou",
       "type": "upload",
-      "title": "New on Moodle: Quantitative methods",
-      "body": "QM-Day-6-Sheet-and-Exercise.html uploaded & synced to Drive + Master Doc.",
-      "time": "Dec 17",
-      "url": "https://docs.google.com/document/d/18KTQWs1aknojdMJuoB2jAVOw6aPtgC7fBKhAf2I7WyM/edit"
+      "title": "New on Moodle: State, law and society",
+      "body": "SLS Oral Exam Groups.pdf uploaded & synced to Drive + Master Doc.",
+      "time": "Dec 18",
+      "url": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit"
     },
     {
-      "id": "notif-dl-2026-12-18-Qualitativ",
-      "type": "deadline",
-      "title": "Due in 0 days: Qualitative Methods",
-      "body": "Interview Guides - 2nd (revised) version (Fri, 18 Dec 2026 18:00)",
-      "time": "0d left",
-      "url": ""
-    },
-    {
-      "id": "notif-sync-2026-12-18",
+      "id": "notif-sync-2026-12-19",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -36,121 +28,37 @@
   ],
   "blocks": [
     {
-      "id": "study-2026-12-18-1",
+      "id": "study-2026-12-19-1",
       "kind": "study",
-      "icon": "mic",
-      "course": "Qualitative Methods",
-      "title": "Interview Guides - 2nd (revised) version",
-      "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "duration": 60,
+      "icon": "scale",
+      "course": "State, law and society",
+      "title": "Light review & NotebookLM sync: SLS Oral Exam Groups.pdf",
+      "detail": "Light review & NotebookLM sync: SLS Oral Exam Groups.pdf",
+      "duration": 45,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-18-1-s1",
-          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
+          "id": "study-2026-12-19-1-s1",
+          "text": "Read 12–15 pages of Curtis Vol. II for the upcoming lecture"
         },
         {
-          "id": "study-2026-12-18-1-s2",
-          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
+          "id": "study-2026-12-19-1-s2",
+          "text": "Write 1 thesis + 1 strongest counterargument (Aquinas disputation format)"
         },
         {
-          "id": "study-2026-12-18-1-s3",
-          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
-        },
-        {
-          "id": "study-2026-12-18-1-s4",
-          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-18-2",
-      "kind": "study",
-      "icon": "chart",
-      "course": "Quantitative methods",
-      "title": "Study new upload: QM-Day-6-Sheet-and-Exercise.html & write key takeaways",
-      "detail": "Study new upload: QM-Day-6-Sheet-and-Exercise.html & write key takeaways",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-18-2-s1",
-          "text": "Skim headings & slides for 10 min to map the big picture"
-        },
-        {
-          "id": "study-2026-12-18-2-s2",
-          "text": "Work focused for 25–30 min and write key notes in your own words"
-        },
-        {
-          "id": "study-2026-12-18-2-s3",
-          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-18-3",
-      "kind": "study",
-      "icon": "chart",
-      "course": "Quantitative methods",
-      "title": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
-      "detail": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
-      "duration": 50,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-18-3-s1",
-          "text": "Skim headings & slides for 10 min to map the big picture"
-        },
-        {
-          "id": "study-2026-12-18-3-s2",
-          "text": "Work focused for 25–30 min and write key notes in your own words"
-        },
-        {
-          "id": "study-2026-12-18-3-s3",
-          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
-        }
-      ]
-    },
-    {
-      "id": "study-2026-12-18-4",
-      "kind": "study",
-      "icon": "campus",
-      "course": "Introduction to the study program",
-      "title": "Early prep (Sun, 17 Jan): Final written reflection",
-      "detail": "outline notes & reading list",
-      "duration": 40,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2026-12-18-4-s1",
-          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
-        },
-        {
-          "id": "study-2026-12-18-4-s2",
-          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
-        },
-        {
-          "id": "study-2026-12-18-4-s3",
-          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
+          "id": "study-2026-12-19-1-s3",
+          "text": "Practice explaining the thinker's argument out loud for 2 minutes (oral exam prep)"
         }
       ]
     }
   ],
   "deadlines": [
     {
-      "course": "Qualitative Methods",
-      "title": "Interview Guides - 2nd (revised) version",
-      "due": "Fri, 18 Dec 2026 18:00",
-      "date_iso": "2026-12-18",
-      "days_left": 0,
-      "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
-    },
-    {
       "course": "Introduction to the study program",
       "title": "Final written reflection",
       "due": "Sun, 17 Jan 2027 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 30,
+      "days_left": 29,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -158,7 +66,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 30,
+      "days_left": 29,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -166,7 +74,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 33,
+      "days_left": 32,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -174,7 +82,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 33,
+      "days_left": 32,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -182,7 +90,7 @@
       "title": "Submit Assignment 2 here (20%) (+ instructions)",
       "due": "Wed, 20 Jan 2027 23:59",
       "date_iso": "2027-01-20",
-      "days_left": 33,
+      "days_left": 32,
       "step": "Review assignment instructions on Moodle and complete next milestone"
     },
     {
@@ -190,7 +98,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 73,
+      "days_left": 72,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
@@ -460,18 +368,6 @@
       "title": "Session 6: Multivariate Linear Regressions & OLS Assumptions",
       "room": "Z.0.19 / Z.0.18",
       "icon": "chart"
-    },
-    {
-      "id": "dl-2026-12-18-interviewguide",
-      "date": "2026-12-18",
-      "start": "18:00",
-      "end": "",
-      "type": "deadline",
-      "course": "Qualitative Methods",
-      "course_code": "",
-      "title": "Due: Interview Guides - 2nd (revised) version",
-      "room": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "icon": "flag"
     },
     {
       "id": "uni-816232-2027-01-07",
@@ -790,8 +686,8 @@
     {
       "code": "816.222",
       "name": "State, law and society",
-      "files": 10,
-      "latest": "Political Economy, Revolution, and Religion From Smith to Marx and Lenin.pptx",
+      "files": 11,
+      "latest": "SLS Oral Exam Groups.pdf",
       "doc": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit",
       "folder": "https://drive.google.com/drive/folders/1ejnCbHY9etm8T40LSmjeJKOpHDGDH-Zg"
     },
