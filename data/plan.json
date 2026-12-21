@@ -1,7 +1,7 @@
 {
-  "date_label": "Sunday, 20 December 2026",
-  "date_iso": "2026-12-20",
-  "synced_label": "Synced 20 Dec 07:01 CET",
+  "date_label": "Monday, 21 December 2026",
+  "date_iso": "2026-12-21",
+  "synced_label": "Synced 21 Dec 07:00 CET",
   "fresh_upload": {
     "date": "Dec 18",
     "course": "State, law and society",
@@ -10,7 +10,7 @@
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-20-SLS Oral Exam Grou",
+      "id": "notif-upload-2026-12-21-SLS Oral Exam Grou",
       "type": "upload",
       "title": "New on Moodle: State, law and society",
       "body": "SLS Oral Exam Groups.pdf uploaded & synced to Drive + Master Doc.",
@@ -18,7 +18,7 @@
       "url": "https://docs.google.com/document/d/1kLFOih4pAkULsLx8mHoWYYcWTTEw4tJi8bxpPS7M44o/edit"
     },
     {
-      "id": "notif-sync-2026-12-20",
+      "id": "notif-sync-2026-12-21",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -28,26 +28,74 @@
   ],
   "blocks": [
     {
-      "id": "study-2026-12-20-1",
+      "id": "study-2026-12-21-1",
       "kind": "study",
       "icon": "scale",
       "course": "State, law and society",
-      "title": "Light review & NotebookLM sync: SLS Oral Exam Groups.pdf",
-      "detail": "Light review & NotebookLM sync: SLS Oral Exam Groups.pdf",
-      "duration": 45,
+      "title": "Study new upload: SLS Oral Exam Groups.pdf & write key takeaways",
+      "detail": "Study new upload: SLS Oral Exam Groups.pdf & write key takeaways",
+      "duration": 60,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-20-1-s1",
+          "id": "study-2026-12-21-1-s1",
           "text": "Read 12–15 pages of Curtis Vol. II for the upcoming lecture"
         },
         {
-          "id": "study-2026-12-20-1-s2",
+          "id": "study-2026-12-21-1-s2",
           "text": "Write 1 thesis + 1 strongest counterargument (Aquinas disputation format)"
         },
         {
-          "id": "study-2026-12-20-1-s3",
+          "id": "study-2026-12-21-1-s3",
           "text": "Practice explaining the thinker's argument out loud for 2 minutes (oral exam prep)"
+        }
+      ]
+    },
+    {
+      "id": "study-2026-12-21-2",
+      "kind": "study",
+      "icon": "chart",
+      "course": "Quantitative methods",
+      "title": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
+      "detail": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
+      "duration": 50,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-21-2-s1",
+          "text": "Skim headings & slides for 10 min to map the big picture"
+        },
+        {
+          "id": "study-2026-12-21-2-s2",
+          "text": "Work focused for 25–30 min and write key notes in your own words"
+        },
+        {
+          "id": "study-2026-12-21-2-s3",
+          "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
+        }
+      ]
+    },
+    {
+      "id": "study-2026-12-21-3",
+      "kind": "study",
+      "icon": "campus",
+      "course": "Introduction to the study program",
+      "title": "Early prep (Sun, 17 Jan): Final written reflection",
+      "detail": "outline notes & reading list",
+      "duration": 40,
+      "fixedTime": "",
+      "steps": [
+        {
+          "id": "study-2026-12-21-3-s1",
+          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+        },
+        {
+          "id": "study-2026-12-21-3-s2",
+          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+        },
+        {
+          "id": "study-2026-12-21-3-s3",
+          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
         }
       ]
     }
@@ -58,7 +106,7 @@
       "title": "Final written reflection",
       "due": "Sun, 17 Jan 2027 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 28,
+      "days_left": 27,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -66,7 +114,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 28,
+      "days_left": 27,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -74,7 +122,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 31,
+      "days_left": 30,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -82,7 +130,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 31,
+      "days_left": 30,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -90,7 +138,7 @@
       "title": "Submit Assignment 2 here (20%) (+ instructions)",
       "due": "Wed, 20 Jan 2027 23:59",
       "date_iso": "2027-01-20",
-      "days_left": 31,
+      "days_left": 30,
       "step": "Review assignment instructions on Moodle and complete next milestone"
     },
     {
@@ -98,7 +146,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 71,
+      "days_left": 70,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
