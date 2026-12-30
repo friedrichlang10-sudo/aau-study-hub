@@ -1,7 +1,7 @@
 {
-  "date_label": "Tuesday, 29 December 2026",
-  "date_iso": "2026-12-29",
-  "synced_label": "Synced 29 Dec 07:00 CET",
+  "date_label": "Wednesday, 30 December 2026",
+  "date_iso": "2026-12-30",
+  "synced_label": "Synced 30 Dec 07:00 CET",
   "fresh_upload": {
     "date": "Dec 21",
     "course": "Qualitative Methods",
@@ -10,7 +10,7 @@
   },
   "notifications": [
     {
-      "id": "notif-upload-2026-12-29-DSGVO_Consent_Form",
+      "id": "notif-upload-2026-12-30-DSGVO_Consent_Form",
       "type": "upload",
       "title": "New on Moodle: Qualitative Methods",
       "body": "DSGVO_Consent_Form_Qualitative_Methods.docx uploaded & synced to Drive + Master Doc.",
@@ -20,13 +20,13 @@
     {
       "id": "notif-dl-2027-01-11-Qualitativ",
       "type": "deadline",
-      "title": "Due in 13 days: Qualitative Methods",
+      "title": "Due in 12 days: Qualitative Methods",
       "body": "Interview transcript & finalized interview guide (Mon, 11 Jan 2027 15:00)",
-      "time": "13d left",
+      "time": "12d left",
       "url": ""
     },
     {
-      "id": "notif-sync-2026-12-29",
+      "id": "notif-sync-2026-12-30",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -36,18 +36,7 @@
   ],
   "blocks": [
     {
-      "id": "gcal-e6m8o55702d7uedldbl2l8o3ns",
-      "kind": "break",
-      "icon": "calendar",
-      "course": "Google Calendar",
-      "title": "Train to Freilassing",
-      "detail": "Existing event on your Google Calendar.",
-      "duration": 187,
-      "fixedTime": "06:59",
-      "steps": []
-    },
-    {
-      "id": "study-2026-12-29-1",
+      "id": "study-2026-12-30-1",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
@@ -57,25 +46,25 @@
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-29-1-s1",
+          "id": "study-2026-12-30-1-s1",
           "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2026-12-29-1-s2",
+          "id": "study-2026-12-30-1-s2",
           "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2026-12-29-1-s3",
+          "id": "study-2026-12-30-1-s3",
           "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
         },
         {
-          "id": "study-2026-12-29-1-s4",
+          "id": "study-2026-12-30-1-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "study-2026-12-29-2",
+      "id": "study-2026-12-30-2",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
@@ -85,71 +74,71 @@
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-29-2-s1",
+          "id": "study-2026-12-30-2-s1",
           "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2026-12-29-2-s2",
+          "id": "study-2026-12-30-2-s2",
           "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2026-12-29-2-s3",
+          "id": "study-2026-12-30-2-s3",
           "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
         },
         {
-          "id": "study-2026-12-29-2-s4",
+          "id": "study-2026-12-30-2-s4",
           "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "study-2026-12-29-3",
+      "id": "study-2026-12-30-3",
       "kind": "study",
       "icon": "chart",
       "course": "Quantitative methods",
-      "title": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
-      "detail": "Review recent material: QM-Day-6-Sheet-and-Exercise.html (Worksheets and Group exercises)",
+      "title": "Review recent material: QM Slides Day 6 Handout.pdf (Slides)",
+      "detail": "Review recent material: QM Slides Day 6 Handout.pdf (Slides)",
       "duration": 50,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-29-3-s1",
+          "id": "study-2026-12-30-3-s1",
           "text": "Skim headings & slides for 10 min to map the big picture"
         },
         {
-          "id": "study-2026-12-29-3-s2",
+          "id": "study-2026-12-30-3-s2",
           "text": "Work focused for 25–30 min and write key notes in your own words"
         },
         {
-          "id": "study-2026-12-29-3-s3",
+          "id": "study-2026-12-30-3-s3",
           "text": "Spend last 5 min listing 2 quick review takeaways for exam prep"
         }
       ]
     },
     {
-      "id": "study-2026-12-29-4",
+      "id": "study-2026-12-30-4",
       "kind": "study",
       "icon": "flask",
       "course": "Introduction to Scientific Work",
-      "title": "Early prep (Wed, 20 Jan): Homework (panels) session 5th",
+      "title": "Early prep (Wed, 20 Jan): Your paper here!",
       "detail": "outline notes & reading list",
       "duration": 40,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2026-12-29-4-s1",
+          "id": "study-2026-12-30-4-s1",
           "text": "Read newly uploaded Session 5 slides (first half + highlight key writing rules)"
         },
         {
-          "id": "study-2026-12-29-4-s2",
+          "id": "study-2026-12-30-4-s2",
           "text": "Extract exact deliverables for 'Homework (panels) session 5th' & paper draft"
         },
         {
-          "id": "study-2026-12-29-4-s3",
+          "id": "study-2026-12-30-4-s3",
           "text": "Write a 5-bullet summary & add 2–3 peer-reviewed references to your bibliography"
         },
         {
-          "id": "study-2026-12-29-4-s4",
+          "id": "study-2026-12-30-4-s4",
           "text": "Click 'Sync with Google Drive' on your Scientific Work Master Doc in NotebookLM"
         }
       ]
@@ -161,7 +150,7 @@
       "title": "Interview transcript & finalized interview guide",
       "due": "Mon, 11 Jan 2027 15:00",
       "date_iso": "2027-01-11",
-      "days_left": 13,
+      "days_left": 12,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
     },
     {
@@ -169,7 +158,7 @@
       "title": "Final written reflection",
       "due": "Sun, 17 Jan 2027 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 19,
+      "days_left": 18,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -177,7 +166,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 19,
+      "days_left": 18,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -185,7 +174,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 22,
+      "days_left": 21,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -193,7 +182,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 22,
+      "days_left": 21,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -201,7 +190,7 @@
       "title": "Submit Assignment 2 here (20%) (+ instructions)",
       "due": "Wed, 20 Jan 2027 23:59",
       "date_iso": "2027-01-20",
-      "days_left": 22,
+      "days_left": 21,
       "step": "Review assignment instructions on Moodle and complete next milestone"
     },
     {
@@ -209,7 +198,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 62,
+      "days_left": 61,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
