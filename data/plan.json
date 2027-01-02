@@ -1,7 +1,7 @@
 {
-  "date_label": "Friday, 01 January 2027",
-  "date_iso": "2027-01-01",
-  "synced_label": "Synced 01 Jan 07:00 CET",
+  "date_label": "Saturday, 02 January 2027",
+  "date_iso": "2027-01-02",
+  "synced_label": "Synced 02 Jan 07:00 CET",
   "fresh_upload": {
     "date": "Dec 21",
     "course": "Qualitative Methods",
@@ -10,7 +10,7 @@
   },
   "notifications": [
     {
-      "id": "notif-upload-2027-01-01-DSGVO_Consent_Form",
+      "id": "notif-upload-2027-01-02-DSGVO_Consent_Form",
       "type": "upload",
       "title": "New on Moodle: Qualitative Methods",
       "body": "DSGVO_Consent_Form_Qualitative_Methods.docx uploaded & synced to Drive + Master Doc.",
@@ -20,13 +20,13 @@
     {
       "id": "notif-dl-2027-01-11-Qualitativ",
       "type": "deadline",
-      "title": "Due in 10 days: Qualitative Methods",
+      "title": "Due in 9 days: Qualitative Methods",
       "body": "Interview transcript & finalized interview guide (Mon, 11 Jan 2027 15:00)",
-      "time": "10d left",
+      "time": "9d left",
       "url": ""
     },
     {
-      "id": "notif-sync-2027-01-01",
+      "id": "notif-sync-2027-01-02",
       "type": "info",
       "title": "Daily 07:00 Sync Complete",
       "body": "Google Calendar alerts & today's Study Hub flow are up to date.",
@@ -36,106 +36,58 @@
   ],
   "blocks": [
     {
-      "id": "study-2027-01-01-1",
+      "id": "study-2027-01-02-1",
       "kind": "study",
       "icon": "mic",
       "course": "Qualitative Methods",
-      "title": "Interview transcript & finalized interview guide",
-      "detail": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2027-01-01-1-s1",
-          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
-        },
-        {
-          "id": "study-2027-01-01-1-s2",
-          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
-        },
-        {
-          "id": "study-2027-01-01-1-s3",
-          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
-        },
-        {
-          "id": "study-2027-01-01-1-s4",
-          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
-        }
-      ]
-    },
-    {
-      "id": "study-2027-01-01-2",
-      "kind": "study",
-      "icon": "mic",
-      "course": "Qualitative Methods",
-      "title": "Study new upload: DSGVO_Consent_Form_Qualitative_Methods.docx & write key takeaways",
-      "detail": "Study new upload: DSGVO_Consent_Form_Qualitative_Methods.docx & write key takeaways",
-      "duration": 60,
-      "fixedTime": "",
-      "steps": [
-        {
-          "id": "study-2027-01-01-2-s1",
-          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
-        },
-        {
-          "id": "study-2027-01-01-2-s2",
-          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
-        },
-        {
-          "id": "study-2027-01-01-2-s3",
-          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
-        },
-        {
-          "id": "study-2027-01-01-2-s4",
-          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
-        }
-      ]
-    },
-    {
-      "id": "study-2027-01-01-3",
-      "kind": "study",
-      "icon": "compass",
-      "course": "Theories of Society & Social Change",
-      "title": "Review recent material: Week9_Theory.pdf (Allgemeines)",
-      "detail": "Review recent material: Week9_Theory.pdf (Allgemeines)",
+      "title": "Milestone progress on 'Interview transcript & finalized interview guide' (due Mon, 11 Jan): Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
+      "detail": "Milestone progress on 'Interview transcript & finalized interview guide' (due Mon, 11 Jan): Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9",
       "duration": 50,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2027-01-01-3-s1",
-          "text": "Read 10–12 pages of this week's core paper (Snow et al. / Granovetter / Sewell)"
+          "id": "study-2027-01-02-1-s1",
+          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2027-01-01-3-s2",
-          "text": "Answer Prof. Ebbinghaus's 3 core checks: puzzle, central claim, social mechanism"
+          "id": "study-2027-01-02-1-s2",
+          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2027-01-01-3-s3",
-          "text": "Write 1 short paragraph comparing this mechanism to Marx/Weber/Durkheim"
+          "id": "study-2027-01-02-1-s3",
+          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
+        },
+        {
+          "id": "study-2027-01-02-1-s4",
+          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     },
     {
-      "id": "study-2027-01-01-4",
+      "id": "study-2027-01-02-2",
       "kind": "study",
-      "icon": "campus",
-      "course": "Introduction to the study program",
-      "title": "Early prep (Sun, 17 Jan): Final written reflection",
-      "detail": "outline notes & reading list",
-      "duration": 40,
+      "icon": "mic",
+      "course": "Qualitative Methods",
+      "title": "Light review & NotebookLM sync: DSGVO_Consent_Form_Qualitative_Methods.docx",
+      "detail": "Light review & NotebookLM sync: DSGVO_Consent_Form_Qualitative_Methods.docx",
+      "duration": 45,
       "fixedTime": "",
       "steps": [
         {
-          "id": "study-2027-01-01-4-s1",
-          "text": "Review ISP Day 1–3 handouts (10 min) and pick 3 standout themes"
+          "id": "study-2027-01-02-2-s1",
+          "text": "Skim Brinkmann & Kvale Ch. 7 & 9 quality checklist (12 pages, ~15 min)"
         },
         {
-          "id": "study-2027-01-01-4-s2",
-          "text": "Outline 3 short paragraphs connecting themes to your own study goals"
+          "id": "study-2027-01-02-2-s2",
+          "text": "Narrow your 'Working abroad' research question from trend to lived experience"
         },
         {
-          "id": "study-2027-01-01-4-s3",
-          "text": "Note 1–2 concrete course readings or academic integrity rules to cite"
+          "id": "study-2027-01-02-2-s3",
+          "text": "Rewrite closed Yes/No prompts into open story-generating questions + add a challenges block"
+        },
+        {
+          "id": "study-2027-01-02-2-s4",
+          "text": "Update setting (quiet room) + ethics (voluntary withdrawal & anonymization) in Word doc"
         }
       ]
     }
@@ -146,7 +98,7 @@
       "title": "Interview transcript & finalized interview guide",
       "due": "Mon, 11 Jan 2027 15:00",
       "date_iso": "2027-01-11",
-      "days_left": 10,
+      "days_left": 9,
       "step": "Revise interview questions using feedback + Brinkmann & Kvale Ch. 7 & 9"
     },
     {
@@ -154,7 +106,7 @@
       "title": "Final written reflection",
       "due": "Sun, 17 Jan 2027 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 16,
+      "days_left": 15,
       "step": "Draft key study-program reflection points & link to ISP Day 1–3 handouts"
     },
     {
@@ -162,7 +114,7 @@
       "title": "Home Assignment 2: Regression Analysis (20%)",
       "due": "Sun, 17 Jan 2027 · 23:59",
       "date_iso": "2027-01-17",
-      "days_left": 16,
+      "days_left": 15,
       "step": "Submit R Markdown / R syntax covering OLS regression diagnostics (individual or pair)."
     },
     {
@@ -170,7 +122,7 @@
       "title": "Homework (panels) session 5th",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 19,
+      "days_left": 18,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -178,7 +130,7 @@
       "title": "Your paper here!",
       "due": "Wed, 20 Jan 2027 00:00",
       "date_iso": "2027-01-20",
-      "days_left": 19,
+      "days_left": 18,
       "step": "Review Session 5 slides & outline research question + bibliography"
     },
     {
@@ -186,7 +138,7 @@
       "title": "Submit Assignment 2 here (20%) (+ instructions)",
       "due": "Wed, 20 Jan 2027 23:59",
       "date_iso": "2027-01-20",
-      "days_left": 19,
+      "days_left": 18,
       "step": "Review assignment instructions on Moodle and complete next milestone"
     },
     {
@@ -194,7 +146,7 @@
       "title": "Qualitative Methods Term Paper",
       "due": "Mon, 01 Mar 2027 · 23:59",
       "date_iso": "2027-03-01",
-      "days_left": 59,
+      "days_left": 58,
       "step": "Document and reflect on your semester empirical research work."
     }
   ],
